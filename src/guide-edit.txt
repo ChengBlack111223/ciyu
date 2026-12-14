@@ -1,0 +1,134 @@
+# Headword | units with context-specific Chinese glosses | idiom or retrieval cue | explicitly related forms
+discussion|discuss:讨论+-ion:名词，过程或结果|discuss 已经有两个 s，直接加 -ion。动词说 discuss a topic，名词说 a discussion about a topic。|discuss discussed
+discuss|discuss:讨论|discuss 后面直接接话题。再用 with 引出和你讨论的人。|discussion discussed
+discus|discus:铁饼|运动项目 throw the discus 是掷铁饼。注意词尾只有一个 s。|
+elect|elect:选举、推选|把人选到职位上。elect her president 表示选她当主席。|election elected elector electoral elective
+elected|elect:选举+-ed:过去分词|an elected official 是选举产生的官员。|elect election elector
+election|elect:选举+-ion:名词，过程或结果|想一想选举当天的投票箱。hold an election 是举行选举，win an election 是当选。|elect electoral elector electorate
+electoral|elect:选举+-or:人+-al:与……有关的|electors 是选民，the electoral system 指选举制度。|election elector elect electorate
+electorate|elector:选民+-ate:集体|一个选民叫 an elector，全体选民叫 the electorate。|elector election electoral elect
+elector|elect:选举+-or:做某事的人|有权投票的人是 elector，参与竞选的人是 candidate。|elect electorate election electoral
+elective|elect:选择+-ive:有……性质的|课程表上由你自己选的课叫 an elective。|elect election
+electric|electr:电+-ic:与……有关的|electric car 靠电力驱动，electrical engineering 研究电气工程。|electricity electrical electrician electronic
+electricity|electr:电+-ic:与……有关的+-ity:名词，性质或状态|electric 的 c 在 electricity 里读 /s/，重音移到 -tric- 这一节。|electric electrical electrician electronic
+electrician|electric:电的+-ian:从事某职业的人|电工叫 electrician，结尾 -cian 读 /ʃən/。|electric electrical electricity
+electrical|electric:电的+-al:与……有关的|通常用在与电相关的较大范畴，如 electrical safety 和 electrical equipment。|electric electrically electricity electrician
+breakfast|break:打断、结束+fast:禁食|睡了一夜没进食，早上用第一餐结束这段空腹时间。have breakfast 通常不加冠词。|break fast
+broken|break:打破、打断+-en:过去分词标记|连着读 break → broke → broken。词干里的元音改变了。|break broke unbroken heartbroken
+unbroken|un-:未、没有+broken:破碎的、中断的|an unbroken record 可以是从未被打破的纪录。|broken break
+heartbroken|heart:心+broken:破碎的|想到心碎的画面。be heartbroken about something 表示为某事伤心欲绝。|heart heartbreak broken
+withdraw|with-:向后、离开+draw:拉、取|把手收回来、从账户取出钱、撤回申请，都能用 withdraw。过去式 withdrew，过去分词 withdrawn。|withdrawal withdrawn draw withhold
+withdrawal|withdraw:取出、撤回+-al:名词，动作|相同的动作换成名词。withdraw cash 可以改说 make a cash withdrawal。|withdraw withdrawn
+withhold|with-:往回+hold:握住、保留|把东西留在手里，暂时不给出去。withhold information 表示隐瞒信息。|hold withholding withdraw
+withstand|with-:相对、抵抗+stand:站立|想象一棵树迎着风仍然站稳。withstand pressure 是承受压力，过去式 withstood。|stand notwithstanding
+within|within:在……之内|within two days 指不超过两天，时间和空间都可以有边界。|without
+without|without:没有、缺少|后接名词或动名词。without looking back 是头也不回地。|within
+therefore|therefore:因此|用 for that reason 来替换试试。前面给出原因，后面给出结论。|thereby
+hardly|hard:艰难地+-ly:副词|程度低到几乎没有。work hard 是努力工作，hardly work 是几乎不工作。|hard
+barely|bare:仅有的+-ly:副词|barely enough 表示刚刚够。barely hear 是几乎听不见。|bare
+amongst|amongst:在……之中|和 among 意思相同，amongst 在英国英语里更常见。|among
+newspaper|news:新闻+paper:报纸、纸张|一张刊载新闻的报纸。news 表示消息时是不可数名词，newspaper 表示一份报纸时可以数。|news paper newspapers
+likely|likely:有可能的|It is likely to rain. 也可以说 It is likely that it will rain. 两句都表示可能下雨。|unlikely likelihood
+unlikely|un-:不+likely:可能的|be unlikely to do 表示不大可能做某事。|likely likelihood
+likelihood|likely:有可能的+-hood:名词，状态|把可能性当作一个量。a high likelihood of rain 表示很可能下雨。|likely unlikely
+dislike|dis-:否定、相反+like:喜欢|说出不喜欢的活动时，用 dislike doing something。|like disliked
+pickup|pick:接、取+up:与 pick 构成短语|动词短语分开写 pick up a parcel，名词合起来写 package pickup。|pick
+backup|back:支持+up:与 back 构成短语|动作用 back up your files，留存的副本叫 a backup。|back
+setup|set:放置、安排+up:与 set 构成短语|set up the device 是设置设备，complete the setup 是完成设置。|set setting
+fasten|fast:牢固的+-en:使成为|hold fast 是紧紧抓住。系好安全带就是 fasten your seat belt，字母 t 通常不发音。|fastener fastening unfasten
+fastener|fasten:扣紧、固定+-er:起作用的工具|拉链、扣子等紧固件都属于 fasteners。|fasten fastening
+fastness|fast:牢固的+-ness:名词，性质|color fastness 指染色后颜色的牢固程度。|fast
+broker|broker:经纪人|a real estate broker 负责居间促成房地产交易。|brokerage stockbroker
+brokerage|broker:经纪人+-age:业务或费用|brokerage fee 指经纪人收取的中介费。|broker stockbroker
+stockbroker|stock:股票+broker:经纪人|代客买卖股票的经纪人。|stock broker brokerage
+pawnbroker|pawn:典当+broker:经纪人|以抵押物为担保提供贷款的人。|pawn broker
+legacy|legacy:遗产、遗留影响|想象一个人给后世留下的东西。leave a lasting legacy 指留下长久的影响。|
+leggy|leg:腿+-y:具有……特点的|形容人的腿很长，形容植物时可以指茎细长。|leg
+legate|legate:使节|记住 papal legate 这个搭配，指教皇特使。|legation
+legation|legate:使节+-ion:名词|可指使团或公使馆。|legate
+emotion|e-:向外+mot:动+-ion:名词，状态|想到内心被某件事触动。motion 是运动，emotion 是情感。|emotional emotionally motion emotive
+emotional|emotion:情感+-al:与……有关的|emotional support 是情感上的支持。get emotional 表示情绪激动起来。|emotion emotionally unemotional
+emotionally|emotional:情感的+-ly:副词|emotionally exhausted 指情绪上已精疲力竭。|emotional emotion
+unemotional|un-:无、不+emotional:情绪外露的|说话时语调平静，可以说 an unemotional voice。|emotional emotion
+emotive|e-:向外+mot:动+-ive:有……作用的|emotive language 容易激起听者的强烈情绪。|emotion emotional
+resolution|resolut:解决、决定+-ion:名词，行为或结果|resolve 是动词。解决争端是 resolution of a dispute，新年决心是 a New Year’s resolution。|resolve resolute irresolution
+audience|audi:听+-ence:名词，群体|最初想象一群听众。今天演出前的观众、文章的读者也可以是 audience。|audio audible auditory audition
+audition|audi:听+-tion:名词，动作|导演先听听演员的表现。go to an audition 是去试镜。|audio audience auditory
+audible|aud:听+-ible:能够……的|声音小到 barely audible，就是勉强听得见。与 visible 看得见的对照记。|inaudible audio auditory
+inaudible|in-:不+aud:听+-ible:能够……的|听不见的。对照 audible 与 inaudible。|audible audio auditory
+auditory|aud:听+-itory:与……有关的|听觉记忆叫 auditory memory，视觉记忆叫 visual memory。|audio audible audition audience
+anticipate|anti-:在前，此处是 ante- 的变体+cip:取、抓住+-ate:动词|在事情发生前先想到。这里的 anti- 有“提前”的含义，和 antibiotic 里表示“对抗”的 anti- 不同。|anticipation anticipated
+volleyball|volley:凌空击球+ball:球|在球落地前把它击回去。play volleyball 表示打排球。|volley ball
+watershed|water:水+shed:分开，古义|想象雨水沿山脊两边流向不同的河。分水岭也可以比喻事情的转折点。|water
+ballroom|ball:舞会+room:厅、房间|a ball 可以是一场正式舞会。ballroom dancing 指交际舞。|ball room
+embellish|em-:使成为+bell:美+-ish:动词词尾|想象给衣服添上刺绣。修饰故事时也可能有添油加醋的意味。|embellishment embellished
+embellishment|embellish:装饰、润色+-ment:名词，行为或结果|可以指装饰物，也可以指讲述时添加的细节。|embellish embellished
+embellished|embellish:装饰、润色+-ed:过去分词|be embellished with 指用某物点缀。|embellish embellishment
+importance|im-:向内+port:带来+-ance:名词，性质|把 important 结尾的 -ant 换成 -ance。of great importance 就是 very important。|important importantly unimportant
+importantly|important:重要的+-ly:副词|more importantly 常用来引出更关键的一点。|important importance
+unimportant|un-:不+important:重要的|an unimportant detail 指无关紧要的细节。|important importance
+social|soci:同伴、社会+-al:与……有关的|social life 指社交生活，social issues 指社会问题。|society socially sociable socialize
+society|soci:同伴、社会+-ety:名词，状态或群体|a member of society 是社会成员，a film society 则是电影社团。|social sociable associate
+socialization|social:社会的、社交的+-ization:名词，变化过程|这个词可以表示学习社会规范的过程，也可以指与人相处的活动。|socialize social society
+associate|as-:向、与……一起+soci:同伴+-ate:动词或名词|associate A with B 是把两样东西联系起来。作名词可以表示同事。|association associated society
+produce|pro-:向前+duce:引出、带来|想象流水线不断送出成品。作动词表示生产时，重音通常在后。作名词表示农产品时，重音在前。|product production producer reproduce productive
+product|pro-:向前+duct:引出、带来|对照 produce 的词尾 -duce 和 product 的 -duct。产品、反应产物、乘积都指结果。|produce production productivity productive
+producer|produce:生产、制作+-er:做某事的人或事物|produce 结尾去掉 e 加 -er。producer 也指影视制作人。|produce product production
+reduce|re-:向回+duce:引导、带来|reduce by 20% 表示减少了两成，reduce to 20% 表示降至原来的两成。|reduction reduced reducible
+reduction|re-:向回+duct:引导、带来+-ion:名词，动作或结果|想起 reduce 这个动词，再读 a reduction in costs 成本的降低。|reduce reduced
+reproduce|re-:再次+produce:产生、制造|把结果再做一遍是复现。生物产生下一代也可以用 reproduce。|produce reproduction reproductive
+deduce|de-:从……出发+duce:引导、带来|从线索一步步推出结论。deduce A from B 即从 B 推断出 A。|deduction deductive
+induce|in-:进入+duce:引导、带来|induce sleep 是使人入睡。诱导某人做某事可以用 induce somebody to do something。|induction inducement
+conductor|conduct:引导、传导+-or:人或物|既可以指引导乐队的人，也可以指传导热或电的材料。|conduct conduction conductive conductivity semiconductor
+semiconductor|semi-:半、部分+conductor:导体|用 conductor 和 insulator 做对照，半导体的导电性能一般介于两者之间。|conductor conductivity conductive
+misconduct|mis-:错误、不当+conduct:行为|conduct 作名词时可以表示行为，加 mis- 后指不当行为。|conduct
+industry|industry:工业、行业、勤奋|the film industry 指电影行业。形容工业的用 industrial，形容勤勉的用 industrious。|industrial industrious industrialize
+income|in:进来+come:来|想象每个月进到你账户里的钱。monthly income 指月收入。|incoming come
+loan|loan:借款、贷款|借款用 take out a loan，还款用 pay back a loan。|loans loaned
+overseas|over:越过+seas:海洋|跨海到别的国家。go overseas 表示去海外，overseas students 指留学生。|sea over
+resist|re-:相对、向后+sist:站立|想象面对诱惑仍站稳。resist doing something 表示忍住不做某事。|resistance resistant irresistible
+resistance|resist:抵抗+-ance:名词，动作或状态|抵抗某事常用 resistance to something。说到电路时这个词也指电阻。|resist resistant
+resistant|resist:抵抗+-ant:有……性质的|water-resistant 指能抵御一定程度的水。后面接抵抗的对象时用 to。|resist resistance
+participate|particip:分享、参与+-ate:动词|借短语 take part in 来记。participate in a discussion 就是参与讨论。|participant participation part
+participant|particip:参与+-ant:做某事的人|participate 去掉 -ate 再加 -ant，就从“参与”变成了“参与者”。|participate participation
+participation|participate:参与+-ion:名词，行为|去掉词尾 e 再加 -ion。active participation 指积极参与。|participant participate
+practice|practice:练习、实践|put an idea into practice 是把想法付诸实践。美式英语也用 practice 作动词。|practise practical practitioner
+practise|practise:练习，英式拼写|英式英语用 practice 作名词，practise 作动词。说练习做某事时用 practise doing。|practice practical practitioner
+pronounce|pro-:向前、公开+nounce:说出、宣告|记住中间的 /aʊ/。How do you pronounce this word? 是请教读音的常用问法。|pronunciation mispronounce pronouncement
+pronunciation|pronunci:发音+-ation:名词，行为或方式|比较 pronounce 和 pronunciation。名词中间写 nun，重读音节是 a，听一遍再拼。|pronounce mispronunciation mispronounce
+explain|ex-:向外+plain:清楚、明白|把一件事讲清楚。先说事情再说对象，用 explain the problem to me。|explanation explanatory unexplained
+explanation|explan:说明、解释+-ation:名词，过程或结果|比较 explain 和 explanation，名词中间少了 i。an explanation for the delay 是对延误的解释。|explain explanatory
+memory|memor:记得、记忆+-y:名词|用 from memory 表示凭记忆。说一段具体的回忆时可以用 a memory。|memorize remember memorable memorial
+memorize|memor:记忆+-ize:使成为、做|把内容记在脑中是 memorize，把它回想起来可以用 recall。|memory memorise memorable
+remember|remember:记得、想起|remember to lock the door 是记得去锁门，remember locking the door 是记得锁过门。|remembrance memory memorable
+forget|forget:忘记|forget to call 是忘了要打电话，forget calling 是忘了打过电话。过去式 forgot，过去分词 forgotten。|forgot forgotten forgetful unforgettable
+forgetful|forget:忘记+-ful:容易……的|形容人健忘时，用 forgetful。形容事情容易被忘掉，可以用 forgettable。|forget forgetfulness forgettable
+unforgettable|un-:不+forget:忘记+-able:能够……的|难以忘怀的。forget 加 -able 时双写最后一个 t，再加 un-。|forget forgettable
+misunderstanding|mis-:错误地+understand:理解+-ing:名词，行为或结果|误解是理解偏了。clear up a misunderstanding 是消除误会。|misunderstand understand understanding
+describe|de-:向下、完整地+scribe:写|想象把眼前景象写下来。用 describe something to someone 表示向某人描述某物。|description descriptive prescribe
+description|de-:向下、完整地+script:写+-ion:名词，行为或结果|从 describe 变成 description 时，-scribe 换成 -script-。a job description 是职位说明。|describe descriptive manuscript
+manuscript|manu:手+script:写|想象一页手写的书稿。如今投稿时，电子版原稿也叫 manuscript。|manual script description transcript
+prescribe|pre-:在前、预先+scribe:写|想到医生预先写下用法。prescribe medicine 是开药，prescribe rules 是规定规则。|prescription describe
+subscribe|sub-:在下面+scribe:写|想象在名单下签上名字，加入订阅。subscribe to a magazine 表示订阅杂志。|subscription subscriber
+transcript|trans-:转到另一处+script:写|把口述内容转成文字可以得到 a transcript。学校提供的正式成绩单也用这个词。|transcribe transcription manuscript
+concentrate|con-:共同、一起+centr:中心+-ate:使成为|把注意力收拢到一点。concentrate on the task 就是专注眼前的任务。|concentration central center
+concentration|concentrate:集中+-ion:名词，过程或状态|动词去 e 加 -ion。说学习时它可以表示专注力，说溶液时则表示浓度。|concentrate concentrated center
+succeed|succeed:成功、接替|succeed in doing 表示成功做到某事。succeed someone 表示接替某人。|success successful successor
+success|success:成功|过程用 succeed，结果用 success。a great success 还可以指一件很成功的事。|succeed successful successfully unsuccessful
+successful|success:成功+-ful:具有……的|success 有两个 c、两个 s，后缀 -ful 只有一个 l。|success succeed successfully unsuccessful
+successfully|success:成功+-ful:具有……的+-ly:副词|successful 末尾已有一个 l，接 -ly 后连续写两个 l。|successful success succeed
+inevitable|in-:不+evit:避免+-able:能够……的|换成常见近义词 unavoidable 来记，表示无可避免的。副词形式把 -ble 改成 -bly。|inevitably inevitability
+prefer|pre-:在前+fer:带、拿|想象把更喜欢的选项放在前面。prefer tea to coffee 表示两者中更喜欢茶。|preference preferable preferred
+preference|prefer:更喜欢+-ence:名词，倾向或状态|a preference for 表示对某物的偏好。prefer 重读第二节，preference 重读第一节。|prefer preferable preferred
+scholarship|scholar:学者、学生+-ship:名词，身份或状态|想到求学时获得的资助。win a scholarship 指获得奖学金，也可以用 scholarship 表示学术研究。|scholar scholarly
+impede|im-:在……中+ped:脚|联想脚被绊住，进展受阻。impede progress 指阻碍进展。|impediment
+impediment|impede:阻碍+-ment:名词，事物或结果|an impediment to progress 即前进的障碍。|impede
+expedite|ex-:向外+ped:脚+-ite:动词词尾|联想把脚从束缚中解放出来，加快前进。expedite the process 表示加快进程。|expedition expeditious
+expedient|ex-:向外+ped:脚+-ient:有……性质的|记 a temporary expedient，指为应对眼前问题采取的权宜之计。|expediency inexpedient
+expedition|ex-:向外+ped:脚+-ition:名词，行动|联想到整装出发。go on an expedition 指参加一次考察或探险。|expedite expeditious
+encyclopedia|encyclo:全面、成体系的+pedia:教育、知识|把各领域知识汇集在一起，就能编成百科全书。英式也写 encyclopaedia。|encyclopedic encyclopaedia
+encyclopedic|encycloped:百科全书+-ic:具有……性质的|把词尾 -ia 换成 -ic。encyclopedic knowledge 形容知识广博。|encyclopedia
+dialogue|dia-:在……之间+logue:言说|两人或多方之间的对话。美式英语中也能见到 dialog。|monologue prologue epilogue
+monologue|mono-:单一+logue:言说|一个人连续说的一大段话叫独白。与 dialogue 放在一起记。|dialogue prologue epilogue
+prologue|pro-:在前+logue:言说|故事正式开始前的序言或序幕。反过来，故事结束后的尾声是 epilogue。|epilogue dialogue
+epilogue|epi-:在后、附加+logue:言说|主体故事结束后，用尾声交代人物后来的生活。|prologue dialogue

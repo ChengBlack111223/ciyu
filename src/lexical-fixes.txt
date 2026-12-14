@@ -1,0 +1,692 @@
+# Manual vocabulary corrections and usage labels, in addition to the IPA overlay
+wollongong|Wollongong|n. 卧龙岗（也译伍伦贡，澳大利亚城市）
+forbes|Forbes|n. 福布斯（姓氏），《福布斯》杂志
+jewish|Jewish|adj. 犹太人的，犹太教的
+moslem|Moslem|n. 穆斯林（旧拼法，今通常写 Muslim）\nadj. 穆斯林的
+jesus|Jesus|n. 耶稣
+strangler|strangler|n. 扼杀者，束缚者\nphr. strangler fig 绞杀榕
+outskirt|outskirt|n. 边缘，郊外（通常用复数 outskirts）
+reflexion|reflexion|n. 反射，反映（旧拼法，现代常写 reflection）
+beancurd|beancurd|n. 豆腐（也写作 bean curd，常用 tofu）
+handtruck|handtruck|n. 搬运用的手推车（常分写 hand truck）
+sideway|sideway|n. 小路，旁路（少见）\nadv. 向侧面（通常用 sideways）
+accessary|accessary|n. 从犯，帮凶（较旧拼法，常写 accessory）
+attent|attent|adj. 专注的，留意的（古体，现用 attentive）
+equipe|equipe|n. 运动队（法语借词，也写作 équipe）
+protend|protend|v. 伸出，伸展（罕见，常用 extend）
+seminate|seminate|v. 播种，散布（罕见）
+vitamine|vitamine|n. 维生素（旧拼法，现用 vitamin）
+mathematic|mathematic|adj. 数学的（少见，常用 mathematical）
+systematical|systematical|adj. 系统的，有条理的（更常用 systematic）
+cigaret|cigaret|n. 香烟（少见拼法，常用 cigarette）
+beddings|beddings|n. 多种垫料或基床；表示寝具通常用不可数名词 bedding
+flourishment|flourishment|n. 兴盛，繁荣（罕见）
+water-clock|water-clock|n. 水钟，滴漏（常写 water clock）
+administrate|administrate|v. 管理，执行（更常用 administer）
+water-proof|water-proof|adj. 防水的（现常写 waterproof）
+goodby|goodby|int. 再见（常写 goodbye）
+loth|loth|adj. 不愿意的，勉强的（也写作 loath）
+bloody|bloody|adj. 血腥的，沾血的\nadv. 非常，极其（尤用于英式口语，较粗鲁）
+damn|damn|int. 该死，糟糕（粗俗用语）\nv. 诅咒，严厉批评\nadv. 非常，极其
+waggon|waggon|n. 四轮运货马车，货车（也写作 wagon）
+world-wide|world-wide|adj. 遍及全世界的（现多写 worldwide）
+living-room|living-room|n. 客厅，起居室（常写 living room）
+sitting-room|sitting-room|n. 起居室，客厅（常写 sitting room）
+mm|mm|abbr. 毫米（millimetre 或 millimeter）
+cd-rom|CD-ROM|n. 只读光盘
+co-operation|co-operation|n. 合作，协作（也写作 cooperation）
+co-operative|co-operative|adj. 合作的，愿意配合的\nn. 合作社（也写作 cooperative）
+low-risk|low-risk|adj. 风险低的
+open-book|open-book|adj. 允许查阅书本的，开卷的
+phone-in|phone-in|n. 听众或观众可以打电话参与的节目
+water-skiing|water-skiing|n. 滑水运动
+psycholinguistics|psycholinguistics|n. 心理语言学
+enrolment|enrolment|n. 入学，登记，报名人数（美式常写 enrollment）
+addict|addict|n. 成瘾者，着迷的人\nv. 使沉溺，使上瘾
+assault|assault|n. 侵袭，攻击，抨击\nv. 袭击，冲击
+recurrent|recurrent|adj. 反复出现的，周期性的
+dumb|dumb|adj. 一时说不出话的，沉默的；愚蠢的（非正式）
+reticent|reticent|adj. 寡言少语的，不愿透露的
+subscript|subscript|n. 下标，下标字符
+unilateral|unilateral|adj. 单方面的，单侧的
+carcase|carcase|n. 动物尸体；柜体，框架（也写作 carcass）
+effluvia|effluvia|n. 难闻的气味，臭气，散发物（effluvium 的复数）
+belabor|belabor|v. 反复强调，唠叨，过分详述（常用于 belabor the point），痛斥，痛打
+beleaguer|beleaguer|v. 困扰，围困，围攻
+bowdlerize|bowdlerize|v. 删改作品中被认为冒犯或有伤风化的内容（常含贬义）
+churl|churl|n. 粗鲁无礼的人，吝啬鬼；英格兰中世纪早期的自由民
+dulcet|dulcet|adj. 悦耳的，甜美的（常形容声音）
+adlib|adlib|v. 即兴说出或表演（常写作 ad-lib）\nn. 即兴台词或表演
+denunciate|denunciate|v. 公开指责，谴责，告发（较少用，通常用 denounce）
+distain|distain|v. 玷污，弄脏，损害名誉（旧用法，注意与 disdain 区分）
+heavy-handedness|heavy-handedness|n. 专横，强硬粗暴，笨拙
+self-assertion|self-assertion|n. 坚持己见，维护自身权利，自我主张
+peery|peery|adj. 好窥探的，多疑的，警觉的（方言或旧用法）
+pithiness|pithiness|n. 言简意赅，简洁有力，多髓性
+oafishness|oafishness|n. 粗鲁笨拙，愚蠢无礼
+infelicitous|infelicitous|adj. （言语、时机等）不恰当的，不得体的；不幸的
+infelicity|infelicity|n. 措辞不当，不得体之处，不幸
+unscrupulousness|unscrupulousness|n. 不择手段，毫无道德顾忌
+excursive|excursive|adj. （文章、谈话等）漫谈式的，离题的；漫游的
+hardbitten|hardbitten|adj. 久经世故的，坚韧的，冷峻的（也写作 hard-bitten）
+depute|depute|v. 委派，委托，授权
+daubster|daubster|n. 拙劣的画工，涂鸦者（旧用法）
+muniments|muniments|n. 证明所有权等权利的契据或文件
+purlieu|purlieu|n. 边缘地带，近郊，常去的地方（常用复数 purlieus）
+other-directed|other-directed|adj. 以他人的意见或期望为导向的
+shiftiness|shiftiness|n. 闪烁其词，鬼鬼祟祟，不可信赖
+raillery|raillery|n. 善意的调侃，逗趣，打趣
+ungrudging|ungrudging|adj. 心甘情愿的，慷慨的，不吝惜的
+synergic|synergic|adj. 协同的，相互增效的
+distrait|distrait|adj. 心神不定的，心不在焉的
+slue|slue|v. （使）突然转向，旋转（也写作 slew）\nn. 急转，旋转
+renunciate|renunciate|n. 放弃世俗生活的修行者\nv. 放弃，声明脱离（罕用，通常用 renounce）
+irradicable|irradicable|adj. 根深蒂固的，无法根除的（也写作 ineradicable）
+insolate|insolate|v. 使暴露在日光下，晒（注意与 insulate 区分）
+sequacious|sequacious|adj. 盲从的，轻信的，随声附和的
+sloven|sloven|n. 邋遢的人，做事马虎的人
+helot|helot|n. 黑劳士（古代斯巴达的被奴役者），受奴役者
+incorrigibility|incorrigibility|n. 屡教不改，难以纠正
+effulgent|effulgent|adj. 灿烂的，光辉夺目的
+
+# Usage labels and common learner senses
+heroin|heroin|n. 海洛因（易与 heroine 女主人公混淆）
+ass|ass|n. 驴，蠢人（非正式），屁股（美式粗俗语）\nphr. make an ass of oneself 出洋相
+intercourse|intercourse|n. 性交（常说 sexual intercourse），交往，交流（后两义较旧）
+rape|rape|n. 强奸，强暴，油菜（常说 oilseed rape）\nv. 强奸，掠夺
+molest|molest|v. 性侵，猥亵，骚扰或惊扰（尤指野生动物）
+pervert|pervert|v. 歪曲，滥用，使败坏，妨碍（司法公正）\nn. 行为反常者（贬义）
+fetish|fetish|n. 过度迷恋，迷恋的对象，崇拜物，恋物癖
+cannibalism|cannibalism|n. 同类相食，食人习俗
+mangle|mangle|v. 严重损坏，毁坏，糟蹋（原文、演出等）\nn. 轧水机
+carnal|carnal|adj. 肉体的，肉欲的（正式用语）
+dismember|dismember|v. 分割，瓜分，拆散，肢解
+dismembered|dismembered|adj. 被分割的，被肢解的\nv. 分割，肢解（dismember 的过去式和过去分词）
+spanking|spanking|adv. 非常，十足地（常用于 spanking new 崭新的）\nadj. 轻快的，迅速的\nn. 打屁股
+fag|fag|n. 香烟（英式俚语），苦差事（英式旧用法）\n注意 在美式英语中也可用作极具冒犯性的蔑称，勿用来称呼人
+spank|spank|v. 打（某人的）屁股\nn. 打屁股的一下
+fondle|fondle|v. 爱抚，轻轻抚摸（用于人时常有性意味）
+ejaculate|ejaculate|v. 射精，突然喊出（旧用法，现代一般用 exclaim）
+cock|cock|n. 公鸡，雄鸟（也有粗俗用法）\nv. 歪着（头），竖起（耳朵）
+virgin|virgin|adj. 原始的，未经使用的，初榨的\nn. 童男，处女
+imbecile|imbecile|n. 蠢人（侮辱性用语，慎用）\nadj. 愚蠢的（旧用法）
+mutineer|mutineer|n. 哗变者，叛变者
+motile|motile|adj. 能自主运动的（生物学）
+massacre|massacre|n. 大屠杀，惨败\nv. 屠杀，彻底击败
+welsh|Welsh|adj. 威尔士的，威尔士语的\nn. 威尔士语，威尔士人（the Welsh）
+hector|hector|v. 威吓，盛气凌人地训斥
+incubation|incubation|n. 孵化，潜伏期，酝酿，孵化培育
+lynch|lynch|v. 对……处以私刑（尤指未经审判而处死）
+polish|polish|v. 擦亮，润色，完善\nn. 上光剂，光泽\nadj. Polish（首字母大写）波兰的，波兰语的
+house|house|n. 房屋，住宅，机构\nv. 容纳，为……提供住处
+excuse|excuse|v. 原谅，为……开脱，准许离开\nn. 借口，理由
+wound|wound|n. 伤口，创伤\nv. 使受伤，也作 wind“缠绕”的过去式和过去分词
+dove|dove|n. 鸽子，主张和平的人\nv. 潜入水中，俯冲（美式，dive 的过去式之一）
+sow|sow|v. 播种，散布\nn. 母猪
+sewer|sewer|n. 下水道，污水管道，缝纫者
+invalid|invalid|adj. 无效的，不成立的\nn. 长期患病者（旧用法）
+advocate|advocate|v. 主张，提倡\nn. 倡导者，拥护者，辩护人
+digest|digest|v. 消化，理解，领会\nn. 摘要，文摘
+reject|reject|v. 拒绝接受，驳回，剔除\nn. 次品，废品
+suspect|suspect|v. 怀疑，猜想\nn. 嫌疑人\nadj. 可疑的
+convert|convert|v. 转变，换算，改变信仰\nn. 改信者，新近转变观念的人
+abstract|abstract|n. 摘要，抽象概念\nadj. 抽象的，理论上的\nv. 提取，概括，抽象出
+compact|compact|adj. 紧凑的，小巧的\nn. 协议，契约，小型汽车，粉盒\nv. 压紧，压实
+compress|compress|v. 压缩，压紧\nn. 敷布
+console|console|n. 控制台，游戏机\nv. 安慰，抚慰
+defect|defect|n. 缺陷，瑕疵\nv. 叛离，转投另一方
+extract|extract|v. 提取，取出，摘录\nn. 提取物，摘录，选段
+resume|resume|v. 恢复，继续，重新开始\nn. 简历（也写作 résumé）
+absent|absent|adj. 缺席的，缺少的，心不在焉的\nv. absent oneself from 缺席，不参加
+associate|associate|v. 联想，联系，交往\nn. 同事，伙伴\nadj. 副的，准的
+combine|combine|v. 结合，联合，兼有\nn. 联合收割机，联合企业
+intimate|intimate|adj. 亲密的，私人的，深入的\nn. 密友\nv. 暗示，透露
+incense|incense|n. 熏香，香\nv. 激怒，使十分愤怒
+does|does|v. 做（do 的第三人称单数），也用作助动词\nn. 母鹿等（doe 的复数）
+deliberate|deliberate|adj. 故意的，深思熟虑的，从容的\nv. 仔细考虑，商议
+certificate|certificate|n. 证书，证明书\nv. 颁发证书，认证
+appropriate|appropriate|adj. 合适的，恰当的\nv. 拨出（款项），擅用，占用
+coordinate|coordinate|v. 协调，统筹\nn. 坐标，同等的人或物\nadj. 并列的，同等的
+convict|convict|v. 判定……有罪\nn. 已决犯，服刑者
+refund|refund|n. 退款，退还的款项\nv. 退还，偿付
+transplant|transplant|v. 移栽，移植，使迁移\nn. 移植物，移植手术
+learned|learned|v. 学会，得知（learn 的过去式和过去分词）\nadj. 博学的，学术性的，习得的
+blessed|blessed|adj. 神圣的，幸福的，幸运的\nv. 祝福（bless 的过去式和过去分词）
+steal|steal|v. 偷，窃取，偷偷移动\nn. 很划算的东西
+separately|separately|adv. 分开地，各自地，分别地
+temper|temper|n. 脾气，怒气，情绪\nv. 缓和，调节，调和
+provision|provision|n. 提供，供应，条款，准备\npl. 食物，补给品
+texture|texture|n. 质地，口感，纹理，层次
+commence|commence|v. 开始，着手（较正式）
+rainforest|rainforest|n. 雨林
+downturn|downturn|n. 衰退，下降，下滑（尤指经济）
+facet|facet|n. 方面，侧面，宝石的切面
+funding|funding|n. 资金，资助，拨款
+antisocial|antisocial|adj. 反社会的，缺乏公德的，不爱交际的
+jupiter|Jupiter|n. 木星，朱庇特（罗马神话中的主神）
+crippling|crippling|adj. 造成严重损害的，使人难以承受的
+grants|grants|n. 补助金，拨款（grant 的复数）\nv. 授予，同意（grant 的第三人称单数）
+bin|bin|n. 垃圾箱，储物箱\nv. 扔掉，丢弃
+laptop|laptop|n. 笔记本电脑
+polarize|polarize|v. 使两极分化，使意见对立，使偏振
+bipedal|bipedal|adj. 两足的，用两足行走的
+pence|pence|n. 便士（penny 表示金额时的复数）
+gym|gym|n. 健身房，体育馆，体育课
+catering|catering|n. 餐饮服务，承办酒席
+recycling|recycling|n. 回收利用，垃圾回收
+blonde|blonde|adj. 金发的，浅色的\nn. 金发女子
+processing|processing|n. 处理，加工\nv. 处理（process 的现在分词）
+higher|higher|adj. 较高的，更高层次的（high 的比较级）\nadv. 更高地
+hiring|hiring|n. 招聘，雇用，租用\nv. 雇用，租用（hire 的现在分词）
+killer|killer|n. 杀手，致命因素，令人难以招架的事物\nadj. 致命的，极出色的
+aspirin|aspirin|n. 阿司匹林
+cola|cola|n. 可乐，含可乐果提取物或类似风味的饮料
+flowers|flowers|n. 花，花朵（flower 的复数）\nv. 开花（flower 的第三人称单数）
+booklist|booklist|n. 书目，推荐书单
+accountants|accountants|n. 会计人员，会计师（accountant 的复数）
+advantages|advantages|n. 优点，有利条件，优势（advantage 的复数）
+advertisements|advertisements|n. 广告，宣传（advertisement 的复数）
+approaches|approaches|n. 方法，途径，通道（approach 的复数）\nv. 靠近，接洽，处理
+blocks|blocks|n. 街区，积木，大块物体（block 的复数）\nv. 挡住，阻碍
+cards|cards|n. 卡片，贺卡，纸牌（card 的复数）
+contracts|contracts|n. 合同，契约（contract 的复数）\nv. 收缩，订约，感染
+countries|countries|n. 国家（country 的复数）
+curtains|curtains|n. 窗帘，幕布（curtain 的复数）
+drop-out|drop-out|n. 辍学者，中途退出者（也写作 dropout）
+energies|energies|n. 精力，活力，各种形式的能量
+fund-raising|fund-raising|n. 筹款，募集资金（也写作 fundraising）
+hard-working|hard-working|adj. 勤奋的，努力工作的
+hobbies|hobbies|n. 业余爱好（hobby 的复数）
+objectives|objectives|n. 目标，目的（objective 的复数）
+pennies|pennies|n. 一便士硬币，美分硬币（penny 的复数）
+places|places|n. 地点，位置，名额（place 的复数）\nv. 放置，安排
+sports|sports|n. 体育活动，运动项目\nadj. 与体育运动有关的
+stores|stores|n. 商店，储备物资（store 的复数）\nv. 储存，保存
+stronger|stronger|adj. 更强壮的，力量更大的，更浓的（strong 的比较级）
+threats|threats|n. 威胁，恐吓，潜在危险（threat 的复数）
+strand|strand|n. 缕，股，组成部分\nv. 使滞留，使搁浅
+documentation|documentation|n. 文件资料，证明材料，使用说明，记录过程
+expanding|expanding|adj. 不断扩大的，扩张中的\nv. 扩大，扩展（expand 的现在分词）
+spawn|spawn|v. 引发，催生，产卵\nn. 鱼卵，蛙卵
+shifting|shifting|adj. 不断变化的，移动的\nv. 转移，改变（shift 的现在分词）
+remaining|remaining|adj. 剩余的，尚存的\nv. 仍然是，留下（remain 的现在分词）
+snag|snag|n. 障碍，意外的困难，钩破处\nv. 钩住，意外获得
+recurring|recurring|adj. 反复出现的，定期发生的
+horde|horde|n. 一大群人，一大群动物
+uniqueness|uniqueness|n. 独特性，唯一性
+exude|exude|v. 散发，流露，渗出
+revitalization|revitalization|n. 振兴，复兴，重新注入活力
+accelerating|accelerating|adj. 加速的，越来越快的\nv. 加快（accelerate 的现在分词）
+reschedule|reschedule|v. 重新安排时间，改期
+layering|layering|n. 分层，层叠，叠穿
+retool|retool|v. 改造，重组，更换设备
+bandanna|bandanna|n. 印花大方巾，头巾（也写作 bandana）
+dissenting|dissenting|adj. 持不同意见的，反对的
+unsubstantiated|unsubstantiated|adj. 未经证实的，缺乏依据的
+prototypical|prototypical|adj. 典型的，有代表性的，原型的
+millennia|millennia|n. 多个一千年，数千年（millennium 的复数）
+reinterpretation|reinterpretation|n. 重新阐释，新的理解
+facilitation|facilitation|n. 促进，协助，引导
+paddler|paddler|n. 划桨的人，划艇运动员，涉水的人
+tipple|tipple|n. 常喝的酒，含酒精饮料\nv. 小酌，习惯性饮酒
+smelting|smelting|n. 冶炼，熔炼
+bumblebee|bumblebee|n. 熊蜂
+dehydrated|dehydrated|adj. 脱水的，干制的
+desalination|desalination|n. 脱盐，海水淡化
+mingling|mingling|v. 混合，交流，交往（mingle 的现在分词）
+potash|potash|n. 钾盐，钾肥，碳酸钾
+survivability|survivability|n. 生存能力，存活能力
+compaction|compaction|n. 压实，紧缩，压缩
+assistantship|assistantship|n. 研究生助教或助研职位，相关资助
+handedness|handedness|n. 惯用手倾向，左利或右利
+interconnecting|interconnecting|adj. 互相连接的，相通的
+indented|indented|adj. 缩进的，呈锯齿状的，凹进去的
+brawling|brawling|n. 争吵，打闹，斗殴
+immodesty|immodesty|n. 不谦虚，自负，不得体
+supercontinent|supercontinent|n. 超大陆
+embryological|embryological|adj. 胚胎学的，与胚胎发育有关的
+reheating|reheating|n. 再加热，重新加热
+conciseness|conciseness|n. 简洁，简明扼要
+flagella|flagella|n. 鞭毛（flagellum 的复数）
+hands-on|hands-on|adj. 亲自动手的，实践性的
+larvae|larvae|n. 幼虫，幼体（larva 的复数）
+oversecretion|oversecretion|n. 分泌过多
+oxen|oxen|n. 牛，役牛（ox 的复数）
+per capita|per capita|adv. 按人口平均，每人\nadj. 人均的
+seamen|seamen|n. 海员，水手（seaman 的复数）
+spectra|spectra|n. 光谱，范围，系列（spectrum 的复数）
+stereophotograph|stereophotograph|n. 立体照片
+stimuli|stimuli|n. 刺激，刺激物，促进因素（stimulus 的复数）
+telecommuter|telecommuter|n. 远程办公者，居家办公者
+placebo|placebo|n. 安慰剂，起安抚作用的事物
+interdisciplinary|interdisciplinary|adj. 跨学科的，涉及多个学科的
+overriding|overriding|adj. 最重要的，最优先的，压倒一切的
+paranoid|paranoid|adj. 过度多疑的，无端恐惧的，有妄想的
+discretionary|discretionary|adj. 可自行决定的，酌情处理的，非必需的
+extremist|extremist|n. 极端主义者\nadj. 极端主义的
+temp|temp|n. 临时雇员，温度（口语）\nv. 做临时工
+corpus|corpus|n. 语料库，文集，资料汇编，主体
+genome|genome|n. 基因组
+glitch|glitch|n. 小故障，短暂的失误
+misrepresentation|misrepresentation|n. 误导性陈述，歪曲，虚假陈述
+unjustified|unjustified|adj. 无正当理由的，缺乏依据的
+stymie|stymie|v. 阻碍，妨碍，使无法进展
+grounded|grounded|adj. 脚踏实地的，有根据的，接地的\nv. 使停飞，禁止外出（ground 的过去式或过去分词）
+supplicant|supplicant|n. 恳求者，祈求者
+infliction|infliction|n. 施加，使遭受，令人受苦的事
+unidimensional|unidimensional|adj. 一维的，只从一个角度看的
+befuddlement|befuddlement|n. 迷茫，困惑
+discography|discography|n. 唱片或录音作品目录
+gregariousness|gregariousness|n. 合群，爱交际，群居性
+satiated|satiated|adj. 饱足的，已经充分满足的
+factorable|factorable|adj. 可以分解为因式的
+pharisaic|pharisaic|adj. 自以为是的，伪善的，法利赛人的
+spackle|spackle|n. 墙面填补料\nv. 用填料修补
+unthreatening|unthreatening|adj. 不构成威胁的，不令人紧张的
+either|either|det. 两者中的任一个\nadv. 也（用于否定句）\nconj. either…or… 不是……就是……
+grandpa|grandpa|n. 爷爷，外公（口语）
+socks|socks|n. 短袜，袜子（sock 的复数）
+organiser|organiser|n. 组织者，筹办者，收纳用品（英式拼写）
+founding|founding|n. 创立，创建\nadj. 创始的
+skipping|skipping|n. 跳绳，蹦跳\nv. 跳过，略过（skip 的现在分词）
+hotdog|hotdog|n. 热狗（也常分写 hot dog）\nv. 卖弄本领（美式口语）
+garage|garage|n. 车库，汽车修理厂
+rubbish|rubbish|n. 垃圾，废物，胡说（通常不可数）\nv. 贬低，抨击
+soccer|soccer|n. 足球，足球运动（尤用于美式英语）
+assumption|assumption|n. 假设，假定，担任，承担
+revenue|revenue|n. 收入，收益，财政收入
+being|being|n. 生物，人，存在\nv. 正在，处于（be 的现在分词）
+struggle|struggle|v. 艰难地进行，努力，挣扎，斗争\nn. 艰难的事，奋斗，斗争
+treaty|treaty|n. 条约，协定
+sandwich|sandwich|n. 三明治，夹心食品\nv. 夹在……中间
+colonel|colonel|n. 上校
+succession|succession|n. 一连串，接替，继承
+whisky|whisky|n. 威士忌酒（也写作 whiskey）
+fancy|fancy|v. 想要，喜欢，想象\nadj. 花哨的，高档的\nn. 喜爱，想象
+stumble|stumble|v. 绊脚，蹒跚，结巴，偶然发现\nn. 绊倒，失误
+behalf|behalf|n. 代表，利益（常用于 on behalf of）
+rug|rug|n. 小地毯，垫毯，盖毯
+status|status|n. 状态，进展，身份，地位
+brandy|brandy|n. 白兰地酒
+cafe|cafe|n. 咖啡馆，小餐馆（也写 café）
+agency|agency|n. 代理机构，中介机构，政府部门，自主行动能力
+series|series|n. 系列，连续，丛书，连续剧（单复数同形）
+used|used|adj. 用过的，二手的，习惯的\nv. 使用过（use 的过去式和过去分词）\nphr. used to 过去常常
+unit|unit|n. 单位，单元，部件，小组
+trifle|trifle|n. 小事，少量，英式分层甜点\nadv. a trifle 略微
+ox|ox|n. 牛，役牛（复数 oxen）
+thus|thus|adv. 因此，因而，以这种方式
+terrain|terrain|n. 地形，地势，地带
+chorus|chorus|n. 副歌，合唱团，异口同声\nv. 齐声说，合唱
+trigger|trigger|v. 引发，触发\nn. 起因，诱因，触发器
+chord|chord|n. 和弦，弦
+bourgeois|bourgeois|adj. 中产阶级的，资产阶级的，因循世俗的\nn. 中产阶级成员，资产阶级成员
+comply|comply|v. 遵守，服从（常与 with 连用）
+sheer|sheer|adj. 完全的，纯粹的，陡峭的，极薄的
+trolley|trolley|n. 手推车，购物车，有轨电车
+turmoil|turmoil|n. 混乱，动荡，焦虑不安
+merchandise|merchandise|n. 商品，货物，周边产品\nv. 推销，经销
+mars|Mars|n. 火星，玛尔斯（罗马神话中的战神）\nv. 损害（mar 的第三人称单数）
+criteria|criteria|n. 标准，准则（criterion 的复数）
+ally|ally|n. 盟友，同盟国，支持者\nv. 结盟，联合
+cartridge|cartridge|n. 墨盒，滤芯，胶卷盒，盒式容器
+biased|biased|adj. 有偏见的，有倾向性的
+primate|primate|n. 灵长目动物，首席主教
+hassle|hassle|n. 麻烦，烦琐的事，争论\nv. 烦扰，纠缠
+commonsense|commonsense|adj. 符合常理的，明智的\nn. common sense 常识
+leopard|leopard|n. 豹，花豹
+sham|sham|n. 骗局，伪装，假象\nadj. 假的，虚假的
+quartz|quartz|n. 石英
+dynamo|dynamo|n. 发电机，精力充沛的人
+first-rate|first-rate|adj. 第一流的，极好的
+second-hand|second-hand|adj. 二手的，间接得来的\nadv. 间接地
+archive|archive|n. 档案，档案库，存档\nv. 归档，保存
+format|format|n. 格式，版式，形式\nv. 设置格式，格式化
+giggle|giggle|v. 咯咯地笑，傻笑\nn. 咯咯的笑声
+clone|clone|n. 复制品，克隆体，仿制品\nv. 复制，克隆
+relish|relish|v. 享受，喜欢，期待\nn. 乐趣，津津有味，调味酱
+noodle|noodle|n. 面条（常用复数 noodles）
+zoom|zoom|v. 快速移动，急剧上升，变焦\nn. 变焦，快速移动
+credentials|credentials|n. 资历，资格证明，身份凭据
+kilo|kilo|n. 千克，公斤（kilogram 的简称）
+receipt|receipt|n. 收据，收到，接收\npl. 收入，进款
+debris|debris|n. 碎片，残骸，杂物（不可数）
+moustache|moustache|n. 唇上方的胡须，小胡子（美式常写 mustache）
+berth|berth|n. 铺位，泊位，席位\nv. 停泊
+magnate|magnate|n. 行业巨头，大亨
+fraught|fraught|adj. 充满……的（常与 with 连用），令人紧张的
+nibble|nibble|v. 小口吃，轻咬\nn. 小口，少量食物
+sabotage|sabotage|v. 蓄意破坏，故意阻挠\nn. 蓄意破坏
+bustle|bustle|v. 忙碌，匆忙走动\nn. 喧闹，忙碌
+impromptu|impromptu|adj. 即兴的，临时的\nadv. 即兴地\nn. 即兴表演
+gist|gist|n. 主旨，要点，大意
+paraphernalia|paraphernalia|n. 全套用具，随身物品，零碎装备
+thesaurus|thesaurus|n. 同义词词典，分类词典
+humdrum|humdrum|adj. 单调的，乏味的
+eke|eke|v. eke out 勉强维持，省着使用
+genre|genre|n. 体裁，类型，流派
+hispanic|Hispanic|adj. 与西班牙语国家或文化有关的，西班牙语裔的\nn. 西班牙语裔人士
+niche|niche|n. 合适的位置或领域，细分市场，生态位，壁龛\nadj. 针对特定小众需求的
+foe|foe|n. 敌人，对手，反对者
+foray|foray|n. 初次尝试，短暂涉足，突袭
+auspices|auspices|n. 主办，支持，赞助（常用于 under the auspices of）
+dues|dues|n. 会费，应付款
+trudge|trudge|v. 步履沉重地走，艰难跋涉\nn. 艰难的长途行走
+faucet|faucet|n. 水龙头（美式，英式常用 tap）
+attire|attire|n. 衣着，服装（较正式）
+alight|alight|v. 落下，停落，下车\nadj. 燃烧的，明亮的
+repudiate|repudiate|v. 断然拒绝，否认，拒不履行
+secrete|secrete|v. 分泌，藏匿
+maverick|maverick|n. 特立独行的人，不随大流的人\nadj. 独立不羁的
+buggy|buggy|adj. 有程序错误的，多虫的\nn. 轻便车，婴儿车
+finesse|finesse|n. 巧妙的手法，技巧，风度\nv. 巧妙处理
+inkling|inkling|n. 隐约的感觉，模糊的认识
+herculean|herculean|adj. 需要耗费极大力气的，力大无比的
+gimmick|gimmick|n. 噱头，花招，吸引注意的小设计
+limbo|limbo|n. 悬而未决的状态，被遗忘的境地
+plaque|plaque|n. 铭牌，纪念匾，斑块，牙菌斑
+kiosk|kiosk|n. 报刊亭，售货亭，自助服务终端
+exuberance|exuberance|n. 热情洋溢，旺盛的精力，繁茂
+trio|trio|n. 三人组，三重奏，三件套
+revulsion|revulsion|n. 强烈反感，厌恶
+gamut|gamut|n. 全部范围，音域
+rickety|rickety|adj. 摇摇欲坠的，破旧不稳的
+conundrum|conundrum|n. 难题，谜题，令人困惑的问题
+scourge|scourge|n. 祸害，造成严重痛苦的事物\nv. 严重折磨，摧残
+denigrate|denigrate|v. 贬低，诋毁，抹黑
+clique|clique|n. 排外的小圈子，派系
+reprieve|reprieve|n. 暂时缓解，延缓\nv. 使暂缓，暂时解救
+banter|banter|n. 善意的玩笑，打趣\nv. 开玩笑，互相打趣
+queasy|queasy|adj. 感到恶心的，心神不安的
+feisty|feisty|adj. 泼辣的，精力充沛的，有斗志的
+harbinger|harbinger|n. 预兆，先声，预示某事的人或事物
+leery|leery|adj. 谨慎的，持怀疑态度的
+shoddy|shoddy|adj. 粗制滥造的，劣质的，卑劣的
+juggernaut|juggernaut|n. 势不可挡的强大力量，庞然大物，大型货车
+panache|panache|n. 潇洒的风度，神采，装饰用羽饰
+faze|faze|v. 使慌乱，使困扰
+alacrity|alacrity|n. 欣然，爽快，敏捷
+lectern|lectern|n. 演讲台，讲稿架，诵经台
+jibe|jibe|v. 相符，一致，讥讽\nn. 讥讽，挖苦
+ogle|ogle|v. 不礼貌地盯着看
+sibling|sibling|n. 兄弟或姐妹，手足
+tamp|tamp|v. 压实，压紧，压低，抑制（常与 down 连用）
+boggle|boggle|v. 使难以想象，使大吃一惊，犹豫
+chimera|chimera|n. 幻想，虚妄的希望，奇美拉（神话形象）
+apprise|apprise|v. 通知，告知（常与 of 连用）
+tiff|tiff|n. 小争执，小口角
+upfront|upfront|adj. 坦率的，预先支付的\nadv. 预先，事先
+stanch|stanch|v. 制止，遏止，止住
+matriculate|matriculate|v. 注册入学，录取入学
+unctuous|unctuous|adj. 谄媚的，油腔滑调的，油腻的
+braggadocio|braggadocio|n. 吹牛，大话，夸耀的口吻
+sapient|sapient|adj. 睿智的，有见识的，自作聪明的
+awe-inspiring|awe-inspiring|adj. 令人敬畏的，令人惊叹的
+discombobulated|discombobulated|adj. 困惑的，慌乱的
+lineaments|lineaments|n. 面部轮廓，外形，基本特征
+well-being|well-being|n. 健康，幸福，安康
+cringe|cringe|v. 因尴尬而难受，畏缩，退缩
+knack|knack|n. 技巧，诀窍，天赋
+mayhem|mayhem|n. 混乱，骚乱
+aberration|aberration|n. 反常现象，偏差，暂时失常
+bingo|bingo|n. 宾果游戏\nint. 答对了，找到了
+recognise|recognise|v. 认出，承认，意识到（英式写法）
+coke|coke|n. 可乐（Coke 指可口可乐），焦炭
+mr|Mr|n. 先生（放在姓或姓名前，读作 mister）
+mrs|Mrs|n. 太太，夫人（女性称谓，放在姓或姓名前）
+yeah|yeah|adv. 是的，好啊（非正式）
+record|record|n. 记录，纪录，唱片，档案\nv. 记录，录制
+present|present|n. 礼物，现在\nadj. 目前的，在场的\nv. 展示，提交，赠送
+lead|lead|v. 带领，引导，通向，领先\nn. 领先地位，线索，主角，铅（读 /led/）
+live|live|v. 居住，生活，生存\nadj. 活的，现场的，直播的\nadv. 在现场，实况直播
+wind|wind|n. 风，气流，呼吸\nv. 缠绕，蜿蜒，给……上发条
+tear|tear|n. 眼泪，裂口\nv. 撕开，扯破，飞奔
+minute|minute|n. 分钟，片刻\npl. 会议记录\nadj. 微小的，极细致的
+desert|desert|n. 沙漠，荒漠\nv. 抛弃，离开，遗弃
+object|object|n. 物体，目标，对象，宾语\nv. 反对，不赞成
+use|use|v. 使用，利用，消耗\nn. 用途，使用，用处
+close|close|v. 关上，结束\nadj. 接近的，亲密的，势均力敌的\nadv. 靠近地\nn. 结束
+content|content|n. 内容，含量，目录（常见复数 contents）\nadj. 满足的，满意的\nv. 使满足
+produce|produce|v. 生产，制造，产生，出示\nn. 农产品
+project|project|n. 项目，课题，计划\nv. 投射，预测，展现
+conduct|conduct|v. 进行，指挥，传导，引导\nn. 行为，举止
+contract|contract|n. 合同，契约\nv. 收缩，订立合同，感染
+increase|increase|v. 增加，增长，提高\nn. 增长，增量
+decrease|decrease|v. 减少，降低\nn. 下降，减少量
+permit|permit|v. 允许，准许\nn. 许可证，通行证
+refuse|refuse|v. 拒绝，谢绝，不肯\nn. 垃圾，废物
+address|address|n. 地址，演说，称呼\nv. 处理，应对，向……致辞，写地址
+perfect|perfect|adj. 完美的，正合适的，完全的\nv. 使完善，改进\nn. 完成时
+graduate|graduate|n. 毕业生，大学毕业生\nv. 毕业，授予学位\nadj. 研究生的
+separate|separate|adj. 分开的，单独的，不同的\nv. 分开，使分离，区分
+estimate|estimate|n. 估计，估价，预算\nv. 估计，估算
+export|export|n. 出口，出口商品\nv. 出口，导出
+import|import|n. 进口商品，进口，重要性\nv. 进口，导入
+transport|transport|n. 交通运输，交通工具\nv. 运输，运送
+contrast|contrast|n. 差异，对比，反差\nv. 对照，形成对比
+bass|bass|n. 低音，男低音，贝斯，鲈鱼（读 /bæs/）
+bow|bow|n. 蝴蝶结，琴弓，鞠躬，船头\nv. 鞠躬，低头，弯下
+row|row|n. 一排，一行，争吵（读 /raʊ/）\nv. 划船，争吵
+abuse|abuse|n. 滥用，虐待，辱骂\nv. 滥用，虐待，辱骂
+entrance|entrance|n. 入口，进入，入场资格\nv. 使入迷，使陶醉
+attribute|attribute|n. 属性，特征，品质\nv. 把……归因于，认为是……所作
+contest|contest|n. 比赛，竞赛，竞争\nv. 争夺，质疑，反对
+discount|discount|n. 折扣，减价\nv. 打折，低估，对……不全信
+impact|impact|n. 影响，冲击，撞击\nv. 影响，冲击
+insult|insult|n. 侮辱，冒犯\nv. 侮辱，冒犯
+progress|progress|n. 进步，进展，前进（通常不可数）\nv. 进步，发展，推进
+survey|survey|n. 调查，概述，测量\nv. 查看，调查，勘测
+protest|protest|n. 抗议，反对\nv. 提出抗议，坚决表示
+rebel|rebel|n. 反叛者，不守成规的人\nv. 反抗，反对
+conflict|conflict|n. 冲突，矛盾，分歧\nv. 抵触，冲突
+subject|subject|n. 科目，主题，研究对象，主语\nadj. 受……影响的，取决于……的\nv. 使经受，使遭受
+frequent|frequent|adj. 频繁的，经常发生的\nv. 常去，常到访
+compound|compound|n. 化合物，复合词，院落\nadj. 复合的，混合的\nv. 加剧，使复杂，混合
+escort|escort|n. 陪同者，陪伴，护送\nv. 陪同，护送
+transfer|transfer|v. 转移，调动，转账，换乘\nn. 转移，换乘，转让
+a|a|art. 一个，某一，每一（用在辅音音素前）
+an|an|art. 一个，某一，每一（用在元音音素前）
+the|the|art. 这，那，所说的（用于特指）
+i|I|pron. 我（作主语，始终大写）
+me|me|pron. 我（作宾语）
+my|my|det. 我的（后接名词）
+mine|mine|pron. 我的，我的东西\nn. 矿，矿井\nv. 开采，挖掘
+we|we|pron. 我们（作主语）
+us|us|pron. 我们（作宾语）
+our|our|det. 我们的（后接名词）
+ours|ours|pron. 我们的，我们的东西
+you|you|pron. 你，你们，您
+your|your|det. 你的，你们的，您的
+yours|yours|pron. 你的，你们的，你的东西
+he|he|pron. 他（作主语）
+his|his|det. 他的\npron. 他的，他的东西
+him|him|pron. 他（作宾语）
+she|she|pron. 她（作主语）
+her|her|pron. 她（作宾语）\ndet. 她的（后接名词）
+hers|hers|pron. 她的，她的东西
+it|it|pron. 它，这件事（也用来谈时间、天气、距离）
+its|its|det. 它的（后接名词）
+they|they|pron. 他们，她们，它们，也可指性别未说明的个人
+them|them|pron. 他们，她们，它们（作宾语）
+their|their|det. 他们的，她们的，它们的
+theirs|theirs|pron. 他们的，她们的，它们的（独立使用）
+there|there|adv. 在那里，到那里\nphr. there is / are 有，存在
+here|here|adv. 在这里，到这里
+this|this|det. 这个，本次的\npron. 这个，这件事\nadv. 这么，如此
+that|that|det. 那个，那一\npron. 那，那件事\nconj. 引导从句\nadv. 那么，那样
+those|those|det. 那些\npron. 那些，那些人
+these|these|det. 这些\npron. 这些，这些人
+on|on|prep. 在……上，在某一天，关于，通过\nadv. 开着，继续进行
+in|in|prep. 在……里面，在某段时间内，用（语言），穿着\nadv. 在家，在里面
+at|at|prep. 在某处或某时，朝，向，处于
+by|by|prep. 在……旁边，通过，被，不迟于\nadv. 经过，在附近
+of|of|prep. ……的，属于，关于，表示部分与整体
+with|with|prep. 和……一起，具有，用，带着
+to|to|prep. 到，向，给，直到\npart. 与动词原形构成不定式
+from|from|prep. 从，自，来自，由于
+for|for|prep. 为了，给，对于，持续，前往\nconj. 因为
+into|into|prep. 到……里面，进入，变成
+as|as|prep. 作为，当作\nconj. 当……时，因为，按照\nadv. 和……一样
+up|up|adv. 向上，起来，增加，完全地\nprep. 沿着……向上\nadj. 上升的，起床的
+down|down|adv. 向下，往下，减少\nprep. 沿着，顺着\nadj. 低落的，停止运行的
+out|out|adv. 出去，在外，不在家，熄灭\nadj. 出局的，公开的
+over|over|prep. 在……上方，超过，遍及，在……期间\nadv. 过去，再一次\nadj. 结束的
+after|after|prep. 在……以后，跟随\nconj. 在……之后\nadv. 后来
+before|before|prep. 在……以前，在……面前\nconj. 在……之前\nadv. 以前
+if|if|conj. 如果，是否，即使
+or|or|conj. 或者，还是，否则，也不
+and|and|conj. 和，而且，然后
+but|but|conj. 但是，然而\nprep. 除……以外
+so|so|adv. 这么，如此，这样\nconj. 因此，所以，为了
+no|no|adv. 不，不是\ndet. 没有，一个也没有\nn. 否定的回答
+yes|yes|adv. 是的，对，好的\nn. 肯定的回答
+not|not|adv. 不，没有（表示否定）
+any|any|det. 任何一个，一些（常用于疑问句和否定句）\npron. 任意一个，任何数量
+some|some|det. 一些，某个\npron. 一些人，一些事物
+neither|neither|det. 两者都不\npron. 两者中没有一个\nconj. neither…nor… 既不……也不……
+all|all|det. 全部的，所有的\npron. 一切，所有人\nadv. 完全地
+most|most|det. 大多数，最多\nadv. 最，非常\npron. 大部分
+more|more|det. 更多的\nadv. 更，再，更多地\npron. 更多的人或物
+much|much|det. 很多的，大量的（修饰不可数名词）\nadv. 非常，很多
+many|many|det. 许多的（修饰可数名词复数）\npron. 许多人或物
+enough|enough|det. 足够的\nadv. 足够地，相当\npron. 足够的数量
+do|do|v. 做，进行，完成\naux. 构成疑问、否定或强调
+be|be|v. 是，在，处于，存在\naux. 构成进行时或被动语态
+is|is|v. 是，在（be 的一般现在时第三人称单数）
+are|are|v. 是，在（be 的一般现在时复数或第二人称形式）
+have|have|v. 有，经历，吃，喝，让\naux. 构成完成时
+can|can|aux. 能，会，可以，可能\nn. 罐，罐装食品\nv. 装罐保存
+could|could|aux. 能，可能，可以（can 的过去式，也用于委婉请求）
+will|will|aux. 将要，愿意\nn. 意愿，意志，遗嘱
+would|would|aux. 将会，愿意，过去常常（也用于委婉请求）
+must|must|aux. 必须，一定，想必\nn. 必不可少的事物
+shall|shall|aux. 将要，应该，用于征求意见或提出建议
+should|should|aux. 应当，应该，按理会
+may|may|aux. 可能，可以\nn. 五月（May）
+might|might|aux. 可能，或许，可以\nn. 力量，威力
+need|need|v. 需要，有必要\nn. 需要，需求\naux. 必须（常用于否定和疑问）
+one|one|num. 一，一个\npron. 某个人或事物，代替上文提到的名词
+two|two|num. 二，两个
+first|first|adj. 第一的，最初的\nadv. 首先，最先\nnum. 第一
+second|second|adj. 第二的，另外的\nn. 秒，片刻，第二名\nv. 附议，支持
+english|English|n. 英语\nadj. 英语的，英格兰的
+time|time|n. 时间，次数，时期，时机，倍数\nv. 计时，安排时间
+ready|ready|adj. 准备好的，现成的，愿意的\nv. 使准备好
+schedule|schedule|n. 日程，时间表，计划\nv. 安排，预定
+distance|distance|n. 距离，远处，差距\nv. 使疏远
+libraries|libraries|n. 图书馆，藏书，程序库（library 的复数）
+library|library|n. 图书馆，藏书，资料库，程序库
+weekday|weekday|n. 工作日，周一至周五中的一天
+weekend|weekend|n. 周末\nv. 度周末
+fresh|fresh|adj. 新鲜的，清新的，新近的，不同以往的
+dislike|dislike|v. 不喜欢，厌恶\nn. 不喜欢，反感
+suitcase|suitcase|n. 旅行箱，手提箱
+inside|inside|prep. 在……里面，到……内\nadv. 在里面，向里面\nn. 内部，内侧\nadj. 内部的，里面的
+outside|outside|prep. 在……外面，在……范围之外\nadv. 在外面，向外\nn. 外面，外部\nadj. 外面的，外来的
+parent|parent|n. 父亲或母亲，家长，母公司
+parents|parents|n. 父母，家长（parent 的复数）
+familiar|familiar|adj. 熟悉的，常见的，亲近的
+holiday|holiday|n. 假日，节日，假期\nv. 度假
+raise|raise|v. 举起，提高，筹集，提出，养育\nn. 加薪（常见于美式英语）
+rise|rise|v. 上升，起身，增长，升起\nn. 增加，上涨，兴起
+general|general|adj. 一般的，普遍的，总体的\nn. 将军
+submit|submit|v. 提交，递交，屈服，服从
+case|case|n. 情况，实例，案件，病例，容器，箱子
+introduce|introduce|v. 介绍，引进，推出，使初次接触
+current|current|adj. 当前的，通行的\nn. 水流，气流，电流，趋势
+price|price|n. 价格，代价\nv. 给……定价
+quality|quality|n. 质量，品质，特征\nadj. 优质的
+train|train|n. 火车，列车，一连串\nv. 训练，培训，接受训练
+training|training|n. 训练，培训，培养\nv. 正在训练（train 的现在分词）
+trained|trained|adj. 受过训练的，训练有素的\nv. 训练，培训（train 的过去式和过去分词）
+put|put|v. 放置，使处于，表达，写下
+make|make|v. 做，制作，使成为，赚取，作出决定\nn. 品牌，型号
+get|get|v. 得到，到达，变得，理解，使某人做某事
+turn|turn|v. 转动，转弯，变成，年满\nn. 轮次，转弯，变化
+take|take|v. 拿，带走，接受，乘坐，花费（时间），参加\nn. 一次拍摄，看法
+leave|leave|v. 离开，留下，遗忘，交给\nn. 假期，准假
+keep|keep|v. 保留，保持，继续，遵守，饲养
+run|run|v. 跑，运行，经营，持续，流动\nn. 跑步，一段行程，连续的一段时间
+hold|hold|v. 拿着，容纳，举行，保持，认为\nn. 抓握，控制
+cut|cut|v. 切，割，削减，中断\nn. 伤口，削减，剪裁
+move|move|v. 移动，搬家，感动，推动\nn. 举动，步骤，搬迁
+open|open|v. 打开，开始营业，开启\nadj. 开着的，开放的，坦诚的
+show|show|v. 展示，表明，指给……看，带领\nn. 节目，演出，展览
+work|work|n. 工作，劳动，作品，职业\nv. 工作，运转，起作用，努力
+like|like|v. 喜欢，想要\nprep. 像，如同，例如\nadj. 相似的
+feel|feel|v. 感觉，觉得，触摸\nn. 感受，触感，气氛
+sound|sound|n. 声音，声响\nv. 听起来，发出声音\nadj. 健全的，可靠的，稳固的
+play|play|v. 玩，参加比赛，演奏，扮演，播放\nn. 戏剧，玩耍，比赛
+carry|carry|v. 携带，搬运，承载，传播，刊登
+help|help|v. 帮助，有助于，缓解\nn. 帮助，帮手
+stand|stand|v. 站立，容忍，位于，保持不变\nn. 立场，支架，摊位
+look|look|v. 看，寻找，看起来，面向\nn. 神情，外表，看一眼
+mean|mean|v. 意思是，意味着，打算\nadj. 吝啬的，刻薄的，平均的\nn. 平均数
+means|means|n. 方式，手段，财力（单复数同形）\nv. 意味着（mean 的第三人称单数）
+change|change|v. 改变，变化，更换，换乘\nn. 变化，改变，零钱，找零
+last|last|adj. 最后的，上一个的\nadv. 最后，上一次\nv. 持续，耐用
+point|point|n. 要点，观点，分数，地点，小数点\nv. 指向，指出
+kind|kind|adj. 友善的，体贴的\nn. 种类，类型
+behind|behind|prep. 在……后面，落后于，在……背后\nadv. 在后面，落后
+include|include|v. 包括，包含，把……算在内
+true|true|adj. 真实的，正确的，忠实的
+rarely|rarely|adv. 很少，难得
+knee|knee|n. 膝盖，膝部
+jerk|jerk|n. 猛然一动，急拉，讨厌的人（非正式）\nv. 猛拉，急动
+automatic|automatic|adj. 自动的，不由自主的，必然发生的
+reaction|reaction|n. 反应，回应，反作用，化学反应
+without|without|prep. 没有，缺少，不做某事
+artificial|artificial|adj. 人造的，人工的，假装的
+learning|learning|n. 学习，学问，知识\nv. 正在学习（learn 的现在分词）
+swimming|swimming|n. 游泳，游泳运动\nv. 正在游泳（swim 的现在分词）
+act|act|v. 行动，表现，表演，起作用\nn. 行为，法案，戏剧的一幕
+article|article|n. 文章，物品，条款，冠词
+speech|speech|n. 演讲，说话，言语，说话方式
+build|build|v. 建造，建立，逐渐增强\nn. 体格，身材
+think|think|v. 思考，认为，想起，打算
+term|term|n. 词语，术语，期限，学期，条款\nv. 称为，把……叫作
+source|source|n. 来源，源头，消息来源，资料出处\nv. 采购，获取
+machine|machine|n. 机器，机械装置\nv. 用机器加工
+branch|branch|n. 树枝，分支，分店，分部\nv. 分叉，分岔
+information|information|n. 信息，资料，消息（不可数）
+high|high|adj. 高的，高水平的，高昂的\nadv. 在高处，向上\nn. 高点，最高水平
+lie|lie|v. 躺，位于，处于（过去式 lay），说谎（过去式 lied）\nn. 谎言
+board|board|n. 板，董事会，委员会，膳食\nv. 登上车船或飞机，寄宿
+display|display|v. 显示，展示，表现\nn. 陈列，展示，显示屏
+interface|interface|n. 界面，接口，接触面\nv. 相互连接
+muscle|muscle|n. 肌肉，力量
+match|match|n. 比赛，匹配的人或物，火柴\nv. 匹配，与……相配，赶得上
+hard|hard|adj. 困难的，坚硬的，严厉的\nadv. 努力地，猛烈地
+away|away|adv. 离开，在远处，距离……远
+real|real|adj. 真的，真实的，实际的
+really|really|adv. 真正地，确实，很，非常
+off|off|adv. 离开，关掉，脱下，休息\nprep. 离开，从……去掉，距……不远\nadj. 关闭的，休息的
+please|please|adv. 请\nv. 使高兴，使满意
+watch|watch|v. 观看，留意，照看\nn. 手表，值班，监视
+fine|fine|adj. 很好，健康的，精细的，晴朗的\nn. 罚款\nv. 处以罚款
+free|free|adj. 自由的，免费的，空闲的\nv. 释放，腾出
+end|end|n. 末尾，终点，结束\nv. 结束，终止
+company|company|n. 公司，陪伴，同伴
+heart|heart|n. 心脏，内心，中心，要点
+place|place|n. 地方，位置，名次，住所\nv. 放置，安排，下订单
+main|main|adj. 主要的，最重要的\nn. 主管道，干线
+early|early|adv. 提早，在早期\nadj. 早的，初期的
+effect|effect|n. 影响，效果，作用\nv. 使发生，实现（正式用法）
+affect|affect|v. 影响，感动，使发生变化
+matter|matter|n. 事情，问题，物质\nv. 要紧，有关系
+report|report|n. 报告，报道，成绩单\nv. 报告，报道，报到
+question|question|n. 问题，疑问，话题\nv. 询问，质疑
+type|type|n. 类型，品种，字体\nv. 打字，输入
+study|study|v. 学习，研究，仔细观察\nn. 学习，研究，书房
+cause|cause|n. 原因，事业，目标\nv. 引起，导致
+result|result|n. 结果，成绩，后果\nv. 导致，由……产生
+common|common|adj. 常见的，共同的，普通的
+ability|ability|n. 能力，才能
+research|research|n. 研究，调查（通常不可数）\nv. 研究，调查
+official|official|adj. 官方的，正式的\nn. 官员，负责人
+public|public|adj. 公共的，公开的，公众的\nn. 公众
+travel|travel|v. 旅行，行进，传播\nn. 旅行，出行
+natural|natural|adj. 自然的，天然的，正常的，天生的
+difficult|difficult|adj. 困难的，难以处理的
+energy|energy|n. 能量，能源，精力
+view|view|n. 看法，观点，景色，视野\nv. 看待，观看

@@ -1,0 +1,1186 @@
+# Key | US | UK | Sense | listen in context
+read|riːd|riːd|动词原形、现在时 · 读|I read a book every evening.
+read|red|red|过去式、过去分词 · 读过|I read that book yesterday.
+record|ˈrekɚd|ˈrekɔːd|名词 · 记录、唱片|That was a new world record.
+record|rɪˈkɔːrd|rɪˈkɔːd|动词 · 录制|Please record your voice.
+present|ˈprezənt|ˈprezənt|名词、形容词 · 礼物、现在的|I bought you a present.
+present|prɪˈzent|prɪˈzent|动词 · 展示、提交|We will present the results tomorrow.
+lead|liːd|liːd|动词、名词 · 带领、领先|Let me lead the way.
+lead|led|led|名词 · 铅|The old pipes were made of lead.
+live|lɪv|lɪv|动词 · 居住、生活|I live near the ocean.
+live|laɪv|laɪv|形容词、副词 · 现场的|The café has live music.
+wind|wɪnd|wɪnd|名词 · 风|A cold wind blew across the lake.
+wind|waɪnd|waɪnd|动词 · 缠绕、上发条|I need to wind my watch.
+tear|tɪr|tɪə|名词 · 眼泪|A tear rolled down her cheek.
+tear|ter|teə|动词、名词 · 撕开、裂口|Please tear the paper in half.
+minute|ˈmɪnɪt|ˈmɪnɪt|名词 · 分钟|I'll be there in a minute.
+minute|maɪˈnuːt|maɪˈnjuːt|形容词 · 极小的|She noticed a minute difference.
+desert|ˈdezɚt|ˈdezət|名词 · 沙漠|The desert is cold at night.
+desert|dɪˈzɝːt|dɪˈzɜːt|动词 · 抛弃|I would never desert a friend.
+object|ˈɑːbdʒekt|ˈɒbdʒekt|名词 · 物体、对象|I saw a bright object in the sky.
+object|əbˈdʒekt|əbˈdʒekt|动词 · 反对|I object to that decision.
+use|juːz|juːz|动词 · 使用|Can I use your phone?
+use|juːs|juːs|名词 · 用途|This room is in use.
+close|kloʊz|kləʊz|动词 · 关上|Please close the window.
+close|kloʊs|kləʊs|形容词 · 接近的、亲密的|She's a close friend of mine.
+content|ˈkɑːntent|ˈkɒntent|名词 · 内容|I like the content of this book.
+content|kənˈtent|kənˈtent|形容词 · 满足的|I'm content with my life.
+produce|prəˈduːs|prəˈdjuːs|动词 · 生产|These trees produce fruit in spring.
+produce|ˈproʊduːs|ˈprɒdjuːs|名词 · 农产品|The market sells fresh produce.
+project|ˈprɑːdʒekt|ˈprɒdʒekt|名词 · 项目|We've finished the project.
+project|prəˈdʒekt|prəˈdʒekt|动词 · 投射|Can you project the image onto the wall?
+conduct|kənˈdʌkt|kənˈdʌkt|动词 · 进行、指挥|We will conduct a survey.
+conduct|ˈkɑːndʌkt|ˈkɒndʌkt|名词 · 行为|Please read our code of conduct.
+contract|ˈkɑːntrækt|ˈkɒntrækt|名词 · 合同|They signed the contract.
+contract|kənˈtrækt|kənˈtrækt|动词 · 收缩|Most metals contract as they cool.
+increase|ɪnˈkriːs|ɪnˈkriːs|动词 · 增加|We need to increase production.
+increase|ˈɪŋkriːs|ˈɪŋkriːs|名词 · 增长|There was a sharp increase in sales.
+decrease|dɪˈkriːs|dɪˈkriːs|动词 · 减少|Costs should decrease over time.
+decrease|ˈdiːkriːs|ˈdiːkriːs|名词 · 下降|We saw a decrease in demand.
+permit|pɚˈmɪt|pəˈmɪt|动词 · 允许|We permit visitors to take photographs.
+permit|ˈpɝːmɪt|ˈpɜːmɪt|名词 · 许可证|You need a parking permit.
+refuse|rɪˈfjuːz|rɪˈfjuːz|动词 · 拒绝|I had to refuse the offer.
+refuse|ˈrefjuːs|ˈrefjuːs|名词 · 垃圾|The city collects household refuse.
+address|ˈædres|əˈdres|名词 · 地址（美音也可重读第二音节）|What is your email address?
+address|əˈdres|əˈdres|动词 · 处理、致辞|We need to address this problem.
+perfect|ˈpɝːfɪkt|ˈpɜːfɪkt|形容词 · 完美的|It's a perfect day for a picnic.
+perfect|pɚˈfekt|pəˈfekt|动词 · 使完善|She worked hard to perfect her technique.
+graduate|ˈɡrædʒuət|ˈɡrædʒuət|名词 · 毕业生|He's a recent college graduate.
+graduate|ˈɡrædʒueɪt|ˈɡrædʒueɪt|动词 · 毕业|I graduate next year.
+separate|ˈseprət|ˈseprət|形容词 · 分开的|We stayed in separate rooms.
+separate|ˈsepəreɪt|ˈsepəreɪt|动词 · 分开|Separate the eggs before mixing.
+elaborate|ɪˈlæbərət|ɪˈlæbərət|形容词 · 精心设计的、复杂的|They made an elaborate plan.
+elaborate|ɪˈlæbəreɪt|ɪˈlæbəreɪt|动词 · 详细说明|Could you elaborate on that?
+estimate|ˈestəmət|ˈestɪmət|名词 · 估计|Can you give me a rough estimate?
+estimate|ˈestəmeɪt|ˈestɪmeɪt|动词 · 估计|Let's estimate the cost.
+export|ˈekspɔːrt|ˈekspɔːt|名词 · 出口商品|Coffee is a major export.
+export|ɪkˈspɔːrt|ɪkˈspɔːt|动词 · 出口|We export fruit to Europe.
+import|ˈɪmpɔːrt|ˈɪmpɔːt|名词 · 进口商品|Coffee is an important import.
+import|ɪmˈpɔːrt|ɪmˈpɔːt|动词 · 进口|They import tea from China.
+transport|ˈtrænspɔːrt|ˈtrænspɔːt|名词 · 交通运输|Public transport is reliable.
+transport|trænˈspɔːrt|trænˈspɔːt|动词 · 运输|We transport the fruit by rail.
+contrast|ˈkɑːntræst|ˈkɒntrɑːst|名词 · 对比|There's a striking contrast between the pictures.
+contrast|kənˈtræst|kənˈtrɑːst|动词 · 对照|Compare and contrast the two poems.
+bass|beɪs|beɪs|名词 · 低音、贝斯|She plays bass in a band.
+bass|bæs|bæs|名词 · 鲈鱼|They caught a large bass in the lake.
+bow|boʊ|bəʊ|名词 · 蝴蝶结|She tied the ribbon in a bow.
+bow|baʊ|baʊ|动词 · 鞠躬|The performers bow to the audience.
+row|roʊ|rəʊ|名词 · 一排|We sat in the front row.
+row|raʊ|raʊ|名词 · 争吵，常见于英式用法|They had a row about money.
+explore|ɪkˈsplɔːr|ɪkˈsplɔː
+approach|əˈproʊtʃ|əˈprəʊtʃ
+balance|ˈbæləns|ˈbæləns
+curious|ˈkjʊriəs|ˈkjʊəriəs
+opportunity|ˌɑːpɚˈtuːnəti|ˌɒpəˈtjuːnəti
+journey|ˈdʒɝːni|ˈdʒɜːni
+achieve|əˈtʃiːv|əˈtʃiːv
+challenge|ˈtʃælɪndʒ|ˈtʃælɪndʒ
+benefit|ˈbenəfɪt|ˈbenɪfɪt
+focus|ˈfoʊkəs|ˈfəʊkəs
+effort|ˈefɚt|ˈefət
+essential|ɪˈsenʃəl|ɪˈsenʃəl
+improve|ɪmˈpruːv|ɪmˈpruːv
+maintain|meɪnˈteɪn|meɪnˈteɪn
+available|əˈveɪləbəl|əˈveɪləbəl
+resource|ˈriːsɔːrs|rɪˈzɔːs
+discover|dɪˈskʌvɚ|dɪˈskʌvə
+adapt|əˈdæpt|əˈdæpt
+experience|ɪkˈspɪriəns|ɪkˈspɪəriəns
+beyond|biˈjɑːnd|biˈjɒnd
+encourage|ɪnˈkɝːɪdʒ|ɪnˈkʌrɪdʒ
+confident|ˈkɑːnfɪdənt|ˈkɒnfɪdənt
+patient|ˈpeɪʃənt|ˈpeɪʃənt
+purpose|ˈpɝːpəs|ˈpɜːpəs
+imagine|ɪˈmædʒɪn|ɪˈmædʒɪn
+visible|ˈvɪzəbəl|ˈvɪzəbəl
+protect|prəˈtekt|prəˈtekt
+consider|kənˈsɪdɚ|kənˈsɪdə
+inspire|ɪnˈspaɪr|ɪnˈspaɪə
+perspective|pɚˈspektɪv|pəˈspektɪv
+significant|sɪɡˈnɪfɪkənt|sɪɡˈnɪfɪkənt
+strategy|ˈstrætədʒi|ˈstrætədʒi
+precise|prɪˈsaɪs|prɪˈsaɪs
+evidence|ˈevɪdəns|ˈevɪdəns
+diverse|daɪˈvɝːs|daɪˈvɜːs
+sufficient|səˈfɪʃənt|səˈfɪʃənt
+destination|ˌdestəˈneɪʃən|ˌdestɪˈneɪʃən
+subtle|ˈsʌtəl|ˈsʌtəl
+abundant|əˈbʌndənt|əˈbʌndənt
+meticulous|məˈtɪkjələs|məˈtɪkjələs
+ambiguous|æmˈbɪɡjuəs|æmˈbɪɡjuəs
+resilient|rɪˈzɪliənt|rɪˈzɪliənt
+flourish|ˈflɝːɪʃ|ˈflʌrɪʃ
+island|ˈaɪlənd|ˈaɪlənd
+ocean|ˈoʊʃən|ˈəʊʃən
+beach|biːtʃ|biːtʃ
+airport|ˈerpɔːrt|ˈeəpɔːt
+ticket|ˈtɪkɪt|ˈtɪkɪt
+passport|ˈpæspɔːrt|ˈpɑːspɔːt
+reservation|ˌrezɚˈveɪʃən|ˌrezəˈveɪʃən
+luggage|ˈlʌɡɪdʒ|ˈlʌɡɪdʒ
+departure|dɪˈpɑːrtʃɚ|dɪˈpɑːtʃə
+platform|ˈplætfɔːrm|ˈplætfɔːm
+deadline|ˈdedlaɪn|ˈdedlaɪn
+feedback|ˈfiːdbæk|ˈfiːdbæk
+budget|ˈbʌdʒɪt|ˈbʌdʒɪt
+priority|praɪˈɔːrəti|praɪˈɒrəti
+meeting|ˈmiːtɪŋ|ˈmiːtɪŋ
+collaborate|kəˈlæbəreɪt|kəˈlæbəreɪt
+lighthouse|ˈlaɪthaʊs|ˈlaɪthaʊs
+breeze|briːz|briːz
+horizon|həˈraɪzən|həˈraɪzən
+harbor|ˈhɑːrbɚ|ˈhɑːbə
+serendipity|ˌserənˈdɪpəti|ˌserənˈdɪpəti
+unbelievable|ˌʌnbɪˈliːvəbəl|ˌʌnbɪˈliːvəbəl
+unhappiness|ʌnˈhæpinəs|ʌnˈhæpinəs
+comfortable|ˈkʌmftəbəl|ˈkʌmftəbəl
+pronunciation|prəˌnʌnsiˈeɪʃən|prəˌnʌnsiˈeɪʃən
+interesting|ˈɪntrəstɪŋ|ˈɪntrəstɪŋ
+often|ˈɔːfən|ˈɒfən
+tomato|təˈmeɪtoʊ|təˈmɑːtəʊ
+schedule|ˈskedʒuːl|ˈʃedjuːl
+either|ˈiːðɚ|ˈaɪðə
+fast|fæst|fɑːst
+water|ˈwɑːtɚ|ˈwɔːtə
+library|ˈlaɪbreri|ˈlaɪbrəri
+vegetable|ˈvedʒtəbəl|ˈvedʒtəbəl
+apple|ˈæpəl|ˈæpəl
+banana|bəˈnænə|bəˈnɑːnə
+dictionary|ˈdɪkʃəneri|ˈdɪkʃənəri
+# Additional corrections for compounds, inflections, rare vocabulary and old encodings
+waggon|ˈwæɡən|ˈwæɡən
+living-room|ˈlɪvɪŋ ruːm|ˈlɪvɪŋ ruːm
+world-wide|ˌwɝːldˈwaɪd|ˌwɜːldˈwaɪd
+sitting-room|ˈsɪtɪŋ ruːm|ˈsɪtɪŋ ruːm
+co-operation|koʊˌɑːpəˈreɪʃən|kəʊˌɒpəˈreɪʃən
+fund-raising|ˈfʌndˌreɪzɪŋ|ˈfʌndˌreɪzɪŋ
+high-rise|ˈhaɪˌraɪz|ˈhaɪˌraɪz
+open-book|ˌoʊpənˈbʊk|ˌəʊpənˈbʊk
+phone-in|ˈfoʊn ɪn|ˈfəʊn ɪn
+water-proof|ˈwɑːtɚpruːf|ˈwɔːtəpruːf
+water-skiing|ˈwɑːtɚ skiːɪŋ|ˈwɔːtə skiːɪŋ
+courteously|ˈkɝːtiəsli|ˈkɜːtiəsli
+barrenness|ˈbærənnəs|ˈbærənnəs
+interconnecting|ˌɪntɚkəˈnektɪŋ|ˌɪntəkəˈnektɪŋ
+saltiness|ˈsɔːltinəs|ˈsɔːltinəs
+avocational|ˌævəˈkeɪʃənəl|ˌævəˈkeɪʃənəl
+eclat|eɪˈklɑː|eɪˈklɑː
+despoiler|dɪˈspɔɪlɚ|dɪˈspɔɪlə
+eye-catching|ˈaɪˌkætʃɪŋ|ˈaɪˌkætʃɪŋ
+far-reaching|ˌfɑːrˈriːtʃɪŋ|ˌfɑːˈriːtʃɪŋ
+ultrasonics|ˌʌltrəˈsɑːnɪks|ˌʌltrəˈsɒnɪks
+herpetologist|ˌhɝːpəˈtɑːlədʒɪst|ˌhɜːpəˈtɒlədʒɪst
+befuddlement|bɪˈfʌdəlmənt|bɪˈfʌdəlmənt
+indispensability|ˌɪndɪspensəˈbɪləti|ˌɪndɪspensəˈbɪləti
+double-cross|ˌdʌbəlˈkrɔːs|ˌdʌbəlˈkrɒs
+down-to-earth|ˌdaʊn tu ˈɝːθ|ˌdaʊn tu ˈɜːθ
+even-tempered|ˌiːvənˈtempɚd|ˌiːvənˈtempəd
+factorable|ˈfæktərəbəl|ˈfæktərəbəl
+four-poster|ˌfɔːrˈpoʊstɚ|ˌfɔːˈpəʊstə
+full-bodied|ˌfʊlˈbɑːdid|ˌfʊlˈbɒdid
+heavy-handedness|ˌheviˈhændɪdnəs|ˌheviˈhændɪdnəs
+judiciousness|dʒuːˈdɪʃəsnəs|dʒuːˈdɪʃəsnəs
+maculated|ˈmækjəleɪtɪd|ˈmækjʊleɪtɪd
+muniments|ˈmjuːnəmənts|ˈmjuːnɪmənts
+nippers|ˈnɪpɚz|ˈnɪpəz
+oafishness|ˈoʊfɪʃnəs|ˈəʊfɪʃnəs
+off-key|ˌɔːfˈkiː|ˌɒfˈkiː
+palings|ˈpeɪlɪŋz|ˈpeɪlɪŋz
+shiftiness|ˈʃɪftinəs|ˈʃɪftinəs
+unscrupulousness|ʌnˈskruːpjələsnəs|ʌnˈskruːpjələsnəs
+well-groomed|ˌwelˈɡruːmd|ˌwelˈɡruːmd
+organiser|ˈɔːrɡənaɪzɚ|ˈɔːɡənaɪzə
+workmate|ˈwɝːkmeɪt|ˈwɜːkmeɪt
+permanently|ˈpɝːmənəntli|ˈpɜːmənəntli
+conversely|ˈkɑːnvɝːsli|ˈkɒnvɜːsli
+exactly|ɪɡˈzæktli|ɪɡˈzæktli
+granddaughter|ˈɡrændɔːtɚ|ˈɡrændɔːtə
+telegram|ˈteləɡræm|ˈtelɪɡræm
+god|ɡɑːd|ɡɒd
+linguistic|lɪŋˈɡwɪstɪk|lɪŋˈɡwɪstɪk
+universally|ˌjuːnəˈvɝːsəli|ˌjuːnɪˈvɜːsəli
+strangler|ˈstræŋɡlɚ|ˈstræŋɡlə
+cigaret|ˈsɪɡəret|ˌsɪɡəˈret
+vitamine|ˈvaɪtəmɪn|ˈvɪtəmɪn
+psychiatric|ˌsaɪkiˈætrɪk|ˌsaɪkiˈætrɪk
+geographic|ˌdʒiːəˈɡræfɪk|ˌdʒiːəˈɡræfɪk
+pragmatic|præɡˈmætɪk|præɡˈmætɪk
+postgraduate|ˌpoʊstˈɡrædʒuət|ˌpəʊstˈɡrædʒuət
+grate|ɡreɪt|ɡreɪt
+meagre|ˈmiːɡɚ|ˈmiːɡə
+monologue|ˈmɑːnəlɔːɡ|ˈmɒnəlɒɡ
+misgiving|ˌmɪsˈɡɪvɪŋ|ˌmɪsˈɡɪvɪŋ
+childcare|ˈtʃaɪldker|ˈtʃaɪldkeə
+healthcare|ˈhelθker|ˈhelθkeə
+existing|ɪɡˈzɪstɪŋ|ɪɡˈzɪstɪŋ
+first-aid|ˌfɝːstˈeɪd|ˌfɜːstˈeɪd
+psycholinguistics|ˌsaɪkoʊlɪŋˈɡwɪstɪks|ˌsaɪkəʊlɪŋˈɡwɪstɪks
+wollongong|ˈwʊlənɡɔːŋ|ˈwʊlənɡɒŋ
+categorize|ˈkætəɡəraɪz|ˈkætɪɡəraɪz
+lagoon|ləˈɡuːn|ləˈɡuːn
+journalistic|ˌdʒɝːnəˈlɪstɪk|ˌdʒɜːnəˈlɪstɪk
+electromagnetic|ɪˌlektroʊmæɡˈnetɪk|ɪˌlektrəʊmæɡˈnetɪk
+gamma|ˈɡæmə|ˈɡæmə
+pedagogical|ˌpedəˈɡɑːdʒɪkəl|ˌpedəˈɡɒdʒɪkəl
+discernible|dɪˈsɝːnəbəl|dɪˈsɜːnəbəl
+autobiographical|ˌɔːtəbaɪəˈɡræfɪkəl|ˌɔːtəbaɪəˈɡræfɪkəl
+exhausting|ɪɡˈzɔːstɪŋ|ɪɡˈzɔːstɪŋ
+discerning|dɪˈsɝːnɪŋ|dɪˈsɜːnɪŋ
+revitalization|riːˌvaɪtələˈzeɪʃən|riːˌvaɪtəlaɪˈzeɪʃən
+hummingbird|ˈhʌmɪŋbɝːd|ˈhʌmɪŋbɜːd
+converter|kənˈvɝːtɚ|kənˈvɜːtə
+fragmentary|ˈfræɡməntəri|ˈfræɡməntəri
+herder|ˈhɝːdɚ|ˈhɜːdə
+disfigure|dɪsˈfɪɡjɚ|dɪsˈfɪɡə
+topographical|ˌtɑːpəˈɡræfɪkəl|ˌtɒpəˈɡræfɪkəl
+phlegmatic|fleɡˈmætɪk|fleɡˈmætɪk
+glandular|ˈɡlændʒəlɚ|ˈɡlændʒələ
+gilding|ˈɡɪldɪŋ|ˈɡɪldɪŋ
+fungi|ˈfʌndʒaɪ|ˈfʌŋɡaɪ
+per capita|pɚ ˈkæpɪtə|pə ˈkæpɪtə
+prorogue|proʊˈroʊɡ|prəˈrəʊɡ
+mogul|ˈmoʊɡəl|ˈməʊɡəl
+signatory|ˈsɪɡnətɔːri|ˈsɪɡnətəri
+discriminatory|dɪˈskrɪmənətɔːri|dɪˈskrɪmɪnətəri
+glitch|ɡlɪtʃ|ɡlɪtʃ
+goodwill|ˌɡʊdˈwɪl|ˌɡʊdˈwɪl
+grueling|ˈɡruːəlɪŋ|ˈɡruːəlɪŋ
+quagmire|ˈkwæɡmaɪr|ˈkwæɡmaɪə
+regress|rɪˈɡres|rɪˈɡres
+niggling|ˈnɪɡlɪŋ|ˈnɪɡlɪŋ
+dregs|dreɡz|dreɡz
+grounded|ˈɡraʊndɪd|ˈɡraʊndɪd
+gangly|ˈɡæŋɡli|ˈɡæŋɡli
+denouement|ˌdeɪnuːˈmɑːn|deɪˈnuːmɒ̃
+filigree|ˈfɪləɡriː|ˈfɪlɪɡriː
+typographical|ˌtaɪpəˈɡræfɪkəl|ˌtaɪpəˈɡræfɪkəl
+cognate|ˈkɑːɡneɪt|ˈkɒɡneɪt
+bugaboo|ˈbʌɡəbuː|ˈbʌɡəbuː
+gusher|ˈɡʌʃɚ|ˈɡʌʃə
+petulance|ˈpetʃələns|ˈpetʃələns
+jingoism|ˈdʒɪŋɡoʊɪzəm|ˈdʒɪŋɡəʊɪzəm
+draftsmanship|ˈdræftsmənʃɪp|ˈdrɑːftsmənʃɪp
+skullduggery|skʌlˈdʌɡəri|skʌlˈdʌɡəri
+discography|dɪˈskɑːɡrəfi|dɪˈskɒɡrəfi
+inadvertence|ˌɪnədˈvɝːtəns|ˌɪnədˈvɜːtəns
+astigmatic|ˌæstɪɡˈmætɪk|ˌæstɪɡˈmætɪk
+divagate|ˈdaɪvəɡeɪt|ˈdaɪvəɡeɪt
+engrossment|ɪnˈɡroʊsmənt|ɪnˈɡrəʊsmənt
+gynaecocracy|ˌɡaɪnɪˈkɑːkrəsi|ˌɡaɪnɪˈkɒkrəsi
+long-winded|ˌlɔːŋˈwɪndɪd|ˌlɒŋˈwɪndɪd
+undergird|ˌʌndɚˈɡɝːd|ˌʌndəˈɡɜːd
+ungrudging|ʌnˈɡrʌdʒɪŋ|ʌnˈɡrʌdʒɪŋ
+grandchild|ˈɡræntʃaɪld|ˈɡræntʃaɪld
+granny|ˈɡræni|ˈɡræni
+grandpa|ˈɡrænpɑː|ˈɡrænpɑː
+schoolbag|ˈskuːlbæɡ|ˈskuːlbæɡ
+recognise|ˈrekəɡnaɪz|ˈrekəɡnaɪz
+rugby|ˈrʌɡbi|ˈrʌɡbi
+photographer|fəˈtɑːɡrəfɚ|fəˈtɒɡrəfə
+seagull|ˈsiːɡʌl|ˈsiːɡʌl
+sunburnt|ˈsʌnbɝːnt|ˈsʌnbɜːnt
+denunciate|dɪˈnʌnsieɪt|dɪˈnʌnsieɪt
+daubster|ˈdɔːbstɚ|ˈdɔːbstə
+adlib|ˈæd lɪb|ˈæd lɪb
+pithiness|ˈpɪθinəs|ˈpɪθinəs
+theatre|ˈθiətɝ|ˈθɪətə
+videotape|ˈvɪdioʊˈteɪp|ˈvɪdiəʊteɪp
+firework|ˈfaɪrˌwɝk|ˈfaɪəwɜːk
+intellectually|ˌɪnəˈlɛktʃuəli|ˌɪntəˈlektʃuəli
+superficially|ˈsupɝˌfɪʃəli|ˌsuːpəˈfɪʃəli
+inversely|ˌɪnˈvɝsli|ɪnˈvɜːsli
+first-rate|ˌfɝˈstreɪt|ˌfɜːstˈreɪt
+grants|ˈɡrænts|ɡrɑːnts
+muted|ˈmjutɪd|ˈmjuːtɪd
+credentials|krəˈdɛnʃəlz|krəˈdenʃəlz
+website|ˈwɛbˌsaɪt|ˈwebsaɪt
+recycling|riˈsaɪkəlɪŋ|ˌriːˈsaɪklɪŋ
+roommate|ˈruˌmeɪt|ˈruːmmeɪt
+reinforced|ˌriɪnˈfɔrst|ˌriːɪnˈfɔːst
+accidents|ˈæksədənts|ˈæksɪdənts
+accommodations|əˌkɑməˈdeɪʃənz|əˌkɒməˈdeɪʃənz
+accountants|əˈkaʊntənts|əˈkaʊntənts
+advertisements|ˈædvɝˌtaɪzmənts|ədˈvɜːtɪsmənts
+agencies|ˈeɪdʒənsiz|ˈeɪdʒənsiz
+antibiotics|ˌæntaɪbaɪˈɑtɪks|ˌæntibaɪˈɒtɪks
+areas|ˈɛriəz|ˈeəriəz
+assignments|əˈsaɪnmənts|əˈsaɪnmənts
+beginners|bɪˈɡɪnɝz|bɪˈɡɪnəz
+bicycles|ˈbaɪsɪkəlz|ˈbaɪsɪkəlz
+brothers|ˈbrəðɝz|ˈbrʌðəz
+candles|ˈkændəlz|ˈkændəlz
+cheaper|ˈtʃipɝ|ˈtʃiːpə
+clients|ˈklaɪənts|ˈklaɪənts
+companies|ˈkəmpəˌniz|ˈkʌmpəniz
+diplomas|dɪˈploʊməz|dɪˈpləʊməz
+examples|ɪɡˈzæmpəlz|ɪɡˈzɑːmpəlz
+exams|ɪɡˈzæmz|ɪɡˈzæmz
+factories|ˈfæktɝiz|ˈfæktəriz
+falcons|ˈfælkənz|ˈfɔːlkənz
+families|ˈfæməliz|ˈfæməliz
+firms|ˈfɝmz|fɜːmz
+full-time|ˈfʊlˌtaɪm|ˌfʊlˈtaɪm
+governments|ˈɡəvɝmənts|ˈɡʌvənmənts
+hard-working|ˌhɑrdhˈwɝkɪŋ|ˌhɑːdˈwɜːkɪŋ
+hobbies|ˈhɑbiz|ˈhɒbiz
+imports|ˈɪmˌpɔrts|ˈɪmpɔːts
+institutes|ˈɪnstəˌtuts|ˈɪnstɪtjuːts
+levels|ˈlɛvəlz|ˈlevəlz
+libraries|ˈlaɪbrɛˌriz|ˈlaɪbrəriz
+lions|ˈlaɪənz|ˈlaɪənz
+loans|ˈloʊnz|ləʊnz
+majors|ˈmeɪdʒɝz|ˈmeɪdʒəz
+meals|ˈmilz|miːlz
+measurements|ˈmɛʒɝmənts|ˈmeʒəmənts
+nationalities|ˌnæʃəˈnælɪtiz|ˌnæʃəˈnælətiz
+occupants|ˈɑkjəpənts|ˈɒkjəpənts
+options|ˈɑpʃənz|ˈɒpʃənz
+part-time|ˈpɑrtˈtaɪm|ˌpɑːtˈtaɪm
+patients|ˈpeɪʃənts|ˈpeɪʃənts
+patterns|ˈpætɝnz|ˈpætənz
+photos|ˈfoʊˌtoʊz|ˈfəʊtəʊz
+pictures|ˈpɪktʃɝz|ˈpɪktʃəz
+professions|prəˈfɛʃənz|prəˈfeʃənz
+refreshments|rəˈfrɛʃmənts|rɪˈfreʃmənts
+residents|ˈrɛzɪdənts|ˈrezɪdənts
+resources|ˈrisɔrsɪz|rɪˈzɔːsɪz
+retails|ˈriˌteɪlz|ˈriːteɪlz
+risks|ˈrɪsks|rɪsks
+robots|ˈroʊˌbɑts|ˈrəʊbɒts
+sizes|ˈsaɪzəz|ˈsaɪzɪz
+snacks|ˈsnæks|snæks
+styles|ˈstaɪlz|staɪlz
+subtitles|ˈsəbˌtaɪtəlz|ˈsʌbtaɪtəlz
+tables|ˈteɪbəlz|ˈteɪbəlz
+techniques|tɛkˈniks|tekˈniːks
+temples|ˈtɛmpəlz|ˈtempəlz
+tiles|ˈtaɪlz|taɪlz
+travelers|ˈtrævəlɝz|ˈtrævələz
+trends|ˈtrɛndz|trendz
+vacancies|ˈveɪkənsiz|ˈveɪkənsiz
+videos|ˈvɪdioʊz|ˈvɪdiəʊz
+weekdays|ˈwikˌdeɪz|ˈwiːkdeɪz
+affordable|əˈfɔrdəbəl|əˈfɔːdəbəl
+specialized|ˈspɛʃəˌlaɪzd|ˈspeʃəlaɪzd
+exceptionally|ɪkˈsɛpʃənəli|ɪkˈsepʃənəli
+genetically|dʒəˈnɛtɪkli|dʒəˈnetɪkli
+accompanying|əˈkəmpəniɪŋ|əˈkʌmpəniɪŋ
+sunglasses|ˈsənˌɡlæsɪz|ˈsʌnɡlɑːsɪz
+troubling|ˈtrəbəlɪŋ|ˈtrʌblɪŋ
+intentionally|ˌɪnˈtɛnʃənəli|ɪnˈtenʃənəli
+consciously|ˈkɑnʃəsli|ˈkɒnʃəsli
+notoriously|noʊˈtɔriəsli|nəʊˈtɔːriəsli
+pioneering|ˌpaɪəˈnɪrɪŋ|ˌpaɪəˈnɪərɪŋ
+coordinated|koʊˈɔrdəneɪtɪd|kəʊˈɔːdɪneɪtɪd
+adversely|ædˈvɝsli|ˈædvɜːsli
+awkwardly|ˈɔkwɝdli|ˈɔːkwədli
+strikingly|ˈstraɪkɪŋli|ˈstraɪkɪŋli
+meticulously|məˈtɪkjələsli|məˈtɪkjələsli
+entrenched|ɛnˈtrɛntʃt|ɪnˈtrentʃt
+tropics|ˈtrɑpɪks|ˈtrɒpɪks
+spectacularly|spɛkˈtækjəlɝli|spekˈtækjələli
+diligently|ˈdɪlədʒəntli|ˈdɪlɪdʒəntli
+inextricably|ˌɪˈnɛkstrɪˌkəbli|ˌɪnɪkˈstrɪkəbli
+stylized|ˈstaɪˌlaɪzd|ˈstaɪlaɪzd
+textured|ˈtɛkstʃɝd|ˈtekstʃəd
+supremely|suˈpriməli|suːˈpriːmli
+asymmetrical|ˌeɪsəˈmɛtrɪkəl|ˌeɪsɪˈmetrɪkəl
+sporadically|spɝˈædɪkli|spəˈrædɪkli
+sparingly|ˈspɛrɪŋli|ˈspeərɪŋli
+stubbornness|ˈstəbɝnəs|ˈstʌbənnəs
+strenuously|ˈstrɛnjuəsli|ˈstrenjuəsli
+turnpike|ˈtɝnˌpaɪk|ˈtɜːnpaɪk
+mechanized|ˈmɛkəˌnaɪzd|ˈmekənaɪzd
+prohibitively|proʊˈhɪbətɪvli|prəˈhɪbətɪvli
+reverently|ˈrɛvɝəntli|ˈrevərəntli
+cometary|ˈkɑməˌtɛri|ˈkɒmɪtəri
+lyrically|ˈlɪrɪkli|ˈlɪrɪkli
+fruitlessly|ˈfrutləsli|ˈfruːtləsli
+brawling|ˈbrɔlɪŋ|ˈbrɔːlɪŋ
+baby-sitter|ˈbeɪbiˌsɪtɝ|ˈbeɪbisɪtə
+hands-on|ˌhænˈzɔn|ˌhændzˈɒn
+laurels|ˈlɔrəlz|ˈlɒrəlz
+long-range|ˈlɔŋˈreɪndʒ|ˌlɒŋˈreɪndʒ
+multistory|ˈməltiˌstɔri|ˌmʌltiˈstɔːri
+rentable|ˈrɛntəbəl|ˈrentəbəl
+overriding|ˈoʊvɝˌraɪdɪŋ|ˌəʊvəˈraɪdɪŋ
+sprawling|ˈsprɔlɪŋ|ˈsprɔːlɪŋ
+muffled|ˈməfəld|ˈmʌfəld
+unregulated|ənˈrɛɡjəˌleɪtɪd|ʌnˈreɡjəleɪtɪd
+unjustified|ənˈdʒəstəˌfaɪd|ʌnˈdʒʌstɪfaɪd
+graduated|ˈɡrædʒəˌweɪtɪd|ˈɡrædʒueɪtɪd
+hyperactivity|ˌhaɪpɝækˈtɪvɪti|ˌhaɪpərækˈtɪvəti
+ruthlessness|ˈruθləsnəs|ˈruːθləsnəs
+naysayer|ˌneɪˈseɪɝ|ˈneɪseɪə
+garbled|ˈɡɑrbəld|ˈɡɑːbəld
+enlightening|ˌɛnˈlaɪtənɪŋ|ɪnˈlaɪtənɪŋ
+offstage|ˈɔfˈsteɪdʒ|ˌɒfˈsteɪdʒ
+stinginess|ˈstɪndʒinɪs|ˈstɪndʒinəs
+restiveness|ˈrɛstɪvnəs|ˈrestɪvnəs
+warranted|ˈwɔrəntɪd|ˈwɒrəntɪd
+artifacts|ˈɑrtəˌfækts|ˈɑːtɪfækts
+damped|ˈdæmpt|dæmpt
+filings|ˈfaɪlɪŋz|ˈfaɪlɪŋz
+full-blown|ˌfʊlˈbloʊn|ˌfʊlˈbləʊn
+inured|ˌɪnˈjʊrd|ɪˈnjʊəd
+qualms|ˈkwɑlmz|kwɑːmz
+scads|ˈskædz|skædz
+shavings|ˈʃeɪvɪŋz|ˈʃeɪvɪŋz
+tresses|ˈtrɛsɪz|ˈtresɪz
+hotdog|ˈhɑtˌdɔɡ|ˈhɒtdɒɡ
+dr|ˈdɑktɝ|ˈdɒktə
+workplace|ˈwɝkˌpleɪs|ˈwɜːkpleɪs
+puzzled|ˈpəzəld|ˈpʌzəld
+crossroads|ˈkrɔsˌroʊdz|ˈkrɒsrəʊdz
+mm|ˈmɪləmiːtɚ|ˈmɪlɪmiːtə
+workday|ˈwɝkˌdeɪ|ˈwɜːkdeɪ
+barbershop|ˈbɑrbɝˌʃɑp|ˈbɑːbəʃɒp
+walkman|ˈwɔkˌmæn|ˈwɔːkmən
+ballpoint|ˈbɔlpɔɪnt|ˈbɔːlpɔɪnt
+grandparents|ˈɡrændˌpɛrənts|ˈɡrænpeərənts
+repairs|riˈpɛrz|rɪˈpeəz
+analyse|ˈænəlaɪz|ˈænəlaɪz
+flavour|ˈfleɪvɚ|ˈfleɪvə
+favourable|ˈfeɪvərəbəl|ˈfeɪvərəbl
+aeroplane|ˈerəpleɪn|ˈeərəpleɪn
+vapour|ˈveɪpɚ|ˈveɪpə
+dishonour|dɪsˈɑːnɚ|disˈɔnə
+reflexion|rɪˈflekʃən|riˈflekʃən
+systematical|ˌsɪstəˈmætɪkəl|ˌsistiˈmætikəl
+motorway|ˈmoʊtɚweɪ|ˈməʊtəweɪ
+jewellery|ˈdʒuːəlri|ˈdʒuːəlri
+sceptical|ˈskeptɪkəl|ˈskeptikl
+pyjamas|pəˈdʒɑːməz|pəˈdʒɑːməs
+paralyse|ˈpærəlaɪz|ˈpærəlaɪs
+tradesman|ˈtreɪdzmən|ˈtreɪdzmən
+dependant|dɪˈpendənt|diˈpendənt
+northwards|ˈnɔːrθwɚdz|ˈnɔːθwədz
+gramophone|ˈɡræməfoʊn|ˈgræməfəʊn
+offence|əˈfens|əˈfens
+southwards|ˈsaʊθwɚdz|ˈsajθwədz
+faultless|ˈfɔːltləs|ˈfɔːltlis
+dully|ˈdʌlli|ˈdʌli
+regenerative|rɪˈdʒenərətɪv|riˈdʒenəreɪtiv
+pedlar|ˈpedlɚ|ˈpedlə
+dynamical|daɪˈnæmɪkəl|daɪˈnæmikəl
+accessary|əkˈsesəri|əkˈsesəri
+attent|əˈtent|əˈtent
+equipe|eɪˈkiːp|eˈkɪp
+second-hand|ˌsekəndˈhænd|ˈsekəndˈhænd
+tumour|ˈtuːmɚ|ˈtjuːmə
+rigour|ˈrɪɡɚ|ˈrigə
+appal|əˈpɔːl|əˈpɔːl
+genealogist|ˌdʒiːniˈælədʒɪst|ˌdʒiːniˈælədʒist
+maltreat|ˌmælˈtriːt|mælˈtriːt
+retrospection|ˌretrəˈspekʃən|ˌretrəˈspekʃən
+thriftless|ˈθrɪftləs|ˈθriftlis
+enrolment|ɪnˈroʊlmənt|inˈrəʊlmənt
+shoal|ʃoʊl|ʃəʊl
+reflectance|rɪˈflektəns|riˈflektəns
+memorise|ˈmeməraɪz|ˈmeməraɪz
+carcase|ˈkɑːrkəs|ˈkɑːkəs
+postcode|ˈpoʊstkoʊd|ˈpəʊstkəʊd
+photojournalism|ˌfoʊtoʊˈdʒɝːnəlɪzəm|ˌfəʊtəʊˈdʒɜːnəlizm
+soundproof|ˈsaʊndpruːf|ˈsaʊndpruːf
+unsocial|ʌnˈsoʊʃəl|ˈʌnˈsəʊʃəl
+coeducation|ˌkoʊedʒəˈkeɪʃən|ˌkəʊedjuˈkeɪʃən
+mischance|ˌmɪsˈtʃæns|ˌmisˈtʃæns
+cd-rom|ˌsiːdiːˈrɑːm|siːdiːˈrɔm
+drop-out|ˈdrɑːpaʊt|ˈdrɔpˌaʊt
+flourishment|ˈflɝːɪʃmənt|ˈflʌriʃmənt
+low-risk|ˌloʊˈrɪsk|ləʊ risk
+non-drinker|ˌnɑːnˈdrɪŋkɚ|ˈnɒndrˈɪŋkər
+self-discipline|ˌselfˈdɪsəplɪn|ˈselfˈdisiplin
+water-clock|ˈwɔːtɚklɑːk|ˈwɔːtərklˈɒk
+potentiality|pəˌtenʃiˈæləti|pəʊ.tenʃiˈæliti
+trespasser|ˈtrespəsɚ|ˈtrespəsə
+chilli|ˈtʃɪli|ˈtʃili
+portraiture|ˈpɔːrtrətʃɚ|ˈpɔːtritʃə
+luminosity|ˌluːməˈnɑːsəti|ˌluːmiˈnɒsiti
+bandanna|bænˈdænə|bænˈdænə
+neurotransmitter|ˌnʊroʊtrænzˈmɪtɚ|ˌnjuərətrænsˈmitə
+supplementation|ˌsʌpləmenˈteɪʃən|ˌsʌplimenˈteɪʃən
+lithosphere|ˈlɪθəsfɪr|ˈliθəʊ.sfiə
+pollinator|ˈpɑːləneɪtɚ|ˈpɒlɪneɪtə
+unselfish|ʌnˈselfɪʃ|ˌʌnˈselfiʃ
+subjection|səbˈdʒekʃən|səbˈdʒekʃən
+rashly|ˈræʃli|ˈræʃli
+iconographic|ˌaɪkənəˈɡræfɪk|aɪ.kɔnəˈɡræfik
+paddler|ˈpædlɚ|ˈpædlɚ
+cabinetmaker|ˈkæbənətˌmeɪkɚ|ˈkæbinit.meɪkə
+watercourse|ˈwɔːtɚkɔːrs|ˈwɒtəkɔːs
+ravish|ˈrævɪʃ|ˈræviʃ
+portraitist|ˈpɔːrtrətɪst|ˈpɔːtreɪtist
+coffeepot|ˈkɑːfipɑːt|ˈkɑfipɔt
+escapist|ɪˈskeɪpɪst|isˈkeɪpist
+eclecticism|ɪˈklektəsɪzəm|ekˈlektisizm
+funereal|fjuˈnɪriəl|fjuːˈniəriəl
+foghorn|ˈfɑːɡhɔːrn|ˈfɒghɔːn
+improviser|ˈɪmprəvaɪzɚ|ˈimprəvaɪzə
+impudent|ˈɪmpjədənt|ˈimpjudənt
+fortuitously|fɔːrˈtuːətəsli|fɔːˈtjuːɪtəslɪ
+assistantship|əˈsɪstəntʃɪp|əˈsɪstəntʃɪp
+photosphere|ˈfoʊtoʊsfɪr|ˈfəʊtəʊ.sfiə
+projectionist|prəˈdʒekʃənɪst|prəˈdʒekʃənist
+cession|ˈseʃən|ˈseʃən
+bicameral|baɪˈkæmərəl|baɪˈkæmərəl
+incorruptible|ˌɪnkəˈrʌptəbəl|ˌinkəˈrʌptibl
+unbridgeable|ʌnˈbrɪdʒəbəl|ˌʌnˈbridʒəbl
+endotoxin|ˌendoʊˈtɑːksɪn|ˌendəˈtɒksin
+matchless|ˈmætʃləs|ˈmætʃlis
+slake|sleɪk|sleɪk
+multicellular|ˌmʌltiˈseljəlɚ|ˌmʌltiˈseljulə
+seismograph|ˈsaɪzməɡræf|ˈsaɪzməgrɑːf
+enervate|ˈenɚveɪt|ˈenəveɪt
+seamount|ˈsiːmaʊnt|ˈsiːmaʊnt
+conjectural|kənˈdʒektʃərəl|kənˈdʒektʃərəl
+extemporaneous|ɪkˌstempəˈreɪniəs|ik.stempəˈreɪniəs
+slothful|ˈsloʊθfəl|ˈsləʊθful
+mainspring|ˈmeɪnsprɪŋ|ˈmeɪnspriŋ
+impracticality|ɪmˌpræktɪˈkæləti|imˌpræktiˈkæliti
+subtractive|səbˈtræktɪv|səbˈtræktiv
+trainload|ˈtreɪnloʊd|ˈtreɪnləʊd
+overbalance|ˌoʊvɚˈbæləns|ˌəʊvəˈbæləns
+unfertilized|ʌnˈfɝːtəlaɪzd|ˈʌnˈfɜːtilaɪzd
+sentimentalize|ˌsentəˈmentəlaɪz|ˌsentiˈmentəlaɪz
+symbology|sɪmˈbɑːlədʒi|simˈbɒlədʒi
+sentimentalism|ˌsentəˈmentəlɪzəm|ˌsentiˈmentəlizəm
+irresolute|ɪˈrezəluːt|iˈrezəluːt
+platitudinous|ˌplætəˈtuːdənəs|ˌplætiˈtjuːdinəs
+undistorted|ˌʌndɪˈstɔːrtɪd|ˈʌndisˈtɔːtid
+fogged|fɑːɡd|fɔɡd
+overtire|ˌoʊvɚˈtaɪr|ˈəʊvəˈtaɪə
+tableland|ˈteɪbəllænd|ˈteɪbllænd
+atomization|ˌætəməˈzeɪʃən|ˌætəʊmaɪˈzeɪʃən
+munificent|mjuːˈnɪfəsənt|mjuːˈnifisnt
+photosensitive|ˌfoʊtoʊˈsensətɪv|ˌfəʊtəʊˈsensitiv
+reformism|rɪˈfɔːrmɪzəm|riˈfɔːmizm
+parapsychology|ˌpærəsaɪˈkɑːlədʒi|ˌpærəsaɪˈkɒlədʒi
+springwater|ˈsprɪŋwɔːtɚ|ˈspriŋwɒtə
+immodesty|ɪˈmɑːdəsti|iˈmɔdisti
+antedate|ˌæntiˈdeɪt|ˈæntiˌdeɪt
+declivity|dɪˈklɪvəti|diˈkliviti
+irreproachable|ˌɪrɪˈproʊtʃəbəl|ˌiriˈprəʊtʃəbl
+supercontinent|ˌsuːpɚˈkɑːntənənt|ˌsjuːpəˈkɔntinənt
+surpassingly|sɚˈpæsɪŋli|səˈpɑːsɪŋlɪ
+controvert|ˈkɑːntrəvɝːt|ˈkɒntrəvɜːt
+profitless|ˈprɑːfɪtləs|ˈprɒfitlis
+deodorizer|diˈoʊdəraɪzɚ|diːˈəʊdəraɪzə
+vitalism|ˈvaɪtəlɪzəm|ˈvaɪtlizm
+stickpin|ˈstɪkpɪn|ˈstikpin
+disarrange|ˌdɪsəˈreɪndʒ|disəˈreɪndʒ
+impassible|ɪmˈpæsəbəl|imˈpæsibl
+briskness|ˈbrɪsknəs|ˈbrisknis
+embryological|ˌembriəˈlɑːdʒɪkəl|ˌembrɪəˈlɒdʒɪkl
+reheating|ˌriːˈhiːtɪŋ|riːˈhiːtiŋ
+airsickness|ˈersɪknəs|ˈeəsiknis
+tinplate|ˈtɪnpleɪt|ˈtinpleɪt
+aesthetical|esˈθetɪkəl|iːsˈθetikəl
+bandmaster|ˈbændmæstɚ|ˈbænd.mɑːstə
+bowlegged|ˈboʊleɡɪd|ˈbəʊlegd
+broad-brimmed|ˈbrɔːdbrɪmd|bˈrɔːdbrˈɪmd
+cast-iron|ˌkæstˈaɪɚn|ˈkɑːstˈaɪən
+crossbreeding|ˈkrɔːsbriːdɪŋ|ˈkrɒsbriːdɪŋ
+demagnetize|diːˈmæɡnətaɪz|diːˈmægnitaɪz
+discompose|ˌdɪskəmˈpoʊz|ˌdiskəmˈpəʊz
+disunite|ˌdɪsjuˈnaɪt|ˌdisjuˈnaɪt
+dripstone|ˈdrɪpstoʊn|ˈdripstəʊn
+edentate|iːˈdenteɪt|iːˈdenteɪt
+educable|ˈedʒəkəbəl|ˈedjukəbl
+embosom|ɪmˈbʊzəm|imˈbuzəm
+endotherm|ˈendoʊθɝːm|ˈendəθɜːm
+endue|ɪnˈduː|inˈdjuː
+exocrine|ˈeksəkrɪn|ˈeksəkraɪn
+fagot|ˈfæɡət|ˈfægət
+famish|ˈfæmɪʃ|ˈfæmiʃ
+flyspeck|ˈflaɪspek|ˈflaɪspek
+galvanization|ˌɡælvənəˈzeɪʃən|ˌgælvənaɪˈzeɪʃən
+garrulity|ɡəˈruːləti|gæˈruːliti
+hydrosphere|ˈhaɪdrəsfɪr|ˈhaɪdrəsfiə
+indiscrimination|ˌɪndɪskrɪməˈneɪʃən|ˈindisˌkrimiˈneɪʃən
+inducible|ɪnˈduːsəbəl|inˈdjuːsəbl
+kymograph|ˈkaɪməɡræf|ˈkaɪməʊgræf
+locomote|ˈloʊkəmoʊt|ˈləʊkəməʊt
+locoweed|ˈloʊkoʊwiːd|ˈləʊkəʊwiːd
+long-lasting|ˌlɑːŋˈlæstɪŋ|lɒŋ ˈlɑːstɪŋ
+manful|ˈmænfəl|ˈmænful
+nutriment|ˈnuːtrəmənt|ˈnjuːtrimənt
+oversecretion|ˌoʊvɚsɪˈkriːʃən|əʊvəsekˈriːʃən
+peculate|ˈpekjəleɪt|ˈpekjuleɪt
+plainspoken|ˌpleɪnˈspoʊkən|ˈpleɪnˈspəʊkən
+recompose|ˌriːkəmˈpoʊz|ˌriːkəmˈpəʊz
+secretin|sɪˈkriːtɪn|siˈkriːtn
+semiarid|ˌsemiˈærɪd|ˌsemiˈærid
+semiliterate|ˌsemiˈlɪtərət|ˌsemiˈlitərət
+semimolten|ˌsemiˈmoʊltən|semɪˈmɒltən
+short-range|ˌʃɔːrtˈreɪndʒ|ˈʃɔːtˈreɪndʒ
+stereophotograph|ˌsterioʊˈfoʊtəɡræf|stɪərɪəfəʊtəɡˈrɑːf
+subdiscipline|ˈsʌbˌdɪsəplɪn|ˈsʌbˈdisiplin
+superheat|ˌsuːpɚˈhiːt|ˌsjuːpəˈhiːt
+threadlike|ˈθredlaɪk|ˈθredlaɪk
+time-consuming|ˈtaɪmkənˌsuːmɪŋ|ˈtaɪmkənˌsjuːmiŋ
+unscrupulously|ʌnˈskruːpjələsli|ʌnˈskruːpjələslɪ
+veining|ˈveɪnɪŋ|ˈveɪniŋ
+vitalist|ˈvaɪtəlɪst|ˈvaɪtlist
+warrantable|ˈwɔːrəntəbəl|ˈwɔːrəntəbl
+weaverbird|ˈwiːvɚbɝːd|ˈwiːvəbɜːd
+wedge-shaped|ˈwedʒʃeɪpt|ˈwedʒʃeɪpt
+qualm|kwɑːm|kwɔːm
+adduce|əˈduːs|əˈdjuːs
+externalize|ɪkˈstɝːnəlaɪz|ikˈstɜːnəlaɪz
+debar|diːˈbɑːr|diˈbɑː
+refectory|rɪˈfektəri|riˈfektəri
+dappled|ˈdæpəld|ˈdæpld
+insuperable|ɪnˈsuːpərəbəl|inˈsjuːpərəbl
+reprove|rɪˈpruːv|riˈpruːv
+enthralling|ɪnˈθrɔːlɪŋ|inˈθrɔːliŋ
+herdsman|ˈhɝːdzmən|ˈhɜːdzmən
+bungle|ˈbʌŋɡəl|ˈbʌŋgl
+disjunction|dɪsˈdʒʌŋkʃən|disˈdʒʌŋkʃən
+unworldly|ʌnˈwɝːldli|ˈʌnˈwɜːldli
+paleolithic|ˌpeɪlioʊˈlɪθɪk|ˌpæliəˈliθik
+discomfiture|dɪsˈkʌmfɪtʃɚ|dɪsˈkʌmfɪtʃə
+daguerreotype|dəˈɡerətaɪp|dəˈgerəʊtaɪp
+chivalrous|ˈʃɪvəlrəs|ˈʃivəlrəs
+beatific|ˌbiːəˈtɪfɪk|ˌbiːəˈtifik
+unfasten|ʌnˈfæsən|ˌʌnˈfɑːsn
+cartographer|kɑːrˈtɑːɡrəfɚ|kɑːˈtɒgrəfə
+jabber|ˈdʒæbɚ|ˈdʒæbə
+seafaring|ˈsiːferɪŋ|ˈsiː.feəriŋ
+hermetic|hɚˈmetɪk|hɜːˈmetik
+scrumptious|ˈskrʌmpʃəs|ˈskrʌmpʃəs
+superficiality|ˌsuːpɚfɪʃiˈæləti|ˌsjuːpəfiʃiˈæliti
+plenitude|ˈplenətuːd|ˈplenitjuːd
+illiberal|ɪˈlɪbərəl|iˈlibərəl
+recumbent|rɪˈkʌmbənt|riˈkʌmbənt
+officious|əˈfɪʃəs|əˈfiʃəs
+satiny|ˈsætəni|ˈsætini
+preternatural|ˌpriːtɚˈnætʃərəl|ˌpriːtəˈnætʃərəl
+billowy|ˈbɪloʊi|ˈbiləʊi
+unidimensional|ˌjuːnɪdɪˈmenʃənəl|ˈjuːnidiˈmenʃənl
+jamboree|ˌdʒæmbəˈriː|ˈdʒæmbəˈriː
+unprepossessing|ˌʌnpriːpəˈzesɪŋ|ʌnpriːpəˈzesiŋ
+dissolute|ˈdɪsəluːt|ˈdisəljut
+reactant|riˈæktənt|riˈæktənt
+untutored|ʌnˈtuːtɚd|ˌʌnˈtjuːtəd
+abjure|əbˈdʒʊr|əbˈdʒuə
+bamboozle|bæmˈbuːzəl|bæmˈbuːzl
+foreknowledge|fɔːrˈnɑːlɪdʒ|ˈfɔːnɒlidʒ
+caldron|ˈkɔːldrən|ˈkɔːldrən
+locution|loʊˈkjuːʃən|ləʊˈkjuːʃən
+insincerity|ˌɪnsɪnˈserəti|ˌinsinˈseriti
+taxonomist|tækˈsɑːnəmɪst|tækˈsɔnəmist
+imperturbable|ˌɪmpɚˈtɝːbəbəl|ˌimpəˈtɜːbəbl
+centripetal|senˈtrɪpətəl|senˈtripitəl
+numinous|ˈnuːmɪnəs|ˈnjuːminəs
+crudity|ˈkruːdəti|ˈkruːditi
+espousal|ɪˈspaʊzəl|iˈspaʊzl
+detestable|dɪˈtestəbəl|diˈtestəbl
+gangling|ˈɡæŋɡlɪŋ|ˈgæŋgliŋ
+perfunctorily|pɚˈfʌŋktərəli|pəˈfʌŋktərili
+avowal|əˈvaʊəl|əˈvaʊəl
+friable|ˈfraɪəbəl|ˈfraɪəbl
+sensitization|ˌsensətəˈzeɪʃən|ˌsensitaɪˈzeɪʃən
+serried|ˈserid|ˈserid
+unexceptionable|ˌʌnɪkˈsepʃənəbəl|ˌʌnikˈsepʃənəbl
+unbidden|ʌnˈbɪdən|ˌʌnˈbidn
+incorporeal|ˌɪnkɔːrˈpɔːriəl|ˌinkɔːˈpɔːriəl
+dabbler|ˈdæblɚ|ˈdæblə
+intercessor|ˌɪntɚˈsesɚ|ˌintəˈsesə
+palaver|pəˈlævɚ|pəˈlɑːvə
+disinter|ˌdɪsɪnˈtɝː|ˌdisinˈtɜː
+preponderant|prɪˈpɑːndərənt|priˈpɒndərənt
+tautological|ˌtɔːtəˈlɑːdʒɪkəl|ˌtɔːtəˈlɔdʒikəl
+delectation|ˌdiːlekˈteɪʃən|diːlekˈteɪʃən
+extirpation|ˌekstɚˈpeɪʃən|ˌekstɜːˈpeɪʃən
+impermanent|ɪmˈpɝːmənənt|imˈpɜːmənənt
+peregrination|ˌperəɡrəˈneɪʃən|ˌperigriˈneɪʃən
+defoliate|diːˈfoʊlieɪt|diːˈfəʊlieɪt
+declamation|ˌdekləˈmeɪʃən|ˌdekləˈmeɪʃən
+undirected|ˌʌndəˈrektɪd|ˌʌndiˈrektid
+unreserved|ˌʌnrɪˈzɝːvd|ˌʌnriˈzɜːvd
+excitability|ɪkˌsaɪtəˈbɪləti|ik.saɪtəˈbiliti
+unscented|ʌnˈsentɪd|ʌnˈsentid
+potentiate|pəˈtenʃieɪt|pəˈtenʃieɪt
+fretwork|ˈfretwɝːk|ˈfretwɜːk
+unpremeditated|ˌʌnpriːˈmedəteɪtɪd|ˌʌnpriˈmediteɪtid
+bibliophile|ˈbɪbliəfaɪl|ˈbibliəʊfaɪl
+sermonize|ˈsɝːmənaɪz|ˈsɜːmənaɪz
+superfluity|ˌsuːpɚˈfluːəti|ˌsjuːpəˈfluiti
+coagulant|koʊˈæɡjələnt|kəʊˈægjulənt
+subvention|səbˈvenʃən|səbˈvenʃən
+castigation|ˌkæstəˈɡeɪʃən|ˌkæstiˈgeɪʃən
+derogate|ˈderəɡeɪt|ˈderəʊgeɪt
+imposture|ɪmˈpɑːstʃɚ|imˈpɒstʃə
+preliterate|ˌpriːˈlɪtərət|priːˈlitərət
+unregenerate|ˌʌnrɪˈdʒenərət|ʌnriˈdʒenərət
+valediction|ˌvæləˈdɪkʃən|ˌvæliˈdikʃən
+anhydrous|ænˈhaɪdrəs|ænˈhaɪdrəs
+cosmopolitanism|ˌkɑːzməˈpɑːlɪtənɪzəm|ˌkɔzməˈpɔlitənizəm
+coarsen|ˈkɔːrsən|ˈkɔːsən
+proverbially|prəˈvɝːbiəli|prəˈvɜːbiəli
+immure|ɪˈmjʊr|iˈmjuə
+protuberant|proʊˈtuːbərənt|prəʊˈtjuːbərənt
+foppish|ˈfɑːpɪʃ|ˈfɒpiʃ
+tickler|ˈtɪklɚ|ˈtiklə
+arrhythmic|əˈrɪðmɪk|əˈriðmik
+holograph|ˈhɑːləɡræf|ˈhɒləʊgræf
+impalpable|ɪmˈpælpəbəl|imˈpælpəbl
+emaciation|ɪˌmeɪsiˈeɪʃən|i.meɪsiˈeɪʃən
+nonporous|ˌnɑːnˈpɔːrəs|ˈnɔnˈpɔːrəs
+lissome|ˈlɪsəm|ˈlisəm
+frigidity|frɪˈdʒɪdəti|friˈdʒiditi
+tackiness|ˈtækinəs|ˈtækinis
+pulchritude|ˈpʌlkrətuːd|ˈpʌlkritjuːd
+coltish|ˈkoʊltɪʃ|ˈkəʊltiʃ
+tauten|ˈtɔːtən|ˈtɔːtn
+bathetic|bəˈθetɪk|bəˈθetik
+unfeigned|ʌnˈfeɪnd|ˌʌnˈfeɪnd
+pullet|ˈpʊlɪt|ˈpulit
+purgative|ˈpɝːɡətɪv|ˈpɜːgətiv
+puissance|ˈpjuːɪsəns|ˈpjuːisns
+eaglet|ˈiːɡlət|ˈiːglit
+pantechnicon|pænˈteknɪkɑːn|pænˈteknikɒn
+procrustean|proʊˈkrʌstiən|prəʊˈkrʌstiən
+illuminati|ɪˌluːməˈnɑːti|i.luːmiˈnɑːtiː
+entrancing|ɪnˈtrænsɪŋ|ˈentrənsiŋ
+sluggard|ˈslʌɡɚd|ˈslʌgəd
+counterpoise|ˈkaʊntɚpɔɪz|ˈkaʊntəpɒiz
+incommensurate|ˌɪnkəˈmenʃərət|ˌinkəˈmenʃəreɪt
+diminuendo|dɪˌmɪnjuˈendoʊ|diˌminjuˈendəʊ
+testiness|ˈtestinəs|ˈtestinis
+ratiocination|ˌræʃioʊsəˈneɪʃən|ˌrætiɒsiˈneɪʃən
+rarefaction|ˌrerəˈfækʃən|ˌreəriˈfækʃən
+barefaced|ˈberfeɪst|ˈbeəfeɪst
+vitalize|ˈvaɪtəlaɪz|ˈvaɪtlaɪz
+homiletics|ˌhɑːməˈletɪks|ˌhɒmiˈletiks
+waggish|ˈwæɡɪʃ|ˈwægiʃ
+prepossessing|ˌpriːpəˈzesɪŋ|ˌpriːpəˈzesiŋ
+gregariousness|ɡrɪˈɡeriəsnəs|ɡrɪˈɡerɪəsnəs
+presumable|prɪˈzuːməbəl|priˈzuːməbl
+cineaste|ˈsɪniæst|ˈsiniæst
+parturition|ˌpɑːrtʃəˈrɪʃən|ˌpɑːtjuəˈriʃən
+ciliate|ˈsɪliət|ˈsiliit
+hangdog|ˈhæŋdɔːɡ|ˈhæŋdɒg
+effluvia|ɪˈfluːviə|iˈfluːvjə
+abscission|æbˈsɪʒən|æbˈsiʒən
+acrophobia|ˌækrəˈfoʊbiə|ˌækrəʊˈfəʊbiə
+bootless|ˈbuːtləs|ˈbuːtlis
+brattish|ˈbrætɪʃ|ˈbrætiʃ
+closed-minded|ˌkloʊzdˈmaɪndɪd|ˈkləʊzdˌmɑɪndɪd
+comestible|kəˈmestəbəl|kəˈmestibl
+complaisance|kəmˈpleɪsəns|kəmˈpleɪzəns
+conspectus|kənˈspektəs|kənˈspektəs
+constringe|kənˈstrɪndʒ|kənˈstrindʒ
+contumacy|ˈkɑːntəməsi|ˈkɒntjuməsi
+contumely|ˈkɑːntəməli|ˈkɒntjuːmili
+currish|ˈkɝːɪʃ|ˈkɜːriʃ
+defalcate|dɪˈfælkeɪt|diˈfælkeɪt
+defoliator|diːˈfoʊlieɪtɚ|diˈfəʊlieɪtə
+desalinize|diːˈsælənaɪz|diːˈsælinaɪz
+dipsomania|ˌdɪpsəˈmeɪniə|ˌdipsəʊˈmeɪniə
+discomfited|dɪsˈkʌmfɪtɪd|disˈkʌmfitid
+disfranchise|dɪsˈfræntʃaɪz|disˈfræntʃaɪz
+disgruntle|dɪsˈɡrʌntəl|disˈgrʌntl
+disproof|dɪsˈpruːf|disˈpruːf
+distain|dɪˈsteɪn|disˈteɪn
+earsplitting|ˈɪrsplɪtɪŋ|ˈiəsplitiŋ
+ecdysis|ˈekdɪsɪs|ˈekdisis
+encipher|ɪnˈsaɪfɚ|inˈsaɪfə
+encomiast|ɪnˈkoʊmiæst|enˈkəʊmiæst
+enfetter|ɪnˈfetɚ|inˈfetə
+environ|ɪnˈvaɪrən|inˈvaɪərən
+eulogistic|ˌjuːləˈdʒɪstɪk|ˌjuːləˈdʒistik
+exceptionable|ɪkˈsepʃənəbəl|ikˈsepʃənəbl
+excursive|ɪkˈskɝːsɪv|ikˈskɜːsiv
+extemporize|ɪkˈstempəraɪz|ikˈstempəraɪz
+faultfinder|ˈfɔːltfaɪndɚ|ˈfɔːltfaɪndə
+festal|ˈfestəl|ˈfestəl
+finable|ˈfaɪnəbəl|ˈfaɪnəbl
+flatcar|ˈflætkɑːr|ˈflætkɑː
+flaunty|ˈflɔːnti|ˈflɔːnti
+full-fledged|ˌfʊlˈfledʒd|ˈfjlˈfledʒd
+goldbrick|ˈɡoʊldbrɪk|ˈgəʊldbrik
+gormandize|ˈɡɔːrməndaɪz|ˈgɔːməndaɪz
+gustation|ɡʌˈsteɪʃən|gʌsˈteɪʃən
+guttle|ˈɡʌtəl|ˈgʌtl
+hardbitten|ˌhɑːrdˈbɪtən|ˌhɑːdˈbɪtn
+hardihood|ˈhɑːrdihʊd|ˈhɑːdihud
+heartrending|ˈhɑːtrendɪŋ|ˈhɑːt.rendiŋ
+hemostat|ˈhiːməstæt|ˈhiːməstæt
+horology|hɔːˈrɑːlədʒi|hɒˈrɒlədʒi
+idolatrize|aɪˈdɑːlətraɪz|aɪˈdɔlətraɪz
+impenitent|ɪmˈpenɪtənt|imˈpenitənt
+impuissance|ɪmˈpjuːɪsəns|imˈpju(ː)isns
+incertitude|ɪnˈsɝːtətuːd|inˈsɜːtitjuːd
+incorrigibility|ɪnˌkɔːrɪdʒəˈbɪləti|in.kɒridʒəˈbiliti
+ineffaceable|ˌɪnɪˈfeɪsəbəl|ˌiniˈfeɪsəbl
+inelasticity|ˌɪnɪlæˈstɪsəti|ˌinilæsˈtisiti
+inexpedient|ˌɪnɪkˈspiːdiənt|ˌinikˈspiːdjənt
+inexpiable|ɪnˈekspiəbəl|inˈekspiəbl
+infelicity|ˌɪnfəˈlɪsəti|ˌinfiˈlisiti
+insentient|ɪnˈsenʃənt|inˈsenʃiənt
+insolate|ˈɪnsəleɪt|ˈinsəleɪt
+intangibility|ɪnˌtændʒəˈbɪləti|in.tændʒəˈbiliti
+intumescence|ˌɪntuːˈmesəns|ˌintjuːˈmesns
+irradicable|ɪˈrædɪkəbəl|iˈrædikəbl
+leisureliness|ˈliːʒɚlinəs|ˈliːʒəlinis
+levelheaded|ˌlevəlˈhedɪd|ˈlevəlˈhedid
+ligneous|ˈlɪɡniəs|ˈligniəs
+lineaments|ˈlɪniəmənts|ˈlɪniəmənts
+lowbred|ˈloʊbred|ˈləʊˈbred
+magniloquent|mæɡˈnɪləkwənt|mægˈniləʊkwənt
+misogamy|mɪˈsɑːɡəmi|miˈsɒgəmi
+mistimed|ˌmɪsˈtaɪmd|ˈmɪstaɪmd
+naysay|ˌneɪˈseɪ|ˈneɪseɪ
+nethermost|ˈneðɚmoʊst|ˈneðəməʊst
+nonflammable|ˌnɑːnˈflæməbəl|nɒnˈflæməbl
+nonradioactive|ˌnɑːnreɪdioʊˈæktɪv|ˈnɔnreɪdiəˈæktiv
+nucleate|ˈnuːklieɪt|ˈnjuːklieɪt
+oddments|ˈɑːdmənts|ˈɒdməntz
+opalescence|ˌoʊpəˈlesəns|ˌəʊpəˈlesns
+orotund|ˈɔːrəˌtʌnd|ˈɔːrəʊtʌnd
+other-directed|ˌʌðɚdəˈrektɪd|ˈʌðədiˈrektid
+pendent|ˈpendənt|ˈpendənt
+perfervid|pɚˈfɝːvɪd|pɜːˈfɜːvid
+pertinacious|ˌpɝːtəˈneɪʃəs|ˌpɜːtiˈneɪʃəs
+pettish|ˈpetɪʃ|ˈpetiʃ
+piscatorial|ˌpɪskəˈtɔːriəl|ˌpiskəˈtɔːriəl
+plentitude|ˈplentətuːd|ˈplentitjuːd
+preponderate|prɪˈpɑːndəreɪt|priˈpɒndəreɪt
+prevision|priˈvɪʒən|ˌpriːˈviʒən
+purlieu|ˈpɝːluː|ˈpɜːljuː
+pyromania|ˌpaɪrəˈmeɪniə|ˌpaɪrəˈmeɪniə
+remittent|rɪˈmɪtənt|riˈmitənt
+reparable|ˈrepərəbəl|ˈrepərəbl
+saliferous|səˈlɪfərəs|səˈlifərəs
+scrutable|ˈskruːtəbəl|ˈskruːtəbl
+scutter|ˈskʌtɚ|ˈskʌtə
+sedulity|səˈduːləti|siˈdjuːliti
+self-abasement|ˌselfəˈbeɪsmənt|ˈselfəˈbeɪsmənt
+self-absorbed|ˌselfəbˈzɔːrbd|ˈselfəbˈsɔːbd
+self-assertion|ˌselfəˈsɝːʃən|ˈselfəˈsɜːʃən
+sidesplitting|ˈsaɪdsplɪtɪŋ|ˈsaɪdsplitiŋ
+smirch|smɝːtʃ|smɜːtʃ
+speleology|ˌspiːliˈɑːlədʒi|ˌspiliˈɔlədʒi
+stouthearted|ˌstaʊtˈhɑːrtɪd|ˈstaʊtˈhɑːtid
+synergic|sɪˈnɝːdʒɪk|siˈnɜːdʒik
+tined|taɪnd|taɪnd
+tonsorial|tɑːnˈsɔːriəl|tɒnˈsɔːriəl
+tractability|ˌtræktəˈbɪləti|ˌtræktəˈbiliti
+trumpery|ˈtrʌmpəri|ˈtrʌmpəri
+ulcerate|ˈʌlsəreɪt|ˈʌlsəreɪt
+ultramundane|ˌʌltrəmʌnˈdeɪn|ˈʌltrəˈmʌndeɪn
+undisputable|ˌʌndɪˈspjuːtəbəl|ˌʌndisˈpjuːtəbl
+unimpassioned|ˌʌnɪmˈpæʃənd|ˈʌnimˈpæʃənd
+unspotted|ʌnˈspɑːtɪd|ˌʌnˈspɒtid
+unthreatening|ʌnˈθretənɪŋ|ʌnθˈretnɪŋ
+vaunting|ˈvɔːntɪŋ|ˈvɔːntiŋ
+versemonger|ˈvɝːsmʌŋɡɚ|ˈvɜːsmʌŋgə
+vesture|ˈvestʃɚ|ˈvestʃə
+viands|ˈvaɪəndz|ˈvaɪəndz
+vicissitudinous|vɪˌsɪsəˈtuːdənəs|vi.sisiˈtjuːdinəs
+vituperate|vaɪˈtuːpəreɪt|viˈtjuːpəreɪt
+organise|ˈɔːrɡənaɪz|ˈɔːgənaɪz
+labourer|ˈleɪbərɚ|ˈleɪbərə
+headteacher|ˌhedˈtiːtʃɚ|hedˈtiːtʃər
+yoghurt|ˈjoʊɡɚt|ˈjəʊgɜːt
+eastwards|ˈiːstwɚdz|ˈiːstwədz
+windbreaker|ˈwɪndbreɪkɚ|ˈwind.breɪkə
+semicircle|ˈsemisɝːkəl|ˈsemi.sɜːkl
+greengrocer|ˈɡriːnɡroʊsɚ|ˈgriːngrəʊsə
+sharpener|ˈʃɑːrpənɚ|ˈʃɑːpnə
+salesgirl|ˈseɪlzɡɝːl|ˈseɪlzgɜːl
+postbox|ˈpoʊstbɑːks|ˈpəʊstbɒks
+beancurd|ˈbiːnkɝːd|ˈbiːnkɜːd
+beddings|ˈbedɪŋz|ˈbedɪŋ
+handtruck|ˈhændtrʌk|ˈhændtrʌk
+sideway|ˈsaɪdweɪ|ˈsaɪdweɪ
+refute|rɪfˈjut|rɪˈfjuːt
+soaring|ˈsɔrɪŋ|ˈsɔːrɪŋ
+realise|ˈriəˌlaɪz|ˈrɪəlaɪz
+instrumentalist|ˌɪnstrəˈmɛnəlɪst|ˌɪnstrəˈmentəlɪst
+bipedal|ˌbaɪˈpiːdəl|baɪˈpiːdəl
+insulation|ˌɪnsəˈleɪʃən|ˌɪnsjəˈleɪʃən
+obtainable|əbˈteɪnəbəl|əbˈteɪnəbəl
+irreversible|ˌɪrɪˈvɝsəbəl|ˌɪrɪˈvɜːsəbəl
+interdependence|ˌɪntɝdəˈpɛndəns|ˌɪntədɪˈpendəns
+dilution|daɪˈluʃən|daɪˈluːʃən
+zenith|ˈzinəθ|ˈzenɪθ
+mimetic|mɪˈmɛtɪk|mɪˈmetɪk
+rhythmical|ˈrɪðmɪkəl|ˈrɪðmɪkəl
+suburbanization|səˌbɝbənɪˈzeɪʃən|səˌbɜːbənaɪˈzeɪʃən
+testator|ˈtɛˌsteɪtɚ|teˈsteɪtə
+omelet|ˈɑmlət|ˈɒmlət
+purported|pɝˈpɔrtɪd|pəˈpɔːtɪd
+didactic|daɪˈdæktɪk|dɪˈdæktɪk
+surveyor|ˈsɝˌveɪɝ|səˈveɪə
+retrenchment|riˈtrɛntʃmənt|rɪˈtrentʃmənt
+literati|ˌlɪtɝˈɑti|ˌlɪtəˈrɑːti
+coven|ˈkəvən|ˈkʌvən
+saccharine|ˈsækərɪn|ˈsækərɪn
+reconnoiter|ˌrikəˈnɔɪtɝ|ˌrekəˈnɔɪtə
+inveigle|ɪnˈveɪgəl|ɪnˈveɪɡəl
+yourselves|ˈjɔrsɛlvz|jɔːˈselvz
+
+a|eɪ|eɪ
+an|æn|æn
+i|aɪ|aɪ
+is|ɪz|ɪz
+me|miː|miː
+we|wiː|wiː
+the|ðə|ðə
+my|maɪ|maɪ
+be|biː|biː
+do|duː|duː
+of|əv|ɒv
+us|ʌs|ʌs
+to|tuː|tuː
+too|tuː|tuː
+two|tuː|tuː
+or|ɔːr|ɔː
+are|ɑːr|ɑː
+our|aʊr|aʊə
+her|hɝː|hɜː
+you|juː|juː
+your|jʊr|jɔː
+any|ˈeni|ˈeni
+many|ˈmeni|ˈmeni
+some|sʌm|sʌm
+one|wʌn|wʌn
+there|ðer|ðeə
+these|ðiːz|ðiːz
+when|wen|wen
+where|wer|weə
+which|wɪtʃ|wɪtʃ
+therefore|ˈðerfɔːr|ˈðeəfɔː
+what|wʌt|wɒt
+with|wɪð|wɪð
+without|wɪˈðaʊt|wɪˈðaʊt
+who|huː|huː
+would|wʊd|wʊd
+could|kʊd|kʊd
+should|ʃʊd|ʃʊd
+must|mʌst|mʌst
+because|bɪˈkɔːz|bɪˈkɒz
+today|təˈdeɪ|təˈdeɪ
+university|ˌjuːnɪˈvɝːsəti|ˌjuːnɪˈvɜːsəti
+student|ˈstuːdənt|ˈstjuːdənt
+teacher|ˈtiːtʃɚ|ˈtiːtʃə
+usually|ˈjuːʒuəli|ˈjuːʒuəli
+school|skuːl|skuːl
+around|əˈraʊnd|əˈraʊnd
+orange|ˈɔːrɪndʒ|ˈɒrɪndʒ
+holiday|ˈhɑːlədeɪ|ˈhɒlədeɪ
+go|goʊ|gəʊ
+place|pleɪs|pleɪs
+placement|ˈpleɪsmənt|ˈpleɪsmənt
+well|wel|wel
+take|teɪk|teɪk
+good|gʊd|gʊd
+book|bʊk|bʊk
+food|fuːd|fuːd
+look|lʊk|lʊk
+bus|bʌs|bʌs
+come|kʌm|kʌm
+home|hoʊm|həʊm
+word|wɝːd|wɜːd
+world|wɝːld|wɜːld
+work|wɝːk|wɜːk
+learner|ˈlɝːnɚ|ˈlɜːnə
+study|ˈstʌdi|ˈstʌdi
+business|ˈbɪznəs|ˈbɪznəs
+english|ˈɪŋglɪʃ|ˈɪŋglɪʃ
+language|ˈlæŋgwɪdʒ|ˈlæŋgwɪdʒ
+knowledge|ˈnɑːlɪdʒ|ˈnɒlɪdʒ
+practice|ˈpræktɪs|ˈpræktɪs
+hour|aʊr|aʊə
+air|er|eə
+chair|tʃer|tʃeə
+bear|ber|beə
+bare|ber|beə
+hare|her|heə
+hair|her|heə
+nearby|ˌnɪrˈbaɪ|ˌnɪəˈbaɪ
+eighteen|ˌeɪˈtiːn|ˌeɪˈtiːn
+prayer|prer|preə
+furthermore|ˌfɝːðɚˈmɔːr|ˌfɜːðəˈmɔː
+engineer|ˌendʒɪˈnɪr|ˌendʒɪˈnɪə
+engineering|ˌendʒɪˈnɪrɪŋ|ˌendʒɪˈnɪərɪŋ
+everyday|ˈevrideɪ|ˈevrideɪ
+worthwhile|ˌwɝːθˈwaɪl|ˌwɜːθˈwaɪl
+directly|dɪˈrektli|dɪˈrektli
+unsatisfactory|ˌʌnsætɪsˈfæktəri|ˌʌnsætɪsˈfæktəri
+microcomputer|ˈmaɪkroʊkəmˌpjuːtɚ|ˈmaɪkrəʊkəmˌpjuːtə
+chance|tʃæns|tʃɑːns
+chant|tʃænt|tʃɑːnt
+bath|bæθ|bɑːθ
+dance|dæns|dɑːns
+alloy|ˈælɔɪ|ˈælɔɪ
+sightseeing|ˈsaɪtsiːɪŋ|ˈsaɪtsiːɪŋ
+so-called|ˌsoʊˈkɔːld|ˌsəʊˈkɔːld
+well-known|ˌwelˈnoʊn|ˌwelˈnəʊn
+x-ray|ˈeksreɪ|ˈeksreɪ
+straightforward|ˌstreɪtˈfɔːrwɚd|ˌstreɪtˈfɔːwəd
+passerby|ˌpæsɚˈbaɪ|ˌpɑːsəˈbaɪ
+regeneration|rɪˌdʒenəˈreɪʃən|rɪˌdʒenəˈreɪʃən
+forbes|fɔːrbz|fɔːbz
+co-operative|koʊˈɑːpərətɪv|kəʊˈɒpərətɪv
+self-sufficient|ˌselfsəˈfɪʃənt|ˌselfsəˈfɪʃənt
+convoy|ˈkɑːnvɔɪ|ˈkɒnvɔɪ
+lipid|ˈlɪpɪd|ˈlɪpɪd
+unpromising|ʌnˈprɑːmɪsɪŋ|ʌnˈprɒmɪsɪŋ
+unsubstantiated|ˌʌnsəbˈstænʃieɪtɪd|ˌʌnsəbˈstænʃieɪtɪd
+covert|koʊˈvɝːt|ˈkəʊvɜːt
+nestle|ˈnesəl|ˈnesəl
+svelte|svelt|svelt
+idyll|ˈaɪdəl|ˈɪdɪl
+largess|lɑːrˈdʒes|lɑːˈdʒes
+substratum|ˈsʌbstreɪtəm|ˈsʌbstrɑːtəm
+fop|fɑːp|fɒp
+okay|ˌoʊˈkeɪ|ˌəʊˈkeɪ
+ok|ˌoʊˈkeɪ|ˌəʊˈkeɪ
+humanitarian|hjuːˌmænəˈteriən|hjuːˌmænɪˈteəriən
+thrive|θraɪv|θraɪv
+boardinghouse|ˈbɔːrdɪŋhaʊs|ˈbɔːdɪŋhaʊs
+notably|ˈnoʊtəbli|ˈnəʊtəbli
+interloper|ˈɪntɚloʊpɚ|ˈɪntələʊpə
+outmaneuver|ˌaʊtməˈnuːvɚ|ˌaʊtməˈnuːvə
+rarely|ˈrerli|ˈreəli
+careful|ˈkerfəl|ˈkeəfəl
+close-up|ˈkloʊsʌp|ˈkləʊsʌp
+chairman|ˈtʃermən|ˈtʃeəmən
+fragile|ˈfrædʒəl|ˈfrædʒaɪl
+accept|əkˈsept|əkˈsept
+readable|ˈriːdəbəl|ˈriːdəbəl
+palette|ˈpælət|ˈpælət
+umbrella|ʌmˈbrelə|ʌmˈbrelə
+happy|ˈhæpi|ˈhæpi
+goodbye|ˌgʊdˈbaɪ|ˌgʊdˈbaɪ
+guitar|gɪˈtɑːr|gɪˈtɑː
+yourself|jʊrˈself|jɔːˈself
+
+cottonwood|ˈkɑːtənwʊd|ˈkɒtənwʊd
+interdisciplinary|ˌɪntɚˈdɪsəpləneri|ˌɪntəˈdɪsəplɪnəri
+aerate|ˈereɪt|ˈeəreɪt
+affront|əˈfrʌnt|əˈfrʌnt
+herculean|ˌhɝːkjəˈliːən|ˌhɜːkjəˈliːən
+brochures|broʊˈʃʊrz|ˈbrəʊʃəz
+reviewer|rɪˈvjuːɚ|rɪˈvjuːə
+typewriter|ˈtaɪpraɪtɚ|ˈtaɪpraɪtə
+whereby|werˈbaɪ|weəˈbaɪ
+
+# Additional senses in the order of Commons sources
+abuse|əˈbjuːs|əˈbjuːs|名词 · 滥用|This is an abuse of power.
+abuse|əˈbjuːz|əˈbjuːz|动词 · 滥用|Never abuse someone's trust.
+addict|ˈædɪkt|ˈædɪkt|名词 · 对某事着迷的人|My brother is a coffee addict.
+addict|əˈdɪkt|əˈdɪkt|动词 · 使沉迷，较少用|A game can addict its players.
+pervert|pɚˈvɝːt|pəˈvɜːt|动词 · 歪曲|Do not pervert the meaning of her words.
+pervert|ˈpɝːvɝːt|ˈpɜːvɜːt|名词 · 行为反常者，贬义|He objected to being called a pervert.
+polish|ˈpɑːlɪʃ|ˈpɒlɪʃ|小写 · 擦亮，润色|I need to polish my shoes.
+polish|ˈpoʊlɪʃ|ˈpəʊlɪʃ|大写 Polish · 波兰的|My neighbour speaks Polish.
+house|haʊs|haʊs|名词 · 房子|We bought a house.
+house|haʊz|haʊz|动词 · 容纳|The new building will house a library.
+excuse|ɪkˈskjuːz|ɪkˈskjuːz|动词 · 原谅|Please excuse the delay.
+excuse|ɪkˈskjuːs|ɪkˈskjuːs|名词 · 借口|That's no excuse.
+wound|wuːnd|wuːnd|名词 · 伤口|The wound has healed.
+wound|waʊnd|waʊnd|wind 的过去式 · 缠绕|She wound the scarf around her neck.
+dove|dʌv|dʌv|名词 · 鸽子|A white dove landed on the roof.
+dove|doʊv|dəʊv|dive 的过去式 · 跳水，常见于美式英语|He dove into the pool.
+sow|soʊ|səʊ|动词 · 播种|We sow carrots in spring.
+sow|saʊ|saʊ|名词 · 母猪|The sow fed her piglets.
+sewer|ˈsuːɚ|ˈsuːə|名词 · 下水道|Rainwater flows into the sewer.
+sewer|ˈsoʊɚ|ˈsəʊə|名词 · 缝纫者|My aunt is a skilled sewer.
+entrance|ˈentrəns|ˈentrəns|名词 · 入口|Wait by the entrance.
+entrance|ɪnˈtræns|ɪnˈtrɑːns|动词 · 使着迷|Her stories entrance the audience.
+invalid|ɪnˈvælɪd|ɪnˈvælɪd|形容词 · 无效的|This ticket is invalid.
+invalid|ˈɪnvəlɪd|ˈɪnvəlɪd|名词 · 长期患病者，旧用法|In the novel he cares for an invalid.
+advocate|ˈædvəkeɪt|ˈædvəkeɪt|动词 · 提倡|We advocate shorter meetings.
+advocate|ˈædvəkət|ˈædvəkət|名词 · 倡导者|She is an advocate for children.
+attribute|ˈætrɪbjuːt|ˈætrɪbjuːt|名词 · 特质|Kindness is a valuable attribute.
+attribute|əˈtrɪbjuːt|əˈtrɪbjuːt|动词 · 把……归因于|I attribute my success to hard work.
+contest|ˈkɑːntest|ˈkɒntest|名词 · 比赛|I won a writing contest.
+contest|kənˈtest|kənˈtest|动词 · 对……提出异议|They plan to contest the decision.
+discount|ˈdɪskaʊnt|ˈdɪskaʊnt|名词 · 折扣|Can I get a student discount?
+discount|dɪˈskaʊnt|dɪˈskaʊnt|动词 · 不考虑，低估|We cannot discount that possibility.
+digest|daɪˈdʒest|daɪˈdʒest|动词 · 消化，理解|Let me digest the news.
+digest|ˈdaɪdʒest|ˈdaɪdʒest|名词 · 文摘|I read the weekly digest.
+impact|ˈɪmpækt|ˈɪmpækt|名词 · 影响|The change had a big impact.
+impact|ɪmˈpækt|ɪmˈpækt|动词 · 影响|How will this impact our plans?
+insult|ˈɪnsʌlt|ˈɪnsʌlt|名词 · 侮辱|I took it as an insult.
+insult|ɪnˈsʌlt|ɪnˈsʌlt|动词 · 侮辱|I didn't mean to insult you.
+progress|ˈprɑːɡres|ˈprəʊɡres|名词 · 进步|You are making progress.
+progress|prəˈɡres|prəˈɡres|动词 · 进步|How can I progress faster?
+survey|ˈsɝːveɪ|ˈsɜːveɪ|名词 · 调查|Please complete this survey.
+survey|sɚˈveɪ|səˈveɪ|动词 · 查看，勘测|We stopped to survey the land.
+reject|rɪˈdʒekt|rɪˈdʒekt|动词 · 拒绝|They may reject the offer.
+reject|ˈriːdʒekt|ˈriːdʒekt|名词 · 次品|This cup is a factory reject.
+protest|ˈproʊtest|ˈprəʊtest|名词 · 抗议|The protest was peaceful.
+protest|prəˈtest|prəˈtest|动词 · 抗议，也可重读首音节|They gathered to protest the decision.
+suspect|səˈspekt|səˈspekt|动词 · 怀疑|I suspect she's right.
+suspect|ˈsʌspekt|ˈsʌspekt|名词 · 嫌疑人|The suspect was released.
+rebel|ˈrebəl|ˈrebəl|名词 · 反叛者|She was a rebel at school.
+rebel|rɪˈbel|rɪˈbel|动词 · 反抗|Some students rebel against the rules.
+conflict|ˈkɑːnflɪkt|ˈkɒnflɪkt|名词 · 冲突|There is a conflict of interest.
+conflict|kənˈflɪkt|kənˈflɪkt|动词 · 相冲突|Our schedules conflict.
+convert|kənˈvɝːt|kənˈvɜːt|动词 · 转换|Can you convert miles to kilometres?
+convert|ˈkɑːnvɝːt|ˈkɒnvɜːt|名词 · 转变观念者|I'm a recent convert to yoga.
+subject|ˈsʌbdʒekt|ˈsʌbdʒɪkt|名词 · 科目|English is my favourite subject.
+subject|səbˈdʒekt|səbˈdʒekt|动词 · 使经受|We subject every design to careful testing.
+frequent|ˈfriːkwənt|ˈfriːkwənt|形容词 · 频繁的|We get frequent showers in April.
+frequent|frɪˈkwent|frɪˈkwent|动词 · 常去|Students frequent this café.
+compound|ˈkɑːmpaʊnd|ˈkɒmpaʊnd|名词 · 化合物|Water is a compound.
+compound|kəmˈpaʊnd|kəmˈpaʊnd|动词 · 加重，加剧|Delays will compound the problem.
+alternate|ˈɔːltɚnət|ɔːlˈtɜːnət|形容词 · 交替的，间隔的|We meet on alternate days.
+alternate|ˈɔːltɚneɪt|ˈɔːltəneɪt|动词 · 交替|We alternate between work and rest.
+abstract|ˈæbstrækt|ˈæbstrækt|名词 · 摘要|Start by reading the abstract.
+abstract|æbˈstrækt|æbˈstrækt|动词 · 提取，抽象出|We abstract general rules from examples.
+compact|ˈkɑːmpækt|kəmˈpækt|形容词 · 紧凑的|I need a compact camera.
+compact|ˈkɑːmpækt|ˈkɒmpækt|名词 · 协议|The two countries signed a compact.
+compact|kəmˈpækt|kəmˈpækt|动词 · 压实|Heavy tyres compact the soil.
+compress|kəmˈpres|kəmˈpres|动词 · 压缩|Please compress these files.
+compress|ˈkɑːmpres|ˈkɒmpres|名词 · 敷布|He asked for a cold compress.
+console|ˈkɑːnsoʊl|ˈkɒnsəʊl|名词 · 控制台，游戏机|This is my first game console.
+console|kənˈsoʊl|kənˈsəʊl|动词 · 安慰|I tried to console my friend.
+defect|ˈdiːfekt|ˈdiːfekt|名词 · 缺陷|We noticed a small defect.
+defect|dɪˈfekt|dɪˈfekt|动词 · 转投另一方|He decided to defect to another party.
+extract|ɪkˈstrækt|ɪkˈstrækt|动词 · 提取|We can extract the juice.
+extract|ˈekstrækt|ˈekstrækt|名词 · 摘录|She read an extract from the book.
+resume|rɪˈzuːm|rɪˈzjuːm|动词 · 重新开始|Let's resume the meeting.
+resume|ˈrezəmeɪ|ˈrezjuːmeɪ|名词 · 简历，常写作 résumé|Please send us your resume.
+escort|ˈeskɔːrt|ˈeskɔːt|名词 · 陪同人员|A visitor needs an escort.
+escort|ɪˈskɔːrt|ɪˈskɔːt|动词 · 护送，陪同|I'll escort you to the door.
+absent|ˈæbsənt|ˈæbsənt|形容词 · 缺席的|Two students are absent.
+absent|æbˈsent|æbˈsent|动词 · 使自己缺席，正式用语|He chose to absent himself from the meeting.
+associate|əˈsoʊsieɪt|əˈsəʊsieɪt|动词 · 联想|I associate this song with summer.
+associate|əˈsoʊsiət|əˈsəʊsiət|名词 · 伙伴，同事|Meet my business associate.
+combine|kəmˈbaɪn|kəmˈbaɪn|动词 · 结合|Combine the flour and sugar.
+combine|ˈkɑːmbaɪn|ˈkɒmbaɪn|名词 · 联合收割机|A combine moved across the field.
+intimate|ˈɪntɪmət|ˈɪntɪmət|形容词 · 亲密的|It was a small, intimate gathering.
+intimate|ˈɪntɪmeɪt|ˈɪntɪmeɪt|动词 · 暗示|Did she intimate that she might leave?
+incense|ˈɪnsens|ˈɪnsens|名词 · 熏香|The air smelled of incense.
+incense|ɪnˈsens|ɪnˈsens|动词 · 激怒|The decision could incense local residents.
+does|dʌz|dʌz|do 的第三人称单数 · 做，助动词|What does she do?
+does|doʊz|dəʊz|doe 的复数 · 母鹿|Two does grazed in the meadow.
+deliberate|dɪˈlɪbərət|dɪˈlɪbərət|形容词 · 故意的|It was a deliberate choice.
+deliberate|dɪˈlɪbəreɪt|dɪˈlɪbəreɪt|动词 · 慎重考虑|The jury will deliberate in private.
+certificate|sɚˈtɪfɪkət|səˈtɪfɪkət|名词 · 证书|She received a certificate.
+certificate|sɚˈtɪfɪkeɪt|səˈtɪfɪkeɪt|动词 · 颁发证书，较少用|The board can certificate qualified teachers.
+appropriate|əˈproʊpriət|əˈprəʊpriət|形容词 · 适当的|Is this an appropriate time?
+appropriate|əˈproʊprieɪt|əˈprəʊprieɪt|动词 · 拨款，占用|The council may appropriate funds for a park.
+coordinate|koʊˈɔːrdɪneɪt|kəʊˈɔːdɪneɪt|动词 · 协调|We need to coordinate our plans.
+coordinate|koʊˈɔːrdɪnət|kəʊˈɔːdɪnət|名词 · 坐标|What is the first coordinate?
+convict|kənˈvɪkt|kənˈvɪkt|动词 · 判定有罪|The jury refused to convict him.
+convict|ˈkɑːnvɪkt|ˈkɒnvɪkt|名词 · 服刑者|The novel follows a former convict.
+refund|ˈriːfʌnd|ˈriːfʌnd|名词 · 退款|Can I get a full refund?
+refund|rɪˈfʌnd|rɪˈfʌnd|动词 · 退还|We will refund your payment.
+transplant|trænzˈplænt|trænzˈplɑːnt|动词 · 移栽，移植|We plan to transplant the roses.
+transplant|ˈtrænzplænt|ˈtrænzplɑːnt|名词 · 移植手术|The transplant was successful.
+transfer|trænsˈfɝː|trænsˈfɜː|动词 · 搬运，转移|Can you transfer these files?
+transfer|ˈtrænsfɝː|ˈtrænsfɜː|名词 · 转移，调动|She requested a transfer.
+learned|lɝːnd|lɜːnd|learn 的过去式 · 学会，得知|I learned a new word today.
+learned|ˈlɝːnɪd|ˈlɜːnɪd|形容词 · 博学的|He was a learned scholar.
+blessed|ˈblesɪd|ˈblesɪd|形容词 · 神圣的，带来幸福的|We enjoyed a moment of blessed silence.
+blessed|blest|blest|bless 的过去式 · 祝福|The priest blessed the couple.
+lives|lɪvz|lɪvz|动词 · 居住（live 的第三人称单数）|She lives next door.
+lives|laɪvz|laɪvz|名词 · 生活、生命（life 的复数）|The new school changed their lives.

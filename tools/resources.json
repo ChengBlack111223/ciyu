@@ -1,0 +1,315 @@
+{
+  "url": "https://github.com/ChengBlack111223/ciyu/releases/download/v2.0.0/Ciyu-2.0.0-Source.zip",
+  "bytes": 187834078,
+  "sha256": "40a06aa56b0f8078d48846b303faee6ed3a22f6094a0b05d5517e56121c14b4f",
+  "files": {
+    "Microsoft.Web.WebView2.Core.dll": {
+      "bytes": 649800,
+      "sha256": "2b999d1775004e98b32f281f4518f3952df650970748527ef5b54fa9979d6c9c"
+    },
+    "Microsoft.Web.WebView2.WinForms.dll": {
+      "bytes": 38984,
+      "sha256": "bbc50575b6a191fd433df854227921937f256e91a81b47c697d95ea8ed027ff6"
+    },
+    "WebView2Loader.dll": {
+      "bytes": 160320,
+      "sha256": "8427b1fc58ec707813e5c0a51eb5d69397bb333250a7b891be4d3b123f1e0f1c"
+    },
+    "broadcast-covers.png": {
+      "bytes": 3710763,
+      "sha256": "81e90745dca18b3cf4b93c188d03f55052ce6af816382ff2454afe9e0527b476"
+    },
+    "broadcast/3769262.mp3": {
+      "bytes": 386864,
+      "sha256": "10f4262622a5469cfeeac841bea0546db421bf8a9f7c4f3343f986d6697ffce3"
+    },
+    "broadcast/5118778.mp3": {
+      "bytes": 678182,
+      "sha256": "095cce505a584b30492f852890ecbd4e9f7930e6ea75b908f730155281945af2"
+    },
+    "broadcast/5226829.mp3": {
+      "bytes": 526045,
+      "sha256": "57516cd7f1b42f7ffc51704bb59745926c177da38316bc20c900b6e4a0ee3f9b"
+    },
+    "broadcast/6705484.mp3": {
+      "bytes": 456245,
+      "sha256": "7c5dcb034b9ff52bd7cbd9244647e27b6a5f1a2ddb8493bdb311d9958617a819"
+    },
+    "broadcast/6798789.mp3": {
+      "bytes": 679644,
+      "sha256": "ec8084fb611634e8a578b10313b2f511192a5085abaf6435b85b2a8d1ebaf35c"
+    },
+    "broadcast/6896754.mp3": {
+      "bytes": 467113,
+      "sha256": "cc3fdcd5c571de4cc4ea60c11000f7a4c719cb76f7ea22683e60ac022664e2fa"
+    },
+    "broadcast/6904240.mp3": {
+      "bytes": 550077,
+      "sha256": "592348b377cfb6f1a05c888edc846653e26ca034b0e86eba9737f7be12bb6bc4"
+    },
+    "broadcast/6974273.mp3": {
+      "bytes": 507237,
+      "sha256": "84db341a1df3ff78e4e4dcf780f869092320f564089e64d5a5e47ef1e36a6527"
+    },
+    "broadcast/7480124.mp3": {
+      "bytes": 648088,
+      "sha256": "842f7b90b621b43bfde1aca57258689a57fdb933201420d63c15d785235c0fb2"
+    },
+    "broadcast/7534132.mp3": {
+      "bytes": 398567,
+      "sha256": "f0a2245bdff44f37aec9d2ba4718eb49de6f8e6b339df90acb59acf4232fa15d"
+    },
+    "broadcast/7553685.mp3": {
+      "bytes": 658328,
+      "sha256": "2fae7874271154d4b2a9991dbfd6ffab90491b068980d4e71a70ec31ebf65e44"
+    },
+    "broadcast/7652826.mp3": {
+      "bytes": 420301,
+      "sha256": "67c58148b50534e811799180d5d85e3292070afba767d0928c14d8340696539b"
+    },
+    "broadcast/7660705.mp3": {
+      "bytes": 664389,
+      "sha256": "89f6d29324690c7ebf40fe39c11d73f6490569ed500d207949300d343903f41d"
+    },
+    "broadcast/7710978.mp3": {
+      "bytes": 640983,
+      "sha256": "bf676db6539da37c15589d88963eada798315af2062d61c27505ca527d6fb8c8"
+    },
+    "broadcast/7717616.mp3": {
+      "bytes": 541509,
+      "sha256": "2dce8c433088323350a1964de32eb1002c9af95e1196b91b5d66cd4aff30df8d"
+    },
+    "broadcast/7750089.mp3": {
+      "bytes": 390626,
+      "sha256": "617b40f8a8c7355a964207338d9a6668771813d44f6b1ac7e6a25d5fde8fc5ab"
+    },
+    "broadcast/7805936.mp3": {
+      "bytes": 611727,
+      "sha256": "9198e00277a39f5f44a77f0e3d177cd3d41ed212ae5290bc9a5263da8ac36736"
+    },
+    "broadcast/7842145.mp3": {
+      "bytes": 666479,
+      "sha256": "1720e115602d9ec15d39b53c391e667df71a4a266bed3d8640aebb1aab1c2e6d"
+    },
+    "broadcast/7847923.mp3": {
+      "bytes": 482368,
+      "sha256": "760b06a1eaf3e994dac05c85c9570ed3decd98c96299ace41d659f1da3567243"
+    },
+    "broadcast/7862372.mp3": {
+      "bytes": 668777,
+      "sha256": "06f05fb33cbbe5e387ef4288fb53b201f672a88a24548f3a71a78ccf54c135a1"
+    },
+    "broadcast/7876003.mp3": {
+      "bytes": 594381,
+      "sha256": "e4d60f3ab61a0261994579b0aba54df682b3e0235a49d1628660211b3eed18e2"
+    },
+    "broadcast/7897823.mp3": {
+      "bytes": 677345,
+      "sha256": "3e18f032d8c59cf50c95503fcd7e1a12a8668753fdcf288ca5257fc6a22597e6"
+    },
+    "broadcast/7902900.mp3": {
+      "bytes": 555093,
+      "sha256": "3a2573a8c208e68ba33e3f3260f1106bb59162a2cd35cf657e8130afd62368e5"
+    },
+    "broadcast/7922042.mp3": {
+      "bytes": 789986,
+      "sha256": "6189c5cb4eb7eb889d18edd43c5138eb1eed5957cc435ad325b7bd2e7a95b293"
+    },
+    "broadcast/7932638.mp3": {
+      "bytes": 806704,
+      "sha256": "621abb3ff25187e90708ca365637a5c432e3aa9bac3b1b2d1b9a8771327ad4ea"
+    },
+    "broadcast/7937763.mp3": {
+      "bytes": 707857,
+      "sha256": "07960fc391633b346f559e5244ddbcc734ea86b0d6ee26c964d55010b1c9a1d8"
+    },
+    "broadcast/7938144.mp3": {
+      "bytes": 706812,
+      "sha256": "eaa1204c71b1f0471a7250dcb317fc1b856e2dcc88062c78e994f10f25e50f99"
+    },
+    "broadcast/7940837.mp3": {
+      "bytes": 765953,
+      "sha256": "487e8ef86bc9559ac6324514d88b84117795fa4329318b1ac948de38f1490286"
+    },
+    "broadcast/7955472.mp3": {
+      "bytes": 612771,
+      "sha256": "bffa2ab812d2e686d4e6184ebfcbf985090babbbdc556ab40096959b8017b8f4"
+    },
+    "broadcast/7958511.mp3": {
+      "bytes": 473799,
+      "sha256": "8dde0d2ed6fc1bb65aa7e8c839389b628750a54cafd82c9e31a16d891d92b407"
+    },
+    "broadcast/7963076.mp3": {
+      "bytes": 544225,
+      "sha256": "1f1360975ab59159bb8d3229fde88dc3b260e5756ca29c74900decc9a9f200ce"
+    },
+    "broadcast/7963085.mp3": {
+      "bytes": 656238,
+      "sha256": "6e8766df920eacb2952831e160567692bd2ce97e1938e8491612554d069d917d"
+    },
+    "broadcast/7966564.mp3": {
+      "bytes": 772432,
+      "sha256": "de6bf3c579a9eecfdeb727b69b3293c2af6cbd08499d2afaeac5bb03f41326f0"
+    },
+    "broadcast/7979814.mp3": {
+      "bytes": 658955,
+      "sha256": "650922cd8fccd16a4f0d7a18b81156c5554e5a4982ccd5117eccd195b30d829a"
+    },
+    "broadcast/7980779.mp3": {
+      "bytes": 527717,
+      "sha256": "8216c6406f726200f1e82982b7b0d6c3643f65d0904ec42df76f7b3096f12778"
+    },
+    "broadcast/7980848.mp3": {
+      "bytes": 421346,
+      "sha256": "48c8315c8f7ee6a0b98d1340f78c32f6eaa4c3ffbad3d95828217c8d4d4d781a"
+    },
+    "broadcast/7985917.mp3": {
+      "bytes": 410688,
+      "sha256": "0ca1452ebf69ee5e2e54a1a59693f65bf0c4f918825c0463284251557d025446"
+    },
+    "broadcast/7989017.mp3": {
+      "bytes": 358443,
+      "sha256": "645ac9146c8c0c91bf9152a6a2e043d62a4108aed7da4d69e8a7ba31a863549d"
+    },
+    "broadcast/7995839.mp3": {
+      "bytes": 702842,
+      "sha256": "69cb7f8d89302d8d7f1dc20836ac12bc13e476193ea7273831b2588e2c4c1cb0"
+    },
+    "broadcast/8003108.mp3": {
+      "bytes": 604412,
+      "sha256": "b7bd0e19201b3efd3f61fda1eafec2e7a2866bfa5f5ff564097939b473296782"
+    },
+    "covers-extra.png": {
+      "bytes": 3753057,
+      "sha256": "c3ad4e013342bfa92d0582d2d544b43d53a47aa3025a295ef961085b267f5209"
+    },
+    "covers.png": {
+      "bytes": 3362055,
+      "sha256": "cabb8523fbd97bc8fa70098e3c06a6b8c3d63c4aa580896e4de9bd9127418b2d"
+    },
+    "english-v015.tar.gz": {
+      "bytes": 41674201,
+      "sha256": "365b536b5f15707d577e6637b7b83a660adac0d9f30e5500b337777bdf43d1c6"
+    },
+    "example-first.json": {
+      "bytes": 1139960,
+      "sha256": "3835337c6ab35dd19f73bbc0a96f0c76893ff4a3b8eab989348632fdd3c219fb"
+    },
+    "island.png": {
+      "bytes": 2307177,
+      "sha256": "b789f15f9dabdfb4e59c22dc77062f9bc7c019865d065258a5e788099ffcd7ae"
+    },
+    "lexicon.json": {
+      "bytes": 8887492,
+      "sha256": "0ba8657c26a680b82871e3bacd8d52fa3458a2091820acf5e8368f5aabbb39ac"
+    },
+    "listening-covers.png": {
+      "bytes": 3833059,
+      "sha256": "a75ac82825dc9bb6b375fef6dce038dfdcdd6e14645eff19496ec91ebd1c1d2e"
+    },
+    "morph-stage.json": {
+      "bytes": 2035877,
+      "sha256": "2e5e9fde6f5b12f9b01f67664b9a7e550196f8f5dde20a79685a0f5521efa3a5"
+    },
+    "morph.json": {
+      "bytes": 2574077,
+      "sha256": "bd1045f309072a8ae21d0bc590e9071b84cb9f71523fd2935da236bbbc464b6a"
+    },
+    "natural/Microsoft.ML.OnnxRuntime.dll": {
+      "bytes": 228384,
+      "sha256": "89d4bc64a991ab349f4cd25c6f60ddaaf443be12cd98cb645d8ee03df7689969"
+    },
+    "natural/System.Buffers.dll": {
+      "bytes": 20856,
+      "sha256": "accccfbe45d9f08ffeed9916e37b33e98c65be012cfff6e7fa7b67210ce1fefb"
+    },
+    "natural/System.Memory.dll": {
+      "bytes": 142240,
+      "sha256": "bf3fb84664f4097f1a8a9bc71a51dcf8cf1a905d4080a4d290da1730866e856f"
+    },
+    "natural/System.Numerics.Vectors.dll": {
+      "bytes": 115856,
+      "sha256": "1d3ef8698281e7cf7371d1554afef5872b39f96c26da772210a33da041ba1183"
+    },
+    "natural/System.Runtime.CompilerServices.Unsafe.dll": {
+      "bytes": 16768,
+      "sha256": "66409f670315afe8610f17a4d3a1ee52d72b6a46c544cec97544e8385f90ad74"
+    },
+    "natural/af_heart.bin": {
+      "bytes": 522240,
+      "sha256": "d583ccff3cdca2f7fae535cb998ac07e9fcb90f09737b9a41fa2734ec44a8f0b"
+    },
+    "natural/am_michael.bin": {
+      "bytes": 522240,
+      "sha256": "1d1f21dd8da39c30705cd4c75d039d265e9bc4a2a93ed09bc9e1b1225eb95ba1"
+    },
+    "natural/bf_emma.bin": {
+      "bytes": 522240,
+      "sha256": "669fe0647f9dd04fcab92f1439a40eeb4c8b4ab1f82e4996fe3d918ce4a63b73"
+    },
+    "natural/bm_george.bin": {
+      "bytes": 522240,
+      "sha256": "c4b235a4c1f2cd3b939fed08b899ce9385638b763f7b73a59616c4fc9bd6c9bc"
+    },
+    "natural/gb_gold.json": {
+      "bytes": 2838552,
+      "sha256": "29e62f4b60261c88f7f3c2c7811ca3825978948090b72d2b27d565b729282f71"
+    },
+    "natural/gb_silver.json": {
+      "bytes": 3663898,
+      "sha256": "48131e2d92ccc41655f4543e87e0f938e71463eb5a54be7f0693bb712ebb6bce"
+    },
+    "natural/kokoro.onnx": {
+      "bytes": 92361116,
+      "sha256": "fbae9257e1e05ffc727e951ef9b9c98418e6d79f1c9b6b13bd59f5c9028a1478"
+    },
+    "natural/onnxruntime.dll": {
+      "bytes": 14186016,
+      "sha256": "dec964ab1ee36cc9b0ae247d13b376627992fc57dec0454354017ab8fd84f1ea"
+    },
+    "natural/onnxruntime_providers_shared.dll": {
+      "bytes": 22088,
+      "sha256": "a2b3a50956aa75a9879c8472bc7df4f7a8072bcd2db19a1b7d988e7688f293ef"
+    },
+    "natural/us_gold.json": {
+      "bytes": 3000469,
+      "sha256": "dc414872a49a28ae6c141463d502fd945f3b2fde040484fdc47d00cc4612686f"
+    },
+    "natural/us_silver.json": {
+      "bytes": 3099517,
+      "sha256": "de8f67be911bb6c659187b4a65fd966b6a30e56350e0f790d763210b053ac475"
+    },
+    "night.png": {
+      "bytes": 2110352,
+      "sha256": "6e285979de3567cda2ea0ced6d03fc65ec79a88501ec71ddb8e858d9533a5256"
+    },
+    "origins.json": {
+      "bytes": 2071826,
+      "sha256": "fef46d4ce70256157dfc9cbc78b598e9d9ad1bf592d5c5c6a185fb8aeb28251e"
+    },
+    "sense-recordings.json": {
+      "bytes": 9710345,
+      "sha256": "641292dcf208f06bc85934c5340b7285af8a7b43f936c1a5b0af8183c31bf778"
+    },
+    "sprites.png": {
+      "bytes": 2649329,
+      "sha256": "40c12f136eab0a393a5df34e010e30c198b084fc76f975d9a37f80217ee27ed5"
+    },
+    "sprites2.png": {
+      "bytes": 2387806,
+      "sha256": "84b2e455481d87a27fd442b504401743740ef25d7ec76e67427516e8e3018ae3"
+    },
+    "stamps.png": {
+      "bytes": 3158097,
+      "sha256": "77a96b8b33c0ad7e75a714bb6ed694afb1b83e1d2b842bc365f75db3dc5f0957"
+    },
+    "usage-stage.json": {
+      "bytes": 8839555,
+      "sha256": "c8d8af44dc0960f58fcda77cc531c61091086798da68bd6cc64847076a56f7de"
+    },
+    "usage.json": {
+      "bytes": 9190827,
+      "sha256": "21b8dad574665fb6a20fc13204a338f4cec5e9d1ff0c5b1804e163062a6c8ce1"
+    }
+  }
+}

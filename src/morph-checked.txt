@@ -1,0 +1,159 @@
+# word | + separated word-specific cues, or . for a whole word | learning note | related forms
+monday|.|周一通常是工作周的第一天。时间表里写 Mon.，说“周一早上”用 on Monday morning。|tuesday wednesday thursday friday weekday
+tuesday|.|记住缩写 Tue.，开头是 Tue，不是 Thu。说“每周二”用 on Tuesdays。|thursday monday wednesday weekday
+wednesday|.|按 Wed 这三个字母记住拼写。读的时候只听到两个音节，写的时候别漏掉中间的 d。|tuesday thursday weekday
+thursday|.|周四缩写 Thu. 或 Thurs.，开头像 think 的 th。和 Tuesday 放在一起听一遍。|tuesday friday wednesday weekday
+friday|.|周五缩写 Fri.。把 Friday night 和周末前的一晚连起来记。|thursday saturday weekend weekday
+saturday|.|周六缩写 Sat.。说“周六下午”用 on Saturday afternoon。|friday sunday weekend
+sunday|sun:太阳+day:一天|用周日晒太阳的画面记 Sunday。星期名首字母要大写。|saturday weekend monday
+weekday|week:一周+day:一天|通常指周一到周五中的一天。on weekdays 表示在工作日。|weekend week day
+weekend|week:一周+end:末尾|一周的末尾。美式常说 on the weekend，英式常说 at the weekend。|weekday week end
+today|.|句子里可以直接说 I’m busy today。说“今天早上”通常用 this morning。|yesterday tomorrow tonight
+tonight|.|把时间放在末尾说 See you tonight。这里的 tonight 已经表示“在今晚”。|night today tomorrow
+tomorrow|.|拼写只有一个 m、两个 r。tomorrow morning 指明天早晨。|yesterday today tonight
+yesterday|.|yesterday 常和过去时一起用。说“昨天晚上”习惯用 last night。|tomorrow today
+twenty|.|20 是 twenty，12 是 twelve。放进年龄里读一遍 twenty years old。|two twelve thirty
+thirty|.|thirteen 是 13，thirty 是 30。听写价格时注意末尾有没有 n。|three thirteen twenty forty
+forty|.|40 的开头是 for，不能照搬 four 里的 u。比较 fourteen 和 forty。|four fourteen fifty thirty
+fifty|.|在电话里确认数字时，可以把 fifty 说成 five zero 来和 fifteen 区分。|five fifteen forty sixty
+sixty|six:六+-ty:整十数|sixty 是 60。16 的拼写是 sixteen，结尾多一个 n 音。|six sixteen seventy fifty
+seventy|seven:七+-ty:整十数|七个十是七十。比较 seventeen 和 seventy 的结尾。|seven seventeen sixty eighty
+eighty|.|eight 和 eighty 都只有一个 t。遇到 eight 结尾时直接写 y。|eight eighteen seventy ninety
+ninety|nine:九+-ty:整十数|ninety 里的 e 要保留。序数词 ninth 反而去掉 e。|nine nineteen eighty hundred
+hundred|.|具体数目用 two hundred people，泛指用 hundreds of people。|thousand million
+burger|.|hamburger 的短形式。用菜单上的 cheeseburger 和 veggie burger 记这个词。|hamburger cheese
+hamburger|.|把它当一个词记。点餐时可以说 a hamburger and fries。它不一定含有火腿。|burger
+intercourse|.|现代英语中常见于 sexual intercourse。表示日常交往时可以用 interaction。|interaction
+butterfly|butter:黄油+fly:飞虫|用一对黄油色的翅膀联想蝴蝶。这个画面只用来助记。|fly dragonfly
+nightmare|.|想象从噩梦中惊醒。have a nightmare 也可以指经历一件特别糟糕的事。|night dream
+nickname|.|a nickname 是别人常用来称呼你的别名。把自己的昵称放进 My nickname is … 里。|name
+cocktail|.|记住酒单上 cocktail 的整体拼写。也可说 a fruit cocktail，指混合水果。|drink
+peacock|.|想象开屏的雄孔雀。雌孔雀是 peahen。|bird
+wardrobe|.|把门打开看见一整柜衣服。wardrobe 还可以指一个人所有的衣服。|clothes clothing
+suitcase|suit:套装+case:箱子|把一套衣服装进旅行箱。一个箱子可以说 a suitcase，行李的总称是 luggage。|case luggage baggage
+briefcase|brief:文件、案情摘要+case:箱子|装工作文件的包。想象开会前从公文包里取出一份简报。|case suitcase
+aircraft|air:空中+craft:交通工具|aircraft 单复数相同。one aircraft，two aircraft。|airplane plane spacecraft
+spacecraft|space:太空+craft:交通工具|在太空里飞行的航天器。复数也写 spacecraft。|space aircraft
+grandson|grand:隔一代的+son:儿子|用两代人的关系记，孩子的儿子是 grandson。|granddaughter grandchild son
+granddaughter|grand:隔一代的+daughter:女儿|grand 和 daughter 各有一个 d，连起来要保留两个 d。|grandson grandchild daughter
+grandmother|grand:隔一代的+mother:母亲|父母的母亲。需要分清外婆时可说 my maternal grandmother。|mother grandfather grandparent
+grandfather|grand:隔一代的+father:父亲|父母的父亲。需要分清爷爷时可说 my paternal grandfather。|father grandmother grandparent
+pineapple|pine:松树+apple:苹果|看菠萝外皮的鳞片，想象一颗松果形的大苹果。这是形状联想。|fruit
+strawberry|straw:稻草+berry:浆果|想象草莓躺在一层稻草上。复数先把 y 改成 i 再加 es。|berry
+rainbow|rain:雨+bow:弧形、弓|雨后天空的一道弧。这里的 bow 读音和 go 押韵。|rain bow
+farewell|fare:过日子、进展+well:好|把它理解成临别时祝对方一切顺利。a farewell party 是欢送会。|goodbye
+goodbye|.|说再见时也可以简短地说 Bye。写作时注意 goodbye 连写。|farewell
+chicken|.|指一只鸡可以说 a chicken，指食物时直接说 some chicken。|chick egg
+maiden|.|a maiden voyage 是一艘船的第一次航行。把 maiden 和“第一次”连起来记。|voyage
+warden|.|用 a prison warden 记住管理监狱的人。|prison guard
+inner|.|想象同心圆。里面那圈是 the inner circle，外面的是 the outer circle。|inside outer
+outer|.|把外面一层说成 the outer layer。对照 inner layer 一起记。|outside inner
+internal|intern:内部，历史词干+-al:与……有关的|用 internal affairs 表示内部事务。注意这里的词干和名词“实习生”分开记。|external internally interior
+external|extern:外部，历史词干+-al:与……有关的|external factors 指外部因素。和 internal factors 组成一对。|internal externally exterior
+intern|.|说“做实习生”可以用 work as an intern，实习经历是 an internship。|internship
+externalize|external:外部的+-ize:使……化|把感受或想法通过言语和行动表现出来。英式也写 externalise。|external
+ascent|.|登高时想 the ascent of a mountain。ascend 是动词，descent 是相反方向。|ascend descent
+descent|.|往下走时想 a steep descent。谈家族时 of Chinese descent 表示华裔。|descend ascent
+customer|.|把顾客和店员放在收银台两边。a regular customer 是一位老顾客。|client consumer
+trainer|train:训练+-er:执行训练的人|想象健身教练 a personal trainer。英式英语里的 trainers 也能指运动鞋。|train training
+ruler|rule:统治、标线+-er:人或工具|一个意思是统治者，另一个是尺子。联想国王拿着一把尺子。|rule
+saucer|.|放杯子的小碟。a cup and saucer 是一套杯碟。|cup plate
+cobbler|.|联想在街角修鞋的人，a shoe cobbler。也可以指上面盖着面团的水果甜点。|shoe
+wager|.|动词 wager 和名词 a wager 都和打赌有关，可以用更常用的 bet 来记。|bet
+mariner|marin:海+-er:从事者|在海上工作的人。比较 marine 和 sailor。|marine sailor sea
+plumber|.|修水管的人。听示范音时留意中间的 b 不发音。|plumbing pipe
+pitcher|pitch:投球+-er:投球的人|棒球里是投手。a pitcher of water 里的 pitcher 则是带把手的水壶。|pitch
+frontier|.|把边界想成探索的最前沿。the frontiers of science 指科学前沿。|border
+ranger|.|在公园巡护的人叫 a park ranger。|park forest
+movie|.|和 film 一起记。go to the movies 是去看电影。|film cinema
+familiar|.|I’m familiar with this song 和 This song is familiar to me 从不同角度说同一件事。|familiarity unfamiliar
+familiarity|familiar:熟悉的+-ity:性质、状态|熟悉某事常用 familiarity with something，重音位置和 familiar 不同。|familiar unfamiliar
+automation|automat:自动运作+-ion:过程、结果|从 automate 变来时去掉结尾 e。factory automation 是工厂自动化。|automate automatic
+punctuation|punctuat:加标点+-ion:动作或结果|由 punctuate 去掉 e 后接 -ion。punctuation marks 是标点符号。|punctuate
+range|.|a wide range of 是“各种各样的”。range from A to B 表示范围从 A 到 B。|variety
+wage|.|wages 常按小时或星期算，salary 通常指固定的薪水。|salary income
+nick|.|a small nick 是小缺口。in the nick of time 是“在最后一刻，正好来得及”。|cut
+bye|.|简短告别时说 Bye。机场候机时还能听到 goodbye。|goodbye farewell
+straw|.|可以想象一根空心的麦秆。咖啡店里的吸管也叫 a straw。|hay
+mare|.|马厩里的母马是 mare，公马是 stallion。把它和 horse 放在一起记。|horse
+anonymous|an-:没有、无+onym:名字+-ous:具有……的|匿名的留言不署名。an anonymous message 是一条匿名消息。|anonymity pseudonym
+anonymity|an-:没有、无+onym:名字+-ity:状态|stay anonymous 是保持匿名，protect someone’s anonymity 是保护某人的匿名身份。|anonymous
+adjustment|adjust:调整、适应+-ment:行为或结果|把椅子调高一点就是 make a small adjustment。|adjust adjustable
+adjustable|adjust:调整+-able:可……的|可以调高度的椅子是 an adjustable chair。|adjust adjustment
+independence|in-:不、非+depend:依赖+-ence:性质、状态|不用依赖别人是独立。financial independence 表示经济独立。|independent dependent depend
+independent|in-:不、非+depend:依赖+-ent:具有……性质的|不依赖他人。表示独立于某人或某机构，用 independent of。名词结尾是 -ence。|independence depend dependent
+invaluable|in-:不、非+valu:估价+-able:能够……的|贵重到难以估价，就是极其有用或宝贵的。invaluable advice 是非常宝贵的建议。|value valuable
+insensitive|in-:不、非+sensitive:敏感的|对别人的感受不够敏感。be insensitive to someone’s feelings。|sensitive sensitivity
+invisible|in-:不、非+vis:看+-ible:能够……的|用 invisible ink 写下看不见的字。反过来 visible 是能看见的。|visible visibility vision
+increase|.|读 increase 时注意重音。名词 an increase 重音靠前，动词 prices increase 重音靠后。|decrease increasing
+include|in-:向内、在内+clude:合上、关住|想象把选中的内容圈在里面。include tax 表示包含税费。|including exclude inclusion
+inside|in:在里面+side:一侧|on the inside 指在内侧，inside the box 指在盒子里。|outside side
+inhale|in-:向内、进入+hale:呼吸，历史词根|吸气时说 inhale，呼气时说 exhale。|exhale breath
+exhale|ex-:向外+hale:呼吸，历史词根|用呼吸动作记 exhale slowly，慢慢呼气。|inhale breathe
+invention|invent:发明+-ion:行为或结果|inventor 发明了一项 invention。发明新的东西用 invent，发现已有的东西用 discover。|invent inventor
+inventor|invent:发明+-or:做这件事的人|发明新东西的人是 inventor。|invent invention
+installation|install:安装+-ation:过程或结果|电脑里安装软件是 software installation，展厅里的装置艺术也叫 installation art。|install
+investor|invest:投资+-or:做这件事的人|把 invest、investor、investment 连起来说。|invest investment
+investment|invest:投资+-ment:行为或结果|把时间或金钱投入到某件事。an investment in education 也可以指教育投入。|invest investor
+traditional|tradition:传统+-al:与……有关的|a traditional dish 是一道传统菜。|tradition traditionally
+traditionally|tradition:传统+-al:与……有关的+-ly:副词，按照……方式|放在句首的 Traditionally, … 表示按照惯例。|tradition traditional
+especially|especial:特别的+-ly:副词|强调其中一项时说 I like fruit, especially oranges。|special specially
+effect|ef-:向外、加强+fect:做、造成|常见搭配 have an effect on。试着把 The change affected us 改成 The change had an effect on us。|effective affect
+effective|effect:效果+-ive:有……作用的|达成预期效果是 effective，做得高效是 efficient。|effect effectively efficient
+effectively|effective:有效的+-ly:副词|communicate effectively 是有效地沟通。|effect effective
+affect|af-:向、加强+fect:做、造成|常用动词，后面直接接受到影响的人或事。名词“影响”常用 effect。|effect affected affection
+misunderstand|mis-:错误地+understand:理解|把对方的话理解错了就是 misunderstand。过去式是 misunderstood。|understand misunderstanding
+unfair|un-:不、非+fair:公平的|比较 fair 和 unfair。That’s unfair 表示那不公平。|fair unfairness
+unhappy|un-:不、非+happy:开心的|变成名词 unhappiness 时，先把 y 改成 i。|happy happiness unhappiness
+unknown|un-:不、非+known:已知的|未知号码叫 an unknown number。known 是 know 的过去分词。|know known
+unusual|un-:不、非+usual:平常的|遇到不同寻常的情况可以说 That’s unusual。|usual usually
+irregular|ir-:不、非+regular:规则的|irregular verbs 是不规则动词。词根以 r 开头，前缀写成 ir-。|regular irregularity
+illegal|il-:不、非+legal:合法的|legal 以 l 开头。il- 接上去后出现两个 l。|legal illegally
+impatient|im-:不、非+patient:有耐心的|等得不耐烦可以说 get impatient。|patient patience impatience
+incorrect|in-:不、非+correct:正确的|错题里的 an incorrect answer。对照 correct 再读一遍。|correct correctly
+unable|un-:不、非+able:能做到的|不能做某事可以说 be unable to do something。|able ability
+unlikely|un-:不、非+likely:可能的|It’s unlikely to rain 表示不太可能下雨。|likely
+prefix|pre-:在前面+fix:固定、附着|附在词基前的部分是前缀。比如 preview 里的 pre-。|suffix preview
+suffix|suf-:在后、附加+fix:固定、附着|附在词基后的部分是后缀。比如 teacher 里的 -er。|prefix
+preview|pre-:预先+view:看|先看一眼，记住预览文件或预告片的 preview。|view review
+review|re-:再次+view:看|重新看一遍学过的内容，就是复习。a book review 则是书评。|view preview
+rewrite|re-:重新+write:写|把句子换个说法重新写，rewrite the sentence。|write writer
+replay|re-:再次+play:播放|点击重播键再听一次。|play repeat
+rebuild|re-:重新+build:建造|重建一座桥是 rebuild a bridge，重新建立信任是 rebuild trust。|build building
+return|re-:返回+turn:转向|return the book 是还书，return home 是回家。|turn
+repair|.|修理自行车可以说 repair a bike 或 fix a bike。pair 在这里不能解释“修理”。|fix repairable
+recover|.|说“从病中康复”用 recover from an illness。和重新盖上东西的 re-cover 分开记。|recovery
+library|.|把图书馆和借书联系起来。at the library，borrow a book，return it on time。|librarian book
+librarian|librar:图书馆的词干+-ian:从事者|从 library 去掉 y 再接 -ian，得到图书馆员。|library
+scientist|scient:科学、知识+-ist:从事者|做科学研究的人。science 变成 scientist 时不保留结尾的 ce。|science scientific
+scientific|scient:科学、知识+-ific:具有……性质的|scientific evidence 是科学证据。science 和 scientific 的重音位置不同。|science scientist
+biologist|bio:生命+log:研究、学科+-ist:从事者|研究生命的学者就是生物学家。比较 biology、biological 和 biologist。|biology biological
+microphone|micro:微小+phone:声音|用麦克风把细小的声音传出去。口语中常缩短为 mic。|telephone headphone
+microbiology|micro:微小+bio:生命+logy:学科|从微小的生物想到微生物学。|biology microorganism
+microscope|micro:微小+scope:观察仪器|显微镜让很小的东西看得见，望远镜让很远的东西看得见。|telescope microscopic
+telescope|tele:远+scope:观察仪器|用望远镜看远处。比较 microscope。|microscope television
+television|tele:远+vis:看+-ion:名词词尾|远处的画面传到了眼前。口语中缩成 TV。|vision telescope
+headphone|head:头+phone:声音、耳机|表示一副耳机通常用复数 a pair of headphones。|earphone microphone
+laptop|lap:大腿上方+top:上面|想象电脑放在膝上。对比桌上的 desktop。|desktop computer
+keyboard|key:按键+board:板|一块排列着按键的板。type on a keyboard 是用键盘打字。|key board
+notebook|note:笔记+book:本子|随手记笔记的本子。write it in your notebook。|note book
+classmate|class:班级+mate:同伴|同班的人是 classmate，同屋的人是 roommate。|roommate schoolmate class
+classroom|class:上课、班级+room:房间|把老师、课桌和同学放进同一个房间。in the classroom 表示在教室里。|class classmate room
+schoolmate|school:学校+mate:同伴|同校的同学，范围比 classmate 大。|classmate school
+roommate|room:房间+mate:同伴|room 和 mate 连接处的两个 m 都要保留。|classmate room
+sunlight|sun:太阳+light:光|想象一束透过窗子的阳光。in direct sunlight 是在阳光直射下。|sun sunshine light
+sunshine|sun:太阳+shine:照耀|想象出门晒太阳。enjoy the sunshine 表示享受阳光。|sunlight shine
+daylight|day:白天+light:光|白天的自然光。in broad daylight 是在光天化日之下。|day sunlight light
+afternoon|after:在……之后+noon:中午|正午过后就是下午。一般说 in the afternoon，特指今天下午用 this afternoon。|noon evening
+birthday|birth:出生+day:日子|出生的日子。on my birthday 是在我生日那天。|birth day
+friendship|friend:朋友+-ship:关系、身份|人是 friend，两个人之间的关系是 friendship。|friend friendly
+freedom|free:自由的+-dom:状态|有做某事的自由用 the freedom to do something。|free
+kindness|kind:善良的+-ness:性质、状态|一个善举是 an act of kindness。|kind kindly
+kindly|kind:友善的+-ly:以……方式、有……特点|She smiled kindly 是和气地微笑。a kindly man 里的 kindly 则是形容词。|kind kindness
+performance|perform:表演、执行+-ance:行为或表现|舞台上是演出，工作中是表现。想想 a live performance 和 job performance 的区别。|perform performer
+capacity|capac:容纳、能力+-ity:性质、状态|电影院能坐多少人是 seating capacity，学习的能力则是 capacity to learn。|capable capability
+activity|activ:活跃的词干+-ity:性质、活动|由 active 去掉末尾 e，再加 -ity。school activities 是学校活动。|act active
+ability|abil:能够，able 的变形+-ity:性质、能力|able 变成名词时词干写成 abil。the ability to learn 表示学习的能力。|able unable
+location|loc:地方+-ation:名词，地点或结果|locate 是定位，location 是位置。在地图上找一个地点就能把两个词连起来。|locate local
+libraries|librar:图书馆词干+-ies:以辅音加 y 结尾的复数|library 末尾的 y 先改成 i 再加 es。对比 city 和 cities。|library librarian
+teetotal|.|完全不喝酒可以说 I’m teetotal。把 teetotaller 同样作为一个完整的词来记。|abstain

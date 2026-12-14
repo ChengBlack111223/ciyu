@@ -1,0 +1,133 @@
+# word | annotated units | association | family | original EN example | original ZH version
+explore|ex-:向外+plore:呼喊，联想记法|想象在山谷里呼喊，循着回声向外探索。这个词源说法仍有争议。现代英语把 explore 整体作为词基，去 e 加 -ation 得 exploration。|explorer exploration exploratory|Let's explore what happens when we change the temperature.|我们来探究一下改变温度会发生什么。
+approach|ap-:向、朝+proach:靠近|从“走近”联想到“着手处理”。处理问题的途径就是 an approach to a problem。|approachable unapproachable|A train was approaching the station as we crossed the bridge.|我们过桥时，一列火车正驶近车站。
+balance|balance:平衡|想象天平的两端。让两件事保持平衡用 balance A with B，账户上的余额也叫 balance。|balanced imbalance unbalanced|She balances a part-time job with her studies.|她兼顾着兼职工作和学业。
+curious|curi:关心、留意+-ous:具有……的|看到细节就想追问。好奇用 curious，好奇心是 curiosity，注意中间没有第二个 u。|curiosity curiously|I was curious about the tiny footprints in the snow.|我很好奇雪地里那些小小的脚印是怎么来的。
+opportunity|opportune:合适的+-ity:状态、性质|合适的时机就是机会。opportune 去掉末尾的 e 再加 -ity。|opportune opportunist|The internship gave me an opportunity to work abroad.|这次实习给了我一个去国外工作的机会。
+journey|journ:日、天+-ey:名词结尾|把旅程记成一天一天走过的路。journal 可以指按日记录的日记。|journal journalist|The hardest part of the journey was the final climb.|旅途中最艰难的是最后那一段爬坡。
+achieve|achieve:实现、完成|记住中间是 ie。先设定 a goal，再 achieve it，完成后就有 a sense of achievement。|achievement achiever|We achieved our goal a week ahead of schedule.|我们提前一周实现了目标。
+challenge|challenge:挑战|任务让人觉得有难度，就用 challenging。接受挑战是 take on a challenge。|challenging challenger|The biggest challenge is finding a quiet place to study.|最难的是找到一个安静的学习场所。
+benefit|bene:好+fit:做，历史词形|联想“带来好处”。注意 benefit from 是从中受益，benefit someone 是使某人受益。|beneficial beneficiary|Students can benefit from a few minutes of daily practice.|每天练习几分钟就能让学生受益。
+focus|focus:焦点|想象给相机对焦。把注意力对准某事时，用 focus on。|focused focal refocus|It's easier to focus on one small task at a time.|一次只做一件小事，更容易集中注意力。
+effort|ef-:向外+fort:力量|联想把力气使出来。make an effort 表示为某事付出努力。|effortless effortlessly|The whole team made an effort to reduce waste.|整个团队都在努力减少浪费。
+essential|essent:本质+-ial:与……有关的|从“本质”联想到缺了它就不行。生活必需品常用复数 essentials。|essence essentially|Clean water is essential for every community.|每个社区都离不开洁净的水。
+improve|improve:改善|improve 后面能直接接要改善的事物。加 -ment 表示“改进、进步”。|improvement improved|Reading aloud has improved my pronunciation.|大声朗读改善了我的发音。
+maintain|main:手，古义+tain:保持|想象用手一直托着，让某种状态保持下去。名词是 maintenance，注意中间的 e。|maintenance retain contain|We need to maintain a steady pace on the climb.|爬坡时我们需要保持稳定的步速。
+available|avail:有用、可利用+-able:能够……的|东西能用、房间能订、人有空，都可以说 available。|availability unavailable avail|Are there any seats available on the evening train?|晚上的那趟火车还有座位吗？
+resource|resource:可利用的资源|把有用的时间、资料和人手都算进 resources。有办法利用手头资源的人很 resourceful。|resourceful resourcefulness|Our library is a useful resource for language learners.|我们的图书馆能为语言学习者提供实用的资源。
+discover|dis-:去掉+cover:覆盖|像揭开一块布，看见原来就存在的事物。discovery 是发现，invention 是发明。|discovery rediscover cover|We discovered a small café behind the museum.|我们在博物馆后面发现了一家小咖啡馆。
+adapt|ad-:向、使+apt:适合|让自己变得适合新的环境。adapt to 是适应，adapt a book 是改编书。|adaptation adaptable apt|It took me a few weeks to adapt to the new schedule.|我用了几个星期才适应新的作息。
+experience|experience:经历、经验|一次具体经历可以数，一门技能积累的经验通常不可数。|experienced inexperienced|Working in a busy kitchen gave her valuable experience.|在忙碌的厨房工作让她积累了宝贵经验。
+beyond|beyond:在……之外|想象越过眼前那条线。既可说山那边，也可说 beyond my control，超出我的控制。| |The sea was just beyond the row of houses.|那排房子后面就是大海。
+encourage|en-:使具有+courage:勇气|让某人有勇气行动。常接 encourage someone to do something。|encouragement encouraging courage|My teacher encouraged me to enter the writing contest.|老师鼓励我参加写作比赛。
+confident|con-:加强+fid:相信+-ent:具有……的|把“相信”放在自己身上，就是自信。confidence 表示信心。|confidence confidently confide|She sounded confident when she answered the last question.|她回答最后一个问题时听上去很自信。
+patient|pati:承受+-ent:具有……的、人|愿意等待的人有耐心，接受治疗的人是病人。两个词义可用一句话一起记。|patience patiently impatient|The nurse was patient with every patient in the room.|护士对房间里的每一位病人都很耐心。
+purpose|pur-:向前+pose:放置|把目标摆在眼前，提醒自己行动的目的。on purpose 意为故意地。|purposeful purposely|What is the main purpose of this survey?|这项调查的主要目的是什么？
+imagine|imagin:形象+-e:词尾|在脑海里形成一幅图像。imagine 后接动词时用 -ing。|image imagination imaginary|Imagine waking up to the sound of waves every morning.|想象一下每天早晨伴着海浪声醒来。
+visible|vis:看+-ible:能够……的|能被看见就是 visible。加 in- 后变成看不见的 invisible。|invisible visibility vision|The island is visible from the top floor.|从顶楼可以看见那座岛。
+protect|pro-:在前+tect:覆盖、遮蔽|站在前面为某人遮挡。protect A from B 表示保护 A 免受 B 的影响。|protection protective protector|A wide hat protects your face from the sun.|宽边帽能帮你的脸遮阳。
+consider|consider:仔细考虑|认真想过再行动。consider doing 表示考虑做某事。|consideration considerate reconsider|Have you considered taking the train instead?|你有没有考虑过改坐火车？
+inspire|in-:进入+spir:呼吸+-e:词尾|像给人注入一口新鲜空气，让他产生灵感或勇气。|inspiration inspiring inspire|Her photographs inspired me to travel by train.|她的照片让我也想坐火车去旅行。
+perspective|per-:穿过、透过+spect:看+-ive:构成词尾|从一扇不同的窗户看出去，就有了不同的视角。|inspect spectator prospect|Living abroad gave me a new perspective on my own culture.|在国外生活让我从新的角度看待自己的文化。
+significant|signific:表示意义+-ant:具有……的|sign 是标记。值得做上标记的变化，通常很重要或很明显。|sign significance significantly|There was a significant increase in the number of visitors.|游客人数有了显著增长。
+strategy|strateg:统筹、谋划+-y:名词结尾|把整场学习当作一盘棋。策略考虑整体，具体走法才是 tactics。|strategic strategically strategist|Our strategy is to test the idea with a small group first.|我们的策略是先在一个小组里试验这个想法。
+precise|pre-:在前、预先+cis:切+-e:词尾|联想把多余的部分切掉，只留下精确的数值。|precision precisely concise|Can you give me the precise location of the meeting point?|你能告诉我集合地点的准确位置吗？
+evidence|e-:向外+vid:看+-ence:名词、状态|把事实摆出来让人看得见。英语里说 a piece of evidence。|evident evidently visible|There is little evidence to support that claim.|几乎没有证据能支持那个说法。
+diverse|di-:分开+vers:转向+-e:词尾|朝不同方向转，就出现了多种差异。|diversity diversify diversion|The market attracts people from diverse backgrounds.|这个市场吸引着来自不同背景的人。
+sufficient|suffici:足够+-ent:具有……的|达到所需的量就够了。sufficient for 后面接用途或对象。|suffice insufficient sufficiently|We have sufficient time to check every detail.|我们有充足的时间检查每一个细节。
+contrast|contra-:相对+st:站立|把两个事物并排放在一起看差别。in contrast 表示相比之下。|contrasting contrary|The dark trees contrast sharply with the snow.|深色的树木和白雪形成鲜明对比。
+destination|destin:确定、指定+-ation:名词|在地图上确定要抵达的地方。把 destination 和出发地 departure point 一起记。|destine destiny|The small fishing village has become a popular destination.|这个小渔村已经成了热门目的地。
+subtle|subtle:细微的|中间的 b 不发音。联想一个很难察觉、仿佛悄悄藏起来的字母。|subtly subtlety|I noticed a subtle change in her tone of voice.|我注意到她的语气有了一点微妙的变化。
+abundant|abund:充足、溢出+-ant:具有……的|想象水多到溢出杯口。名词 abundance 表示丰富、充足。|abundance abound abundantly|Fresh fruit is abundant here in summer.|这里夏天盛产新鲜水果。
+meticulous|meticul:谨慎+-ous:具有……的|联想逐行核对数据，连小数点也不放过。常用 meticulous about。|meticulously|She kept meticulous records of every experiment.|她对每次实验都做了细致的记录。
+ambiguous|ambi-:两边+ig:驱动，历史词形+-uous:具有……性质的|一个表达能把理解引向两边，就可能有歧义。|ambiguity unambiguous|The instructions were ambiguous, so we asked for an example.|说明有歧义，所以我们请对方举个例子。
+resilient|re-:回、再+sili:跳+-ent:具有……的|像弹簧受压后又弹回来。可以形容材料有弹性，也可形容人能从挫折中恢复。|resilience resiliently|These plants are surprisingly resilient after a dry summer.|经历了一个干旱的夏天，这些植物竟然恢复得很好。
+elaborate|e-:向外+labor:工作+-ate:构成动词或形容词|下足工夫做出的东西往往精细复杂。作动词时 elaborate on 表示详细说明，末尾读 /eɪt/。|elaboration labor laboratory|Could you elaborate on the second part of your proposal?|能详细讲讲你提案的第二部分吗？
+flourish|flourish:繁荣、茁壮成长|联想花朵盛开的画面。可以说植物长得好，也能说事业蓬勃发展。|flourishing floral flower|Independent bookshops can flourish in a lively neighborhood.|独立书店在充满活力的街区里也能蓬勃发展。
+island|island:岛屿|s 不发音。想象一块被海水包围的 land，读作 /ˈaɪlənd/，别按 is 和 land 分开念。|islander mainland|We rented bicycles to ride around the island.|我们租了自行车环岛骑行。
+ocean|ocean:海洋|注意 ce 在这个词里读 /ʃ/。海洋的形容词是 oceanic，重音会移动。|oceanic oceanography|A long bridge stretches out over the ocean.|一座长桥向海面延伸。
+beach|beach:海滩|ea 发长音 /iː/，结尾是 /tʃ/。想象脚踩着沙子，沿海滩走。|seaside shore|We collected smooth stones on the beach after lunch.|午饭后，我们在海滩上捡了些光滑的石头。
+airport|air:空中+port:港口|给飞机停靠的“空中港口”就是机场。|airplane seaport port|How long does it take to get to the airport by bus?|坐公交车去机场需要多长时间？
+ticket|ticket:票、券|把往返票 return ticket 和单程票 one-way ticket 放在一起记。|ticketing|Keep your ticket until you leave the station.|出站前请保管好车票。
+passport|pass:通过+port:港口、口岸|联想凭一份证件通过口岸。护照是 passport，登机牌是 boarding pass。|pass passage port|Please check when your passport expires before booking a flight.|订机票前，请先查看护照的到期日。
+reservation|reserv(e):预留+-ation:行为或结果|把桌位留给某人，就是预订。reserve 去末尾的 e，再加 -ation。|reserve reserved|I'd like to change my reservation from Friday to Saturday.|我想把周五的预订改到周六。
+luggage|lugg:搬、拖+-age:集合|把要拖着走的东西合起来叫 luggage，它是不可数名词。|lug baggage|You can leave your luggage at the front desk.|你可以把行李寄存在前台。
+departure|depart:离开+-ure:行为、结果|车站大屏上 departures 是出发班次，arrivals 是到达班次。|depart departed arrival|The departure gate changed ten minutes before boarding.|登机前十分钟，登机口变更了。
+platform|platform:平台、站台|从火车站的实体站台联想到让人交流的网络平台。| |The next train to Oxford leaves from platform three.|下一趟去牛津的火车从三号站台发车。
+deadline|dead:不能再变动的+line:界线|想象日历上划了一条不能越过的线。按时完成是 meet a deadline。|line|We moved the deadline back by two days.|我们把截止日期推迟了两天。
+feedback|feed:送入+back:回去|把结果送回给做事的人，帮助他调整。feedback 通常不可数。|feed|Could you give me some feedback on my first draft?|能给我的初稿提些意见吗？
+budget|budget:预算|把计划花的钱装进一只钱袋。within budget 表示没有超出预算。|budgeting|We found a hotel that fits our budget.|我们找到了一家符合预算的酒店。
+priority|prior:在前的+-ity:性质、状态|排在前面、需要先做的事，就是优先事项。|prior prioritize|Fixing the booking system is our top priority.|修复预订系统是我们的首要任务。
+meeting|meet:见面+-ing:活动|约好见面讨论事情。开会用 hold a meeting，参加会议用 attend a meeting。|meet|Could we move the meeting to Wednesday afternoon?|我们能把会议改到周三下午吗？
+collaborate|col-:共同+labor:工作+-ate:构成动词|一起做事就是合作。与某人合作某项目用 collaborate with someone on something。|collaboration collaborative labor|The two teams collaborated on a new training program.|两个团队合作开发了一套新的培训方案。
+lighthouse|light:光+house:建筑|海边发出引航灯光的建筑就是灯塔。|light house|The lighthouse flashed twice every ten seconds.|灯塔每十秒闪两次。
+breeze|breeze:微风|联想轻松吹过的海风。说某件事 is a breeze，也表示很容易。|breezy|A cool breeze came through the kitchen window.|一阵凉风从厨房的窗户吹了进来。
+horizon|horizon:地平线|视线尽头是地平线。用复数 horizons 还可以指人的眼界。|horizontal horizontally|A white sail appeared on the horizon.|地平线上出现了一片白帆。
+harbor|harbor:港湾、心怀|港湾把小船藏在水面上，人也可以把某种想法藏在心里。英式拼写是 harbour。|harbour|The fishing boats returned to the harbor before dark.|渔船在天黑前回到了港口。
+serendipity|serendipity:意外的美好发现|找一本书时却发现另一本文字更动人的书，这种美好的巧合就是 serendipity。|serendipitous|By pure serendipity, the stranger beside me was my old teacher.|真是巧极了，我身旁的陌生人竟是我以前的老师。
+tide|tide:潮汐|把涨潮 high tide 和落潮 low tide 成对记。潮水有涨落，形势也能 turn the tide。|tidal|At low tide, we could walk to the island.|退潮时，我们可以步行上岛。
+tranquil|tranquil:宁静的|想象清晨没有波纹的湖面。tranquility 是宁静的状态。|tranquility|The garden is particularly tranquil early in the morning.|这座花园在清晨格外宁静。
+wander|wander:漫步、走神|人在小巷里闲逛，思绪也能到处游走。别和表示“想知道”的 wonder 混淆。|wanderer wandering|We wandered through the market without buying anything.|我们在市场里逛了一圈，什么也没买。
+glimpse|glimpse:瞥见|视线只停留了一瞬。catch a glimpse of 是无意间看到。| |I caught a glimpse of a dolphin from the boat.|我从船上瞥见了一只海豚。
+glow|glow:柔和的光|想象晚霞把天边映亮。作动词表示发光，作名词指一片柔光。|glowing|The lamps gave the room a warm glow.|灯光给房间增添了一层暖意。
+shore|shore:岸边|从水里往陆地看，交界处就是 shore。offshore 表示离岸的。|offshore seashore|Small waves carried the shell back to shore.|细小的波浪把贝壳送回岸边。
+ripple|ripple:涟漪|一颗小石子引出一圈圈波纹，影响层层传开就是 a ripple effect。| |The wind sent ripples across the pond.|风吹过池塘，泛起层层涟漪。
+embrace|em-:进入、环绕+brace:手臂，古义|把人抱在怀里，也可以张开双臂接纳一种新想法。|embracing|The team was ready to embrace a different way of working.|团队已经准备好接受一种不同的工作方式。
+vivid|viv:生命、活+-id:具有……性质的|像活的一样鲜明。可形容颜色、记忆和描写。|vividly vividness revive|I still have a vivid memory of my first day at school.|我仍清楚地记得上学第一天的情景。
+cherish|cher:珍贵的+-ish:动词结尾|把一件东西放在心上，好好珍惜。这里 -ish 和表示“有点儿”的后缀不同。|cherished|I cherish the letters my grandfather sent me.|我珍藏着祖父寄给我的那些信。
+efficient|ef-:向外+fic:做+-ient:具有……性质的|少花时间和资源也能做好，是 efficient。达到预期效果是 effective。|efficiency efficiently inefficient|Taking notes by hand is more efficient for me.|对我来说，用手记笔记效率更高。
+sustainable|sustain:维持+-able:能够……的|能长久维持下去。sustainable development 指可持续发展。|sustain sustainability|We need a sustainable way to fund the project.|我们需要一种能长期支持这个项目的筹资方式。
+terminal|termin:界限、终点+-al:与……有关的|交通线路的端点联想到航站楼。terminal 也可以指与系统连接的终端。|terminate termination term|A free bus connects the two terminals.|有免费巴士往返于两座航站楼之间。
+seagull|sea:海+gull:鸥|海边常见的鸥就是海鸥。|sea gull|A seagull landed on the roof of our boat.|一只海鸥落在了船顶上。
+anchor|anchor:锚、固定|船锚让船停稳。能给人安全感的人或事也可以叫 anchor。|anchorage|We dropped anchor near a quiet beach.|我们在一片安静的海滩附近抛了锚。
+foam|foam:泡沫|海浪、咖啡和肥皂上都可能有 foam。形容泡沫丰富用 foamy。|foamy|White foam covered the rocks as the wave broke.|浪花拍碎时，白色泡沫盖住了礁石。
+skill|skill:技能|通过练习习得的本领。skilled 表示受过训练的，skillful 强调技艺高超。|skilled skillful skilful|Listening carefully is a skill you can develop.|仔细倾听是一项可以培养的技能。
+chart|chart:图表|用图表记录变化。作动词时也能表示绘制或规划。|bar graph|This chart shows how our energy use changes in winter.|这张图展示了冬季能耗的变化。
+invoice|invoice:发票、付款通知|收到 invoice 后付款，付完款拿到 receipt。|receipt|Please send the invoice to our accounts department.|请把发票寄到我们的财务部。
+attachment|attach:附上+-ment:名词、结果|随邮件附上的文件叫 attachment；对人的感情依恋也可以用这个词。|attach attached|The report is included as an attachment to this email.|报告已作为附件随这封邮件发出。
+tomato|tomato:番茄|复数在词尾加 -es，和 potato 变 potatoes 的方式一样。|potato|Slice the tomatoes just before serving.|上桌前再把番茄切片。
+rapid|rapid:迅速的|rapid 是形容词，加 -ly 变副词。形容变化很快可说 rapid change。|rapidly rapidity|The town has seen rapid growth in recent years.|这座小城近几年发展迅速。
+adequate|ad-:达到+equ:相等+-ate:构成形容词|刚好达到所需标准，也就是足够、合格。|adequately inadequate adequacy|Is there adequate space for a desk near the window?|窗边的空间够放一张书桌吗？
+prior|prior:在前的|prior to 相当于 before，常见于书面说明。|priority previously|Please read the notes prior to the meeting.|请在会前阅读这些说明。
+ingenious|ingeni:天赋、才智+-ous:具有……的|形容解决办法构思巧妙。注意和 ingenuous（天真坦率的）区分。|ingenuity ingeniously|She found an ingenious way to keep the door open.|她想了个巧妙的办法让门保持敞开。
+sparse|sparse:稀疏的|想象树木之间隔得很远。人口稀少可以说 sparsely populated。|sparsely sparsity|Vegetation becomes sparse near the top of the mountain.|快到山顶时，植被变得稀疏。
+artisan|art:技艺+-isan:从业者，词尾|用双手和技艺做出器物的人。把 artisan 和 artist 放在一起辨认。|art artist craftsmanship|Local artisans make these bowls by hand.|这些碗由当地工匠手工制作。
+unbelievable|un-:不+believe:相信+-able:能够……的|先把 believe 去 e 加 -able 变成“可信的”，再在前面加 un-，就成了“难以置信的”。|believe believable belief unbelievable|The view from the summit was unbelievable.|山顶的景色美得让人难以置信。
+unhappy|un-:不+happy:快乐的|un- 改变词义。加上 -ness 后，happy 的 y 变成 i。|happy happiness unhappiness|She was unhappy with the service at the hotel.|她对酒店的服务不满意。
+unhappiness|un-:不+happy:快乐的+-ness:状态|先加否定前缀 un-，再把 y 换成 i，加 -ness 把形容词变成名词。|happy unhappy happiness|His silence was a sign of unhappiness.|他的沉默表明他心情不好。
+happiness|happy:快乐的+-ness:状态|辅音字母加 y 结尾，接 -ness 时把 y 变成 i。快乐的状态就是幸福。|happy unhappy happily|Sharing a meal brings me happiness.|一起吃饭会让我感到幸福。
+transport|trans-:跨越+port:搬运|把物品从一边搬到另一边，就是运输。|transportation import export portable|Trucks transport fresh vegetables to the city every morning.|卡车每天早晨把新鲜蔬菜运进城。
+transportation|trans-:跨越+port:搬运+-ation:动作或系统|跨越距离把人或物送到目的地。public transportation 指公共交通。|transport import export|Public transportation is free for children under five.|五岁以下的儿童可以免费乘坐公共交通工具。
+import|im-:进入+port:搬运|把货物搬进来是进口。把文件导入程序也可以用 import。|export transport portable|The company imports coffee beans from Brazil.|这家公司从巴西进口咖啡豆。
+export|ex-:向外+port:搬运|运出去就是出口，导出文件也用 export。|import transport portable|You can export the chart as an image.|你可以把图表导出为图片。
+impossible|im-:不+possible:可能的|否定前缀 in- 在 p 前常变成 im-，发音更顺。|possible possibility impossibility|It's almost impossible to see the stars from here.|从这里几乎看不到星星。
+possible|poss:能够+-ible:能够……的|和 impossible 一起记。名词是 possibility，双写 s。|possibly possibility impossible|Is it possible to book a room for one night?|可以订一晚的房间吗？
+important|im-:向内+port:带来+-ant:具有某种性质|联想一件事会带来重要影响。这里的 im- 没有否定意义。|importance importantly import|It's important to check the date before you sign.|签字前核对日期很重要。
+prediction|pre-:预先+dict:说+-ion:名词|事情发生之前就说出来，是预测。|predict predictable contradict|Her prediction about the weather was right.|她对天气的预测是对的。
+predict|pre-:预先+dict:说|预先说出将发生的事。加 -ion 构成名词 prediction。|prediction predictable dictionary|It's hard to predict what will happen next.|很难预测接下来会发生什么。
+contradict|contra-:相反+dict:说|说出相反的话，表示反驳。两条信息互相冲突时也用它。|contradiction contradictory predict|The two reports contradict each other.|这两份报告互相矛盾。
+telephone|tele:远+phon:声音+-e:词尾|让声音传到远处的工具。tele- 也见于 television。|television telescope headphone|We spoke on the telephone for nearly an hour.|我们通了将近一个小时的电话。
+photograph|photo:光+graph:记录|用光记录一瞬间。动词和名词同形，摄影师是 photographer。|photography photographer graphic|This photograph reminds me of my childhood.|这张照片让我想起了童年。
+photography|photo:光+graph:记录+-y:活动或学科|用光记录的技术。重音落在第二个音节，和 photograph 不同。|photograph photographer photographic|He took a short course in photography.|他上了一门摄影短期课。
+biology|bio:生命+-logy:学科|研究生命现象的学科。|biological biologist biography|We studied plant cells in biology class.|我们在生物课上学习了植物细胞。
+dictionary|dict:说、词语+-ion:表达+-ary:有关的集合|联想一本收集词语和说法的书。|dictation predict diction|Look up the phrase in a dictionary.|在词典里查一下这个短语。
+abandon|abandon:放弃、离开|记住 abandon a plan 和 abandon a place 两个搭配。不要把 band 单独拆出来解释。|abandoned abandonment|We had to abandon the hike when the fog grew thicker.|雾越来越浓，我们只好放弃徒步计划。
+ability|able:有能力的+-ity:性质|able 的词形在名词里写成 abil-。the ability to do 表示做某事的能力。|able unable disability|She has the ability to explain difficult ideas clearly.|她能把复杂的想法解释得很清楚。
+receive|re-:向回+ceive:拿、接|信息传到自己手里。拼写时留意 c 后是 ei。|receipt receiver reception perceive|You'll receive an email when your order is ready.|订单备好后，你会收到一封邮件。
+accommodate|ac-:向、使+commod:适合、方便+-ate:动词|让空间适合人使用，引申为容纳。拼写时注意两组双写 cc 和 mm。|accommodation accommodating|The room can accommodate up to thirty guests.|这个房间最多可容纳三十位客人。
+introduce|intro-:向内+duce:引导|把一个人带进大家的视野，就是介绍。|introduction produce reduce|Let me introduce you to the rest of the team.|我来把你介绍给团队里的其他人。
+information|inform:告知+-ation:名词|告知他人的内容就是信息。information 通常不可数，单条信息用 a piece of information。|inform informative informed|The website provides information about local events.|这个网站提供当地活动的信息。
+interesting|interest:兴趣+-ing:令人……的|事物令人感兴趣用 interesting，自己感兴趣用 interested。|interest interested|That's an interesting way to solve the problem.|这是解决这个问题的一种有趣方法。
+beautiful|beauty:美+-ful:充满……的|beauty 的 y 变 i 再接 -ful。末尾只有一个 l。|beauty beautifully|The sky turned a beautiful shade of pink.|天空染上了一抹美丽的粉色。
+incredible|in-:不+cred:相信+-ible:能够……的|难以相信，引申为令人惊叹。|credible credibility credit|The children made incredible progress in a month.|孩子们一个月内取得了惊人的进步。
+understand|understand:理解|现代词义不能靠 under 和 stand 直接相加。用过去式 understood 和反义相关词 misunderstand 成组记忆。|understanding misunderstand misunderstood|It took me a moment to understand the joke.|我过了一会儿才明白那个笑话。
+reusable|re-:再次+use:使用+-able:能够……的|可以使用一次又一次。use 接 -able 时通常去 e。|reuse usable use|Bring a reusable bag to the market.|去市场时带上一个可重复使用的袋子。
+international|inter-:在……之间+nation:国家+-al:与……有关的|发生在国家之间的关系或活动，就是国际的。|national nation internationally|The city hosts an international film festival every year.|这座城市每年都会举办国际电影节。
+independent|in-:不+depend:依靠+-ent:具有某种性质|不依靠他人，能够独立。名词结尾是 -ence。|independence dependent depend|The two studies reached independent conclusions.|两项研究分别独立得出了结论。
+misunderstand|mis-:错误地+understand:理解|理解错了就是误解。过去式是 misunderstood。|misunderstanding understand|I think you misunderstood my question.|我想你误解了我的问题。
+education|educat(e):教育+-ion:名词|educate 去掉 e，再加 -ion。教育者是 educator。|educate educator educational|The museum offers free education programs for families.|博物馆为家庭提供免费的教育活动。
+construct|con-:一起+struct:建造|把材料放在一起建造，词语也能组合起来构成句子。|construction structure reconstruct|We used wooden blocks to construct a bridge.|我们用木块搭了一座桥。
+reconstruction|re-:再次+con-:共同+struct:建造+-ion:动作或结果|construct 表示建造，reconstruct 表示重建，再加 -ion 构成名词。|reconstruct construction structure|The reconstruction of the bridge took two years.|这座桥的重建花了两年时间。
+disagreement|dis-:不+agree:同意+-ment:名词|意见不一致的状态。agree 末尾的两个 e 都保留。|disagree agreement agree|We had a small disagreement about the route.|我们在路线选择上有一点分歧。
+invisible|in-:不+vis:看+-ible:能够……的|无法被看见的。|visible visibility vision|The stars were invisible behind the clouds.|星星被云遮住了，看不见。
+careless|care:留心+-less:缺少|做事缺少留心就是粗心。对照 careful 记忆。|careful care carelessness|A careless mistake changed the result.|一个粗心的错误改变了结果。

@@ -1,0 +1,107 @@
+词屿 2.0 · 数据、声音与许可
+
+本版本为个人学习制作，含限非商业使用的素材。各部分保留各自的许可。具体例句、文章和分义录音的作者与链接可以在相应内容的详情中查看。词典、新闻机构和开源项目并未为词屿背书。
+
+词典与音标
+
+ECDICT · skywind3000 · MIT
+https://github.com/skywind3000/ECDICT
+本软件选取英汉词条并修改了部分释义、词形、拼写、大小写和词性顺序。考试词书由开源标签与主题词表整理，不能保证覆盖完整考纲。
+美式音标参考 ipa-dict（dohliam）en_US、cmudict-ipa 和 CMUdict。词屿选取常见读法，整理符号并补充了多音词、英式和美式读音。
+https://github.com/open-dict-data/ipa-dict
+https://github.com/lingz/cmudict-ipa
+https://github.com/cmusphinx/cmudict
+
+英语、简明英语维基词典贡献者 · CC BY-SA 4.0
+英语例句、部分构词和词源、音标参考 Wiktionary，使用 Wiktextract / kaikki.org 提取。词屿做了选取、删节、转写、词素标注与中文整理。相应改编文字按同一许可共享。
+https://en.wiktionary.org/
+https://simple.wiktionary.org/
+https://kaikki.org/dictionary/English/
+https://github.com/tatuylonen/wiktextract
+https://creativecommons.org/licenses/by-sa/4.0/
+
+构词与记忆
+
+MorphoLex-en · Sánchez-Gutiérrez, C. H., Mailhot, H., Deacon, S. H. et al. (2017) · CC BY-NC-SA 4.0
+https://github.com/hugomailhot/MorphoLex-en
+https://doi.org/10.3758/s13428-017-0981-8
+https://creativecommons.org/licenses/by-nc-sa/4.0/
+使用其构词标注生成了部分词根、词缀和词族索引。词屿对词形、语义分组和中文提示进行了筛选与修改。这部分改编数据按 CC BY-NC-SA 4.0 共享。其他来源单独保留其许可。助记画面与教学性分段不代表词源定论。
+
+例句与阅读
+
+Tatoeba 社区贡献者 · 英汉及英语句子
+https://tatoeba.org/en/downloads
+https://creativecommons.org/licenses/by/2.0/fr/
+贡献者署名和句子编号见例句出处。部分中文经简繁转换、校订或由词屿补译。其他标有“词屿编写”的例句及练习提示由词屿制作。
+Tatoeba 音频逐条标明录音者和许可，按需在线播放。包括 Charles Kelly（CK）的 CC BY-NC-ND 3.0 录音，以及其他作者的 CC BY 4.0 和 CC BY-SA 4.0 录音。
+https://www.manythings.org/tatoeba/
+https://creativecommons.org/licenses/by-nc-nd/3.0/
+https://creativecommons.org/licenses/by/4.0/
+https://creativecommons.org/licenses/by-sa/4.0/
+
+英语维基百科、简明英语维基百科贡献者
+https://en.wikipedia.org/
+https://simple.wikipedia.org/
+阅读材料为有来源链接和修订编号的节选，经清理注音、参考编号、分句、截取和分段，相关改编文字遵循 CC BY-SA 4.0。
+https://creativecommons.org/licenses/by-sa/4.0/
+用于补充例句的 Wikimedia 2023-11-01 英语及简明英语语料快照另标有来源页与 CC BY-SA 3.0。
+https://huggingface.co/datasets/wikimedia/wikipedia
+https://creativecommons.org/licenses/by-sa/3.0/
+
+VOA Learning English · Voice of America
+https://learningenglish.voanews.com/
+https://learningenglish.voanews.com/p/6861.html
+https://learningenglish.voanews.com/p/5374.html
+原声精听选取 VOA Learning English 自制往期节目中的讲解片段，保留原声和英文文本。节目、作者、日期和原始链接附后。中文译文、逐句时间轴、单词提示、问题和听写练习由词屿制作。未采用第三方通讯社配图或背景音乐。封面为本应用独立制作的插画。
+
+词音与语音处理
+
+Wikimedia Commons 录音者 · 个人贡献的分义发音
+保留录音原文件。每个词义的文件页、贡献者和公有领域标注或 CC BY-SA 3.0 / 4.0 许可附后。其他词典原声仅在联网时按需播放。词典音频和商标归原权利人所有。各音源可能缺词、限流或暂时无法使用。
+
+在线查询、外部参考与按需播放
+Oxford Learner’s Dictionaries · Oxford University Press
+https://www.oxfordlearnersdictionaries.com/
+Cambridge Dictionary · 英美真人发音与音标参考页
+https://dictionary.cambridge.org/us/pronunciation/
+https://dictionary.cambridge.org/us/help/phonetics
+Google Dictionary、Google Translate、有道词典
+https://translate.google.com/
+https://dict.youdao.com/
+Free Dictionary API、Wikimedia Commons、Wiktionary 与 Tatoeba
+https://dictionaryapi.dev/
+https://commons.wikimedia.org/
+https://tatoeba.org/
+在线来源提供的结果依各自页面、条目或录音上的条款使用。
+
+Windows 版英文自然合成
+Kokoro-82M by hexgrad · Apache 2.0
+ONNX Community 量化模型，声线 af_heart、am_michael、bf_emma、bm_george
+https://huggingface.co/hexgrad/Kokoro-82M
+https://huggingface.co/onnx-community/Kokoro-82M-v1.0-ONNX
+Misaki by hexgrad · Apache 2.0 · 选用并编译英美语音词典，加入词屿补充词音和消歧规则
+https://github.com/hexgrad/misaki
+Microsoft ONNX Runtime 1.23.2 · MIT 及其第三方许可
+https://github.com/microsoft/onnxruntime
+Microsoft .NET 运行支持库按相应许可随附。精确来源、文件大小和 SHA-256 见源码 natural/manifest.json。
+
+Vosk · Alpha Cephei · 英语小模型 vosk-model-small-en-us-0.15 · Apache 2.0
+https://alphacephei.com/vosk/models
+https://github.com/alphacep/vosk-api
+vosk-browser 0.0.8 · Ciaran O’Reilly · Apache 2.0
+https://github.com/ccoreilly/vosk-browser
+选用其 Vosk / Kaldi WebAssembly 核心，调整加载方式及绑定函数，重写本机音频提取、识别和结果比对。识别结果只用于核对读出的词语。未对口音或发音质量打分。
+Emscripten · University of Illinois/NCSA 与 MIT 等，许可附后。
+
+复习算法
+
+Murre & Dros, Replication and Analysis of Ebbinghaus’ Forgetting Curve (2015)
+https://doi.org/10.1371/journal.pone.0120644
+Carpenter et al., The science of effective learning with spacing and retrieval practice (2022)
+https://doi.org/10.1038/s44159-022-00089-1
+词屿选择了按日的复习间隔和当日连续两次回想的规则。间隔及曲线是教学工具中的估算，不代表个人在某天的实际记忆率。
+
+组件与插画
+
+图标 Lucide，字体 DM Sans、Lora，Windows 桌面版使用 Microsoft Edge WebView2。插画由词屿使用 OpenAI 图像生成工具制作，素材和提示词收录在源码包中。构建时使用 OpenCC-JS 进行部分繁简转换，使用 Sharp、png-to-ico 处理发布资源，使用 Playwright 做独立界面测试。以下附有逐项来源和许可。

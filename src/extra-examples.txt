@@ -1,0 +1,607 @@
+# Original bilingual examples. Commas in the first column indicate multiple study targets.
+stupid,foolish|It was foolish of me to call your idea stupid.|我不该说你的想法愚蠢，那样说实在欠考虑。
+stupid|I made a stupid mistake on the last page.|我在最后一页犯了个低级错误。
+stupid|No question is too stupid to ask in this class.|在这堂课上，任何问题都值得一问。
+racial,politician|The politician promised to address racial inequality in education.|这位政治人士承诺解决教育中的种族不平等问题。
+racial|Our city is proud of its racial and cultural diversity.|这座城市为种族和文化的多样性而自豪。
+racial|The committee studies the effects of racial discrimination.|委员会研究种族歧视的影响。
+alcohol,non-drinker|As a non-drinker, I usually order a cocktail without alcohol.|我不喝酒，通常会点一杯无酒精鸡尾酒。
+alcohol,alcoholic|Even a drink labelled non-alcoholic may contain a trace of alcohol.|即使标着无酒精的饮品也可能含有微量酒精。
+alcohol,alcoholic|The menu lists alcoholic drinks and drinks with no alcohol at all.|菜单分别列出了含酒精饮料和完全不含酒精的饮料。
+bomb|The critics loved the play, but it was a box-office bomb.|评论家很喜欢这部剧，可它的票房惨败。
+bomb|In British English, a car that goes like a bomb goes very fast.|在英式英语里，形容一辆车 goes like a bomb 是说它跑得飞快。
+bomb|That tiny flat in central London must have cost a bomb.|伦敦市中心那套小公寓一定花了一大笔钱。
+divorce|They remained good friends after their divorce.|他们离婚后仍然是好朋友。
+divorce|The couple decided to get a divorce last spring.|这对夫妇去年春天决定离婚。
+divorce|You cannot divorce the painting from its historical context.|不能把这幅画和它的历史背景割裂开来。
+prisoner,prison|Every prisoner has access to the prison library.|每名囚犯都可以使用监狱的图书馆。
+prisoner|She felt like a prisoner in her own home.|她感觉自己像被困在了家里。
+prisoner,prison|A former prisoner now teaches art at the prison.|一位曾经服过刑的人现在在这所监狱教美术。
+naked|You can see the planet with the naked eye.|用肉眼就能看见这颗行星。
+naked|The old tree stood naked against the winter sky.|那棵老树光秃秃地立在冬日的天空下。
+naked|The report lays the facts before us in their naked simplicity.|这份报告将事实原原本本地摆在我们面前。
+jewish|Our neighbours invited us to a Jewish wedding.|邻居邀请我们参加一场犹太婚礼。
+jewish|The museum has a gallery devoted to Jewish history.|这座博物馆设有一个犹太历史展厅。
+jewish|We joined a walking tour of the old Jewish quarter.|我们参加了老犹太街区的徒步导览。
+politician,president|She was a local politician before she became president.|她在当选总统前是地方政界人士。
+politician,political|The young politician studied political science at university.|这位年轻的政治人士大学时学的是政治学。
+ugly|The ugly old warehouse is now a bright public library.|那座难看的旧仓库如今成了明亮的公共图书馆。
+ugly|An ugly rumor began to spread through the town.|一则恶意谣言开始在镇上传开。
+ugly|The debate took an ugly turn near the end.|辩论接近尾声时气氛变得很不好。
+fool,foolish|I felt like a fool for making such a foolish bet.|我居然打了这么个愚蠢的赌，真觉得自己是个傻瓜。
+fool|The bright sunshine can fool you into thinking it is warm.|明媚的阳光会让你误以为天气很暖和。
+fool|We like to fool around after a long day at work.|忙碌一天后，我们喜欢打打闹闹放松一下。
+drunk|He had already drunk half the water in his bottle.|他已经喝掉了瓶里一半的水。
+drunk|She had never seen her uncle drunk before.|她以前从没见过叔叔喝醉。
+drunk|The passengers were drunk with excitement as the island came into view.|小岛映入眼帘，乘客们兴奋得如痴如醉。
+horrible,nightmare|I had a horrible nightmare about missing the train.|我做了个很可怕的噩梦，梦见自己没赶上火车。
+horrible|There was a horrible smell coming from the fridge.|冰箱里传出一股难闻的气味。
+horrible|I felt horrible about forgetting her birthday.|忘了她的生日，我心里很过意不去。
+murder,murderer|The last chapter reveals who the murderer is in this murder mystery.|这部谋杀悬疑小说在最后一章揭晓了凶手是谁。
+murder,murderer|In the play, the only witness to the murder knows the murderer well.|剧中，谋杀案唯一的目击者和凶手很熟。
+murder|Trying to park here on a Saturday is murder.|周六想在这里停车，简直太难了。
+prison|The old prison has been turned into a museum.|那座旧监狱已经改成了博物馆。
+dumb|I was struck dumb by the beauty of the view.|眼前的美景让我一时说不出话来。
+dumb|It was a dumb idea to leave the map at home.|把地图留在家里是个笨主意。
+dumb|He played dumb when I asked about the surprise party.|我问起惊喜派对时，他装作一无所知。
+sickness,pregnancy|She experienced morning sickness early in her pregnancy.|她在怀孕初期有过孕吐的经历。
+sickness|I always get travel sickness on winding roads.|走盘山路时我总会晕车。
+sickness|The concert was cancelled because of sickness in the band.|乐队有成员生病，音乐会取消了。
+foolish|It would be foolish to ignore such a clear warning.|对如此明确的警告置之不理是不明智的。
+murderer|By page fifty I was sure I had guessed the identity of the murderer.|读到第五十页时，我确信自己已经猜出了凶手是谁。
+cancer,disease|Cancer is one of the diseases studied at the research centre.|癌症是这家研究中心研究的疾病之一。
+cancer|The charity raises money for cancer research.|这家慈善机构为癌症研究筹款。
+cancer|Many volunteers support families affected by cancer.|许多志愿者为受癌症影响的家庭提供帮助。
+sexual,sex|The survey asked separate questions about sex and sexual orientation.|调查对性别和性取向分别提问。
+sexual,sex|The chapter explains the difference between sex and sexual reproduction.|这一章讲解了性别与有性繁殖的区别。
+sexual|The company updated its policy on sexual harassment.|公司更新了防治性骚扰的政策。
+weapon|Her sense of humour is her secret weapon in a tense meeting.|会议气氛紧张时，幽默感是她的秘密武器。
+weapon|The small bakery's best weapon against competition is fresh bread.|这家小面包店应对竞争的法宝是新鲜面包。
+weapon|A clear diagram can be a powerful weapon against confusion.|一张清晰的图表是消除困惑的有力工具。
+imprison|The law once allowed courts to imprison people for unpaid debts.|过去法律曾允许法院因欠债未还而将人监禁。
+imprison|The poet uses a cage to show how fear can imprison us.|诗人用笼子来表现恐惧如何困住我们。
+imprison|Rigid habits can imprison the imagination.|僵化的习惯会束缚想象力。
+conversely|A smaller lens is lighter and, conversely, a larger one is heavier.|较小的镜片更轻，反过来，较大的镜片更重。
+conversely|Children can teach adults, and conversely adults can learn from children.|孩子可以教大人，反过来说，大人也能从孩子身上学到东西。
+conversely|Some birds feed at night. Conversely, others feed only during the day.|有些鸟在夜间觅食，相反，另一些鸟只在白天觅食。
+gun|Let's not jump the gun before we see the results.|在看到结果之前，咱们先别抢着下结论。
+gun|The design team was under the gun to finish by Friday.|设计团队面临着周五前完工的压力。
+gun|I jumped the gun and booked a hotel before the dates were confirmed.|日期还没确定，我就过早地订了酒店。
+sex|It is difficult to tell the sex of these young birds.|很难分辨这些雏鸟的雌雄。
+disease,diseases|Rust is a plant disease described in our book on crop diseases.|锈病是我们那本农作物病害著作中提到的一种植物病。
+disease|An unusual disease affected the apple trees last spring.|去年春天，苹果树染上了一种不常见的病害。
+blood|The museum exhibit shows how blood moves around the body.|博物馆的展品展示了血液在人体内如何循环。
+blood|She is related to us by marriage, not by blood.|她与我们是姻亲，没有血缘关系。
+blood|Music is in his blood, just as it was in his father's.|他和父亲一样，天生就有音乐细胞。
+drug,drugs|The researchers compared the new drug with two older drugs.|研究人员把这种新药与两种老药进行了比较。
+drug,drugs|The chart compares each drug with other drugs in the same group.|这张图表把每种药物和同组其他药物进行了比较。
+drug|The drug company opened a research centre near the university.|这家制药公司在大学附近设立了研究中心。
+kill|We had an hour to kill, so we visited a bookshop.|我们有一小时空闲，就去逛了书店。
+kill|A late frost can kill the young flowers.|晚霜可能会冻死刚开的花。
+kill|Constant interruptions can kill a good conversation.|不断的打扰会让愉快的交谈进行不下去。
+death|Her letters were published ten years after her death.|她去世十年后，书信才得以出版。
+death|The whole town was saddened by the death of the old teacher.|老教师去世，全镇人都感到悲伤。
+death,dead|Years after the poet's death, readers still wrote to her as if she were not dead.|诗人去世多年后，读者仍给她写信，仿佛她还活着。
+hateful|The website removes hateful comments.|这个网站会移除充满仇恨的评论。
+hateful|He regretted saying such hateful things to a friend.|他后悔对朋友说了那样伤人的话。
+hateful|What a hateful thing to do to someone you trust!|对自己信任的人做这种事，多么可恶！
+gunpowder|The exhibition traces the history of gunpowder.|展览回顾了火药的历史。
+gunpowder|We read a chapter about the invention of gunpowder.|我们读了关于火药发明的一章。
+gunpowder|The novel is set in an age before gunpowder.|小说的背景是火药出现之前的时代。
+president|She was elected president of the student union.|她当选为学生会主席。
+president|The vice president will chair the meeting today.|副校长今天将主持会议。
+congratulation|I sent her a letter of congratulation on her promotion.|她升职了，我给她寄去一封贺信。
+congratulation|The team received messages of congratulation from around the world.|这支队伍收到了来自世界各地的贺电。
+congratulation|Congratulations on finishing your first English novel!|祝贺你读完第一本英文小说！
+outskirt|We live on the outskirts of a small town.|我们住在一个小镇的郊外。
+outskirt|The airport is on the northern outskirts of the city.|机场位于城市北郊。
+outskirt|A new bus route connects the outskirts with the city centre.|一条新公交线路把郊区和市中心连了起来。
+reflexion|The old dictionary lists reflexion as a variant of reflection.|那本老词典把 reflexion 列为 reflection 的异体拼法。
+reflexion|In the original edition, the poet wrote reflexion with an x.|在初版中，诗人把 reflexion 拼作带 x 的形式。
+reflexion|The editor changed reflexion to the more common spelling, reflection.|编辑把 reflexion 改成了更常见的拼法 reflection。
+dead|My phone is dead, so I need to charge it.|我的手机没电了，得充一下。
+dead|The town is quiet in the dead of winter.|隆冬时节，小镇很安静。
+ice cream|Would you like a scoop of vanilla ice cream?|你想来一勺香草冰激凌吗？
+ice cream|The children made ice cream with fresh strawberries.|孩子们用新鲜草莓做了冰激凌。
+ice cream|My ice cream melted before I could finish it.|我还没吃完，冰激凌就化了。
+vcd|I found an old VCD of our school concert.|我找到了一张学校音乐会的旧影碟。
+vcd|The shop used to sell VCD players.|这家店以前卖 VCD 播放机。
+vcd|The film first appeared on VCD and later on DVD.|这部电影先发行了 VCD 版，后来又发行了 DVD 版。
+pregnant,pregnancy|When she was pregnant, she kept a diary of her pregnancy.|怀孕期间，她一直在写孕期日记。
+pregnant|My sister is pregnant with her first child.|我姐姐怀上了第一个孩子。
+pregnant|There was a long, pregnant pause before he answered.|他停顿了好一会儿才回答，那沉默意味深长。
+alcoholic|The restaurant serves both alcoholic and soft drinks.|餐厅既供应酒类，也供应软饮料。
+glasshouse|The botanical garden has a glasshouse full of orchids.|植物园有一座种满兰花的温室。
+glasshouse|We grow tomatoes in a glasshouse behind the school.|我们在学校后面的温室里种番茄。
+glasshouse|The glasshouse stays warm even on cold mornings.|即使清晨寒冷，温室里依然很暖和。
+beancurd|We ordered fried beancurd with mushrooms.|我们点了蘑菇烧豆腐。
+beancurd|The menu also calls beancurd tofu.|菜单上也把豆腐写作 tofu。
+beancurd|Soft beancurd absorbs the flavour of the soup.|嫩豆腐会吸收汤汁的味道。
+handtruck|We moved the boxes with a handtruck.|我们用手推车搬运箱子。
+handtruck|The delivery driver left the handtruck by the door.|送货员把手推车放在了门边。
+handtruck|The manual spells handtruck as two words, hand truck.|手册上把 handtruck 分写为两个词 hand truck。
+sideway|On the old map, a narrow sideway leads to the mill.|在那张旧地图上，一条狭窄的小路通往磨坊。
+sideway|The traveller turned into a quiet sideway.|旅行者拐进了一条安静的小路。
+sideway|The word sideway is much less common than side street.|表示小路时，sideway 远不如 side street 常用。
+arrest,policeman|The policeman made an arrest on Monday morning.|周一上午，那名警察抓获了一名嫌疑人。
+arrest|What can we do to arrest the decline in ticket sales?|我们能做些什么来遏制票房下滑？
+terror|The little dog shook with terror during the storm.|暴风雨中，小狗吓得直哆嗦。
+bullet|Please put each idea in a separate bullet point.|请把每个想法分别列成一条。
+bullet|We took the bullet train from Tokyo to Kyoto.|我们从东京坐新干线去了京都。
+explosion|The city saw an explosion of interest in cycling.|这座城市里，骑行热迅速兴起。
+breast|A robin with a bright red breast landed on the fence.|一只胸脯鲜红的知更鸟落在了篱笆上。
+breast|She held the letter close to her breast.|她把信紧紧贴在胸前。
+hell|We had a hell of a time finding the hotel.|我们费了好大劲才找到酒店。
+slavery|The history class discussed the abolition of slavery.|历史课上，大家讨论了奴隶制的废除。
+slavery|Her latest book tells the stories of people who escaped slavery.|她的新书讲述了一些人摆脱奴役的故事。
+nuclear|The lecture covered the history of nuclear energy.|讲座介绍了核能的发展史。
+nuclear|A nuclear family typically consists of parents and their children.|核心家庭通常由父母及其子女组成。
+explosive|The startup saw explosive growth in its first year.|这家初创公司第一年就经历了爆发式增长。
+explosive|The committee postponed discussion of the explosive issue.|委员会推迟讨论这一容易引发激烈争议的问题。
+shot,shoot|Let's shoot the last scene in one continuous shot.|最后一场戏我们一镜到底吧。
+shot|Why not give the competition a shot?|为什么不试着参加这次比赛呢？
+poison,poisonous|Some poisonous plants contain a powerful natural poison.|有些有毒植物含有毒性很强的天然毒素。
+poison|A careless remark can poison a friendship.|一句不经意的话就可能破坏一段友谊。
+thirdly|Thirdly, we need a realistic timetable.|第三，我们需要一份切实可行的时间表。
+crime|The library has a large collection of crime fiction.|这家图书馆收藏了大量犯罪小说。
+attack|The paper came under attack for its use of statistics.|这篇论文因统计数据的使用方式受到批评。
+attack|She had a sudden attack of nerves before the concert.|音乐会开始前，她突然紧张起来。
+shoot|New shoots appeared on the rose bush after the rain.|雨后，玫瑰丛冒出了新芽。
+shooting|The crew finished shooting the film in June.|剧组六月就拍完了这部电影。
+practicable|The route is short but only practicable in summer.|这条路线很短，但只有夏天能走。
+practicable|We need a solution that is both fair and practicable.|我们需要一个既公平又切实可行的方案。
+outwards|The two doors open outwards onto the terrace.|两扇门都向外开，通往露台。
+poisonous|The guide told us which berries were poisonous.|向导告诉我们哪些浆果有毒。
+vitally|Clean water is vitally important to the whole community.|干净的水对整个社区都至关重要。
+coward|It takes courage to admit that you once acted like a coward.|承认自己曾经胆怯，需要勇气。
+coward|He felt like a coward for avoiding the conversation.|他因为逃避那次谈话而觉得自己很懦弱。
+military,soldier|The exhibition includes the diary of a soldier describing military life.|展览中有一位士兵记录军旅生活的日记。
+military|The band played a traditional military march.|乐队演奏了一首传统的军乐进行曲。
+volt,ampere|The volt and the ampere are units used in electricity.|伏特和安培都是电学中的单位。
+transformer|The textbook includes a picture of an electrical transformer.|课本里有一张变压器的图片。
+political|They share an interest in political history.|他们都对政治史感兴趣。
+gramme|The French label uses the spelling gramme.|这张法文标签采用了 gramme 的拼法。
+systematical|The author called for a more systematical approach to the subject.|作者主张采用更系统的方法研究这个课题。
+systematical|Editors usually prefer systematic to systematical.|编辑通常更倾向于用 systematic，而非 systematical。
+soldier|The retired soldier now runs a small bookshop.|这位退役士兵现在经营着一家小书店。
+policeman|We asked a policeman for directions to the station.|我们向一名警察打听去车站的路。
+cd-rom|The dictionary came with a CD-ROM.|这本词典附有一张只读光盘。
+cd-rom|We found an old CD-ROM in the school archive.|我们在学校档案室里找到了一张旧光盘。
+shooting|We saw a shooting star over the lake.|我们看到一颗流星划过湖面上空。
+smoking,smoker|Even the one smoker in our group preferred a non-smoking room.|就连我们一行中唯一吸烟的人也更喜欢无烟房。
+smoking|Smoking is not allowed in the building.|楼内禁止吸烟。
+smoker|My uncle used to be a heavy smoker.|我舅舅过去烟瘾很大。
+moslem|The old atlas uses the spelling Moslem.|这本老地图册采用了 Moslem 这一拼法。
+moslem|In modern English, Muslim is more common than Moslem.|在现代英语中，Muslim 比 Moslem 更常用。
+mm|The notebook is only eight mm thick.|这本笔记本只有八毫米厚。
+mm|The weather station recorded 12 mm of rain.|气象站记录到十二毫米的降雨量。
+westwards,eastwards|One trail leads westwards and the other eastwards.|一条小径向西，另一条向东。
+westwards|We followed the river westwards until sunset.|我们沿河向西走，一直走到日落。
+chairwoman|The chairwoman invited everyone to ask questions.|女主席邀请大家提问。
+cordless|The phone is cordless, so I can take it into the garden.|这部电话是无绳的，我可以拿到花园里去。
+windbreaker|Pack a light windbreaker for the boat trip.|坐船出游时带一件轻便的防风衣。
+hooray|Hooray, the holidays are finally here!|太好了，假期终于到了！
+addicted|I got addicted to the detective series after one episode.|才看了一集，我就迷上了这部侦探剧。
+addicted|He jokes that he is addicted to crossword puzzles.|他开玩笑说自己做填字游戏上了瘾。
+videophone|My grandparents called us on a videophone.|爷爷奶奶用可视电话给我们打了电话。
+videophone|The museum displays an early model of the videophone.|博物馆展出了一款早期的可视电话。
+beddings|The study compared three different beddings for horses.|这项研究比较了三种马厩垫料。
+beddings|For sheets and blankets, bedding is more usual than beddings.|谈到床单和毯子等寝具时，通常用 bedding，很少用 beddings。
+# Additional everyday and academic examples
+damn|I could not hear a damn thing over the music.|音乐声太大，我什么也听不见。
+damn|He does not give a damn about the reviews.|他一点都不在乎那些评论。
+damn|Damn, I left my umbrella on the train again!|糟糕，我又把雨伞落在火车上了！
+appraisal|My annual performance appraisal is next week.|我的年度绩效考评在下周。
+execution|The idea was simple, but its execution took months.|想法很简单，实施起来却花了好几个月。
+execution|The judges praised the dancer's flawless execution.|评委称赞舞者的动作完成得无可挑剔。
+fraud,defraud|The fraud involved a plan to defraud several small companies.|这起欺诈案涉及一项骗取多家小公司钱财的计划。
+fraud|I felt like a fraud when everyone praised my cooking.|大家都夸我厨艺好时，我觉得自己有些名不副实。
+jerk|The train came to a stop with a sudden jerk.|火车猛地一顿，停了下来。
+jerk|I saw the dog's ears jerk up at the sound.|我看见狗一听到声音就猛地竖起了耳朵。
+prevalence|The survey measures the prevalence of remote work.|这项调查衡量远程办公的普及程度。
+idiot|I felt like an idiot for going to the wrong meeting room.|我走错了会议室，觉得自己像个傻瓜。
+idiot|Only an idiot would leave a piano out in the rain.|只有傻瓜才会把钢琴放在外面淋雨。
+idiot|She regretted calling her brother an idiot.|她后悔骂弟弟是个傻瓜。
+pregnancy|The family celebrated the news of her pregnancy.|一家人庆祝她怀孕的喜讯。
+addict|My brother calls himself a coffee addict.|我哥哥说自己是个咖啡迷。
+addict|As a puzzle addict, I always pack a book of crosswords.|我特别爱做谜题，出门总会带上一本填字游戏书。
+credential|A teaching certificate is a useful professional credential.|教师资格证是一项有用的职业资质证明。
+credential|The university issues a digital credential after the course.|课程结束后，大学会颁发电子证书。
+massacre|The memorial honours the victims of the massacre.|这座纪念碑是为了纪念那场大屠杀的遇难者。
+violently|The windows rattled violently in the storm.|窗户在暴风雨中剧烈作响。
+diagnostic|The teacher gave us a short diagnostic test before the course.|开课前，老师让我们做了一次简短的摸底测试。
+assault|The constant noise was an assault on my senses.|持续不断的噪声让我的感官备受折磨。
+assault|Critics described the new rule as an assault on artistic freedom.|批评者认为新规定侵犯了艺术自由。
+assault|The article examines the legal meaning of assault.|文章探讨了 assault 这个词在法律上的含义。
+terrorist|The newspaper corrected an inaccurate report about a terrorist group.|报纸更正了一则关于恐怖组织的失实报道。
+terrorist|The documentary focuses on families affected by a terrorist attack.|这部纪录片关注受到恐怖袭击影响的家庭。
+terrorist|The translator explained why the article used the word terrorist.|译者解释了文章为什么使用 terrorist 一词。
+exemplify|These two paintings exemplify the artist's early style.|这两幅画是这位画家早期风格的典范。
+cumulative|Small daily savings have a cumulative effect.|每天省一点钱，日积月累就有了成效。
+vigour|After a short rest, we returned to work with renewed vigour.|短暂休息后，我们精神抖擞地重新投入了工作。
+prominence|The young designer rose to prominence in the fashion world.|这位年轻设计师在时装界崭露头角。
+physiological|The class compared the physiological responses of runners at different speeds.|课堂上，大家比较了跑者在不同速度下的生理反应。
+physiological|The book explains the physiological basis of sleep.|这本书讲解睡眠的生理基础。
+physiological,affective|The researchers recorded both physiological and affective responses to music.|研究人员记录了人们对音乐的生理反应和情感反应。
+recurrence|The same melody makes a brief recurrence in the final movement.|同一旋律在最后一个乐章中短暂重现。
+assassinate|The attempt to assassinate the fictional king drives the plot of the novel.|小说围绕一场刺杀虚构国王的未遂事件展开。
+assassinate|The play begins with a rumour that someone intends to assassinate the prince.|戏剧开场便传出有人企图暗杀王子的谣言。
+assassinate|The editor asked whether assassinate was the right verb for the headline.|编辑问，标题里用 assassinate 这个动词是否恰当。
+suicide,helpline|Volunteers at the suicide prevention helpline listen without judging.|预防自杀求助热线的志愿者会不带评判地倾听。
+suicide|The charity supports families who have lost someone to suicide.|这家慈善机构支持因亲人自杀而失去至亲的家庭。
+suicide|The students organised a discussion about suicide prevention.|同学们组织了一次有关预防自杀的讨论。
+nought|The temperature fell to nought overnight.|气温一夜之间降到了零度。
+watt|The watt is a unit of power.|瓦特是功率单位。
+counteract|The trees help counteract the effects of the summer heat.|树木有助于缓解夏季高温的影响。
+counteract|We added a little lemon juice to counteract the sweetness.|我们加了少许柠檬汁来中和甜味。
+vulgar|The editor removed a vulgar expression from the dialogue.|编辑删掉了对话中一句粗俗的话。
+vulgar|She thought it vulgar to discuss money at dinner.|她觉得吃饭时谈钱很俗气。
+resultant|Heavy snow and the resultant delays disrupted our journey.|大雪和随之而来的延误打乱了我们的行程。
+resultant|The diagram shows the resultant force as a single arrow.|图中用一个箭头表示合力。
+resultant|The company underestimated the resultant increase in costs.|公司低估了由此带来的成本增长。
+predominant|Blue is the predominant colour in her paintings.|蓝色是她画作中的主色调。
+dependant|Please give the name and age of each dependant.|请填写每位受抚养人的姓名和年龄。
+postulate|The authors postulate a link between sleep and memory.|作者假设睡眠与记忆之间存在联系。
+lattice|Climbing roses covered the wooden lattice.|攀缘月季爬满了木格架。
+microprocessor|A tiny microprocessor controls the display.|一枚微型处理器控制着显示屏。
+superficially|The two proposals look superficially similar.|这两份提案表面上看起来相似。
+symposium|Our department is hosting a symposium on coastal cities.|我们系正在主办一场有关沿海城市的研讨会。
+commonsense|We took a commonsense approach to the problem.|我们根据常识处理了这个问题。
+commonsense|Her commonsense advice helped us avoid a long delay.|她合乎常理的建议帮我们避免了长时间的耽搁。
+commonsense|The guide offers a few commonsense tips for new gardeners.|这本指南给园艺新手提供了几条实用的常识性建议。
+jesus|The painting shows Jesus beside a lake.|画中描绘的是湖畔的耶稣。
+jesus|The choir performed a song about the birth of Jesus.|合唱团演唱了一首关于耶稣诞生的歌曲。
+inaugurate|The mayor arrived to inaugurate the new library.|市长前来为新图书馆主持开馆仪式。
+inaugurate|The agreement could inaugurate a new period of cooperation.|这项协议可能开启一段新的合作时期。
+shipbuilding|Shipbuilding was once the main industry in this port.|造船业曾是这座港口的支柱产业。
+shipbuilding|The museum tells the story of local shipbuilding.|这家博物馆讲述当地造船业的历史。
+southwards|The birds flew southwards in large groups.|鸟儿成群结队地向南飞去。
+southwards|The path turns southwards at the bridge.|小路到了桥边就转向南方。
+normalization|The agreement paved the way for the normalization of relations.|这项协议为关系正常化铺平了道路。
+normalization|Data normalization makes the two sets of figures easier to compare.|数据归一化让两组数字更容易比较。
+geometrical|The carpet has a bold geometrical pattern.|地毯上有醒目的几何图案。
+geometrical|The children used paper to make geometrical shapes.|孩子们用纸制作了各种几何图形。
+inasmuch|The experiment succeeded inasmuch as it answered our main question.|就回答了主要问题而言，这项实验是成功的。
+inasmuch|The two proposals differ inasmuch as only one covers travel costs.|两份提案的区别在于，只有一份包含差旅费。
+experimentally|The new timetable was introduced experimentally last spring.|新时刻表于去年春天试行。
+experimentally|The students tested the prediction experimentally.|学生们通过实验检验了这项预测。
+experimentally|She pressed a piano key experimentally and listened to the sound.|她试探着按下一个琴键，听了听声音。
+firmness|The customer tested the firmness of the mattress.|顾客试了试床垫的软硬程度。
+firmness|She spoke with kindness and firmness.|她说话温和而坚定。
+firmness,maturation|During maturation, the cheese gradually develops its characteristic firmness.|奶酪在熟成过程中逐渐形成了其特有的硬度。
+maturation|The study follows the maturation of fruit on the tree.|研究追踪了树上水果的成熟过程。
+maturation|The novel traces the gradual maturation of its young narrator.|小说描写了年轻叙述者逐渐成熟的过程。
+calibration|The scale needs regular calibration.|这台秤需要定期校准。
+calibration|We checked the calibration of the camera before the survey.|调查前，我们检查了相机的校准情况。
+calibration|A simple calibration error affected all the readings.|一个小小的校准错误影响了全部读数。
+transverse|The diagram shows a transverse section of a tree trunk.|这张图展示了树干的横截面。
+transverse|A transverse line crosses the middle of the page.|一条横线穿过页面中央。
+transverse|The students compared transverse waves with longitudinal waves.|同学们比较了横波和纵波。
+pneumatic|The bicycle has two large pneumatic tyres.|这辆自行车装有两个大充气轮胎。
+pneumatic|A pneumatic system opens the bus doors.|公交车门由气动系统打开。
+pneumatic|The old building once used pneumatic tubes to carry messages.|这座老建筑曾用气送管道传递消息。
+tabulate|Please tabulate the results by age group.|请按年龄组把结果列成表格。
+tabulate,respondents|We need to tabulate the answers from all the respondents.|我们需要把所有受访者的回答汇总成表格。
+tabulate|The software can tabulate monthly expenses automatically.|这个软件可以自动把每月支出列成表格。
+esthetic|The designer chose wood for both practical and esthetic reasons.|设计师选用木材既考虑了实用性，也考虑了美观。
+esthetic|The garden has a quiet esthetic appeal.|这座花园有一种宁静的美感。
+esthetic|Esthetic is an alternative spelling of aesthetic.|Esthetic 是 aesthetic 的另一种拼法。
+lamentation|The poem is a lamentation for a lost childhood.|这首诗是对逝去童年的哀叹。
+lamentation|A sound of lamentation rose from the crowd.|人群中响起一片哀叹声。
+lamentation|The singer turned a simple melody into a powerful lamentation.|歌手把一段简单的旋律唱成了感人至深的哀歌。
+curative|The villagers spoke of the spring's supposed curative powers.|村民们谈起了传说中泉水的疗效。
+curative|The exhibition examines old beliefs about curative herbs.|展览探究了人们从前对草药疗效的看法。
+curative|The critic wrote about the curative effect of laughter in the novel.|评论家写到了小说中笑声带来的疗愈作用。
+pedlar|A pedlar stopped at the cottage to sell ribbons.|一名小贩停在小屋门前卖丝带。
+pedlar|The travelling pedlar knew every village in the valley.|那位走街串巷的小贩熟悉山谷里的每一个村庄。
+pedlar|The story begins with a pedlar and a talking bird.|故事从一个小贩和一只会说话的小鸟讲起。
+tensile,workpiece|Engineers measured the tensile strength of the metal workpiece.|工程师测量了这件金属工件的抗拉强度。
+tensile|The class compared the tensile strength of cotton and silk.|同学们比较了棉和丝的抗拉强度。
+tensile|The fabric stretches under a tensile load.|这种织物受拉力时会伸长。
+subscript|In this formula the subscript indicates the month.|在这个公式中，下标表示月份。
+subscript|Write the number two as a subscript.|请把数字二写成下标。
+subscript|I forgot to include the subscript in the equation.|我忘记在等式里写上下标了。
+strangler|The strangler fig grows around the trunk of another tree.|绞杀榕会围绕另一棵树的树干生长。
+strangler|We saw a huge strangler fig in the rainforest.|我们在雨林里看到一株巨大的绞杀榕。
+strangler|The guide pointed out the roots of a strangler fig.|向导指给我们看一株绞杀榕的根。
+dynamical|The course introduces the study of dynamical systems.|这门课介绍了动力系统研究的基本内容。
+dynamical|The team built a dynamical model of ocean currents.|团队构建了一个洋流动力学模型。
+dynamical|We discussed the dynamical behaviour of a swinging pendulum.|我们讨论了摆锤摆动时的动力学特性。
+photoelectric|The door opens when a photoelectric sensor detects a visitor.|光电传感器感应到访客时，门就会打开。
+photoelectric|We learned about the photoelectric effect in physics class.|我们在物理课上学习了光电效应。
+photoelectric|The old light meter contains a photoelectric cell.|那台旧测光表里有一个光电池。
+touchable|The museum has a collection of touchable objects.|博物馆里有一批可以触摸的展品。
+touchable|The painter made the velvet look soft and almost touchable.|画家把天鹅绒画得十分柔软，仿佛触手可及。
+touchable|A touchable model helps visitors understand the shape of the building.|可以触摸的模型有助于参观者了解建筑的形状。
+accessary|An old court record refers to an accessary to the crime.|一份旧法庭记录提到这起案件的一名从犯。
+accessary|The historian found the spelling accessary in a legal document.|历史学家在一份法律文书中发现了 accessary 这种拼法。
+accessary|The new edition replaces accessary with accessory.|新版把 accessary 改成了 accessory。
+attent|The audience sat attent, waiting for the poet to speak.|听众专注地坐着，等诗人开口。
+attent|The word attent in this old poem means attentive.|这首古诗中的 attent 意为“专注的”。
+attent|The glossary marks attent as an archaic adjective.|词汇表将 attent 标为古体形容词。
+equipe|The cycling magazine used the French word équipe for a team.|这本自行车杂志用法语词 équipe 表示车队。
+equipe|The race programme listed each equipe and its riders.|比赛秩序册列出了各支车队及其车手。
+equipe|In English, team is much more usual than equipe.|在英语里，team 远比 equipe 常用。
+protend|The old text uses protend to mean stretch out.|古文中的 protend 表示“伸出”。
+protend|The poet describes branches that protend over the stream.|诗人描写了伸到溪流上方的树枝。
+protend|Our glossary gives extend as a synonym for protend.|我们的词汇表把 extend 列为 protend 的近义词。
+seminate|The early writer used seminate in the sense of sowing seed.|早期的作者用 seminate 表示播种。
+seminate|The dictionary labels the verb seminate as rare.|词典将动词 seminate 标为罕见词。
+seminate|The editor replaced seminate with the clearer phrase spread ideas.|编辑把 seminate 换成了更清楚的短语 spread ideas。
+vitamine|The original label used the old spelling vitamine.|原标签采用了 vitamine 这一旧拼法。
+vitamine|The final letter of vitamine was later dropped in English.|在英语中，vitamine 末尾的字母后来被去掉了。
+vitamine|An early science magazine described the discovery of a new vitamine.|一本早期科学杂志介绍了一种新维生素的发现。
+bloody|It took us a bloody long time to get home.|我们花了老半天才到家。
+bloody|The actor complained about the bloody awful weather.|演员抱怨天气糟透了。
+bloody|The guide described a bloody chapter in the city's history.|向导讲述了这座城市历史上一段血腥的往事。
+goodby|The old letter ends with the word goodby.|那封旧信以 goodby 一词结尾。
+goodby|The poet chose goodby as the last word of the verse.|诗人选用 goodby 作为这段诗的最后一个词。
+goodby|Most people now spell goodby with an extra e at the end.|现在多数人拼写 goodby 时会在末尾加一个 e。
+retrospection|The memoir combines personal retrospection with social history.|这本回忆录把个人回顾与社会历史结合起来。
+retrospection|The quiet journey gave me time for retrospection.|安静的旅程让我有时间回顾往事。
+retrospection|A note of gentle retrospection runs through the poems.|这些诗中贯穿着淡淡的怀旧情绪。
+assassination|The documentary examines the aftermath of the assassination.|纪录片探讨了那起暗杀事件的后续影响。
+assassination|The assassination marked a turning point in the novel.|那起暗杀事件是小说的转折点。
+assassination|The article distinguishes criticism from character assassination.|文章区分了批评和人格诋毁。
+subcommittee|The subcommittee presented its findings on Tuesday.|小组委员会周二公布了调查结果。
+subcommittee|Our board formed a subcommittee to review the budget.|董事会成立了一个小组委员会来审查预算。
+subcommittee|She chairs the subcommittee on public transport.|她担任公共交通小组委员会主席。
+killer|The last hill of the race was a real killer.|比赛最后那段上坡可真要命。
+killer|The detective finally discovered the identity of the killer.|侦探终于查明了凶手的身份。
+killer|The singer opened the concert with a killer performance.|歌手以一场精彩的表演为音乐会开场。
+enrolment,registrar|The registrar confirmed my enrolment by email.|注册主任通过邮件确认了我的入学注册。
+enrolment|Enrolment in the evening classes has doubled.|夜校课程的报名人数翻了一番。
+enrolment|Please complete the enrolment form before Friday.|请在周五之前填好报名表。
+forbes|I read an interview with a designer in Forbes.|我在《福布斯》上读到了一篇设计师访谈。
+forbes|Forbes is the name of a business magazine.|Forbes 是一本商业杂志的名称。
+forbes|The librarian showed me where to find back issues of Forbes.|图书管理员告诉我在哪里能找到往期《福布斯》。
+reflectance|The bright surface has a high reflectance.|这个明亮的表面反射率很高。
+reflectance|We compared the reflectance of snow and bare soil.|我们比较了雪和裸露土壤的反射率。
+reflectance|The graph shows how reflectance varies with wavelength.|图表展示了反射率如何随波长变化。
+misconceive|It is easy to misconceive the purpose of the exercise.|这项练习的目的很容易被误解。
+misconceive|Readers may misconceive the author's intention.|读者可能误解作者的意图。
+misconceive|Without the diagram, students often misconceive the shape of the object.|没有示意图，学生常会对物体的形状产生错误认识。
+photojournalism|She studied photojournalism at university.|她在大学学习新闻摄影。
+photojournalism|The exhibition explores the history of photojournalism.|展览回顾了新闻摄影的历史。
+photojournalism|Good photojournalism can tell a story in a single image.|优秀的新闻摄影能用一张照片讲述一个故事。
+drowse|I began to drowse in the warm afternoon sun.|午后的阳光暖洋洋的，我开始打起瞌睡。
+drowse|The cat likes to drowse on the windowsill.|这只猫喜欢在窗台上打盹。
+drowse|A knock on the door woke me from a light drowse.|一阵敲门声把我从浅睡中惊醒。
+unsocial|Nurses often work unsocial hours.|护士常在别人休息的时段上班。
+unsocial|Her unsocial working hours made it hard to meet friends.|她的工作时间不便社交，很难和朋友见面。
+unsocial|The hotel pays extra for shifts at unsocial hours.|酒店给在非常规时段值班的员工发额外津贴。
+manacle|The poet calls fear a manacle on the mind.|诗人把恐惧比作禁锢心灵的枷锁。
+manacle|Rigid rules can manacle a writer's imagination.|僵化的规则会束缚作家的想象力。
+manacle|In the poem, a broken manacle stands for freedom.|在这首诗中，断裂的镣铐象征自由。
+coeducation|The school introduced coeducation in the last century.|这所学校在上个世纪开始实行男女同校。
+coeducation|The article discusses the history of coeducation.|文章讨论了男女同校教育的历史。
+coeducation|Several parents spoke in favour of coeducation.|几位家长发言支持男女同校。
+booklist|The tutor gave us a booklist for the summer.|导师给了我们一份暑期书单。
+booklist|Only two novels on the booklist are compulsory.|书单上只有两本小说是必读的。
+booklist|I added a collection of poems to my booklist.|我在自己的书单上加了一本诗集。
+superintend|She was hired to superintend the restoration of the theatre.|她受聘监督剧院的修复工程。
+superintend|Two teachers will superintend the examination.|两名老师将负责监考。
+superintend|The engineer stayed on site to superintend the work.|工程师留在现场监督施工。
+transfuse|The interpreter explained that transfuse is the verb related to transfusion.|口译员解释说，transfuse 是与 transfusion 对应的动词。
+transfuse|The documentary shows a hospital team preparing to transfuse blood.|纪录片中，一支医院团队正准备输血。
+transfuse|The poet hoped to transfuse the scene with a sense of wonder.|诗人希望给这个场景注入一种惊奇感。
+mischance|By some mischance, our bags went to the wrong hotel.|不巧，我们的行李被送错了酒店。
+mischance|A series of misfortunes began with a small mischance at the station.|一连串的不幸始于车站的一次小意外。
+mischance|She blamed the delay on mischance rather than poor planning.|她把延误归咎于运气不好，认为并非计划不周所致。
+mathematic|The glossary lists mathematic as a less common form of mathematical.|词汇表将 mathematic 列为 mathematical 的较少见形式。
+mathematic|The editor changed mathematic to mathematical in the title.|编辑把标题中的 mathematic 改成了 mathematical。
+mathematic|In this old text, mathematic is used as an adjective.|在这篇旧文中，mathematic 被用作形容词。
+inapt|His comparison with a football match seemed inapt.|他拿足球比赛作比似乎不太贴切。
+inapt|It was an inapt choice of words for a formal letter.|对于正式信函来说，这样的用词不太得体。
+inapt|The reviewer called the title memorable but inapt.|评论者说标题令人难忘，却不够贴切。
+# Classroom and engineering vocabulary
+capacitance|The students measured the capacitance of the small component.|学生们测量了这个小元件的电容。
+capacitance|The unit of capacitance is the farad.|电容的单位是法拉。
+indiscriminately|The company used to send the same email indiscriminately to every customer.|这家公司以前不加区分地给每位顾客发送同一封邮件。
+indiscriminately|Do not apply one rule indiscriminately to every case.|不要把一条规则不加区别地用于所有情况。
+telex|The hotel received our booking by telex.|酒店通过电传收到了我们的预订信息。
+telex|My grandfather kept a telex from his first overseas client.|爷爷一直留着第一位海外客户发给他的电传。
+ultrasonic|An ultrasonic sensor measures the distance to the surface.|超声波传感器测量到表面的距离。
+ultrasonic|Bats can produce ultrasonic calls.|蝙蝠可以发出超声波信号。
+dully|The bell rang dully through the thick fog.|浓雾中传来沉闷的钟声。
+dully|He stared dully at the blank screen.|他呆呆地盯着空白的屏幕。
+regenerative,regeneration|This study of tissue regeneration explores the regenerative powers of starfish.|这项关于组织再生的研究探讨了海星的再生能力。
+regenerative|The farm has adopted regenerative farming practices.|这家农场采用了再生农业耕作方式。
+hurrah|The children gave a loud hurrah when the gates opened.|大门打开时，孩子们大声欢呼。
+hurrah|The farewell concert was the band's last hurrah.|告别音乐会是这支乐队最后的精彩演出。
+ohm|The ohm is a unit of electrical resistance.|欧姆是电阻的单位。
+ohm|A Greek letter is used as the symbol for the ohm.|欧姆的符号是一个希腊字母。
+anode|The diagram labels the anode and the cathode.|图中标出了阳极和阴极。
+anode|The glossary explains the term anode.|词汇表解释了 anode 这个术语。
+transcendental|The seminar focused on transcendental philosophy.|这次研讨课以先验哲学为主题。
+transcendental|The professor gave an example of a transcendental number.|教授举了一个超越数的例子。
+sufficiency|The island is working towards self-sufficiency in food.|这座岛正努力实现粮食自给自足。
+sufficiency|The committee questioned the sufficiency of the evidence.|委员会质疑证据是否充分。
+malign|It is unfair to malign a colleague without evidence.|毫无根据地诋毁同事是不公正的。
+malign|The character falls under the malign influence of a stranger.|这个人物受到一个陌生人的不良影响。
+instrumentalist|The singer is also a talented instrumentalist.|这位歌手也是一位很有才华的器乐演奏家。
+instrumentalist|Each instrumentalist had a brief solo.|每位乐手都有一段短暂的独奏。
+administrate|The office was set up to administrate the scholarship fund.|这个办公室是为管理奖学金基金设立的。
+administrate|A small team will administrate the new programme.|一个小团队将负责管理这个新项目。
+thriftless|The story contrasts a careful saver with a thriftless spender.|故事将一个精打细算的储蓄者和一个花钱大手大脚的人作对比。
+thriftless|His thriftless habits soon left him short of cash.|他花钱没有节制，很快就手头拮据了。
+frock|She wore a blue cotton frock to the picnic.|她穿了一条蓝色棉布连衣裙去野餐。
+filament|The thin filament inside the bulb glowed orange.|灯泡里的细灯丝发出橙色的光。
+subdivide|We can subdivide the class into four small groups.|我们可以把全班分成四个小组。
+kinetic|A moving object has kinetic energy.|运动的物体具有动能。
+philanthropic|The family supports several philanthropic projects.|这个家庭资助了多个慈善项目。
+deformation|The photograph shows the gradual deformation of the material.|照片显示出这种材料的逐渐变形。
+deferential|He adopted a deferential tone when addressing his former teacher.|他向以前的老师讲话时语气很恭敬。
+fission|The glossary distinguishes fission from fusion.|词汇表区分了裂变与聚变。
+deflection|We measured the deflection of the beam under load.|我们测量了梁在受力时的挠度。
+excrete|The kidneys excrete waste products.|肾脏排出代谢废物。
+demography|Her research in demography focuses on an aging population.|她的人口学研究聚焦人口老龄化。
+tropic|The Tropic of Cancer crosses several countries.|北回归线穿过多个国家。
+datum|Each dot on the chart represents a single datum.|图表中的每个点代表一个数据项。
+workpiece|A label identifies each workpiece on the assembly line.|生产线上的每件工件都有标签标识。
+cigaret|The old advertisement uses the uncommon spelling cigaret.|那则老广告用了不常见的 cigaret 这种拼法。
+dividend|The company paid a small dividend to shareholders.|公司向股东支付了一小笔股息。
+recurrent|The sea is a recurrent theme in her poetry.|大海是她诗中反复出现的主题。
+retrospective|The gallery organised a retrospective of the painter's work.|画廊举办了这位画家的作品回顾展。
+paradoxical|It seems paradoxical that doing less can sometimes achieve more.|少做一点有时反而成效更好，这听起来似乎自相矛盾。
+dramatize|The students decided to dramatize a local legend.|同学们决定把一则当地传说改编成戏剧。
+futility|We soon realised the futility of arguing over the seating plan.|我们很快意识到，为座位安排争论毫无意义。
+neurology|The library has a growing collection of books on neurology.|图书馆有关神经病学的藏书越来越多。
+genealogist|A genealogist helped us trace our family history.|一位家谱学家帮助我们追溯家族历史。
+maltreat|The shelter campaigns against people who maltreat animals.|这家收容所开展活动，反对虐待动物的行为。
+# Useful phrases and less frequent modern spellings
+account for|Bus fares account for a quarter of my travel expenses.|公交车费占我交通支出的四分之一。
+account for|How do you account for the difference between the two reports?|你怎么解释这两份报告之间的差异？
+account for|We must account for every penny we spend.|我们必须说清每一分钱花在了哪里。
+bring about|The new railway could bring about major changes in the region.|新铁路可能给这一地区带来重大变化。
+bring about|What helped bring about this change of attitude?|是什么促成了这种态度上的转变？
+bring about|Small changes in routine can bring about lasting improvements.|日常习惯的细微变化可以带来持续的改善。
+co-operative|The farmers formed a co-operative to sell their produce.|农民们组建了合作社来销售农产品。
+co-operative|The staff were friendly and co-operative.|工作人员友善又乐于配合。
+co-operative|The project depends on co-operative learning.|这个项目依赖合作学习。
+flourishment|The author describes the flourishment of local crafts.|作者描述了当地手工艺的兴盛。
+flourishment|The word flourishment appears in an old account of the town.|一篇关于这个小镇的旧文中出现了 flourishment 这个词。
+flourishment|The editor chose the more familiar word growth in place of flourishment.|编辑用更常见的 growth 替换了 flourishment。
+fund-raising|The students organised a fund-raising concert.|学生们组织了一场筹款音乐会。
+fund-raising|The charity reached its fund-raising target in May.|这家慈善机构五月就达成了筹款目标。
+fund-raising|She is in charge of fund-raising for the community garden.|她负责为社区花园筹款。
+low-risk|The team chose a low-risk approach for the first trial.|团队在首次试验中选择了风险较低的方案。
+low-risk|A short rehearsal is a low-risk way to test a new idea.|短暂的排练是检验新想法的一种低风险方式。
+low-risk|The report divides the activities into low-risk and high-risk groups.|报告把各项活动分为低风险和高风险两组。
+ohp|Our teacher put a diagram on the OHP.|老师用投影仪展示了一幅示意图。
+ohp|The classroom still has an old OHP.|教室里还有一台老式投影仪。
+ohp|OHP is short for overhead projector.|OHP 是 overhead projector 的缩写。
+open-book|The final exam is an open-book exam.|期末考试是开卷考试。
+open-book|We practised answering open-book questions in class.|我们在课堂上练习回答开卷题。
+open-book|Even an open-book test requires careful preparation.|即使是开卷考试也需要认真准备。
+phone-in|I heard the discussion on a radio phone-in.|我在一个听众来电节目中听到了那场讨论。
+phone-in|The station runs a weekly phone-in about gardening.|这家电台每周播出一期园艺热线节目。
+phone-in|A listener raised an interesting question during the phone-in.|一位听众在热线节目中提出了一个有趣的问题。
+psycholinguistics|I took a course in psycholinguistics last term.|上学期我修了一门心理语言学课程。
+psycholinguistics|Psycholinguistics examines how people understand and produce language.|心理语言学研究人们如何理解和产生语言。
+psycholinguistics|Her interest in bilingualism led her to psycholinguistics.|她对双语现象的兴趣让她开始研究心理语言学。
+water-clock|The museum displays a model of an ancient water-clock.|博物馆展出了一件古代水钟模型。
+water-clock|The guide explained how a water-clock measures time.|讲解员介绍了水钟如何计时。
+water-clock|We drew a water-clock in our history notebooks.|我们在历史笔记本上画了一座水钟。
+water-skiing|We went water-skiing on the lake last summer.|去年夏天我们去湖上滑水了。
+water-skiing|The club offers water-skiing lessons for beginners.|俱乐部为初学者提供滑水课程。
+water-skiing|Water-skiing was the highlight of our holiday.|滑水是我们假期中最精彩的活动。
+wollongong|We travelled by train from Sydney to Wollongong.|我们从悉尼乘火车去了卧龙岗。
+wollongong|She is studying engineering in Wollongong.|她在卧龙岗学习工程学。
+wollongong|We spent a day exploring the beaches of Wollongong.|我们花了一天时间游览卧龙岗的海滩。
+corpse|The detective story opens with the discovery of a corpse.|这部侦探小说以一具尸体的发现开篇。
+corpse|The actor had to play a corpse without moving for a minute.|那名演员饰演一具尸体，得整整一分钟一动不动。
+interviewer,interviewee|The interviewer gave the interviewee time to think.|采访者留给受访者一些思考的时间。
+interviewer|A good interviewer knows when to listen.|优秀的采访者知道什么时候该倾听。
+interviewee|Every interviewee received a copy of the questions.|每一位受访者都拿到了一份问题清单。
+registrar|The university registrar keeps a record of each student's grades.|大学的教务注册主任保管每名学生的成绩记录。
+multilateral|The two countries joined a multilateral trade agreement.|这两个国家加入了一项多边贸易协定。
+multilateral|The conference encouraged multilateral cooperation on ocean research.|会议推动海洋研究领域的多边合作。
+accuser|The film never reveals the name of the accuser.|影片始终没有透露指控者的姓名。
+accuser|The journalist asked the accuser to explain the allegation.|记者请指控者说明指控的内容。
+annuity|The letter confirmed the amount of her annual annuity payment.|信中确认了她每年领取的年金金额。
+annuity|The glossary explains the difference between an annuity and a lump sum.|词汇表解释了年金和一次性付款的区别。
+semblance|The city slowly regained a semblance of normality.|这座城市逐渐恢复了几分正常的样子。
+semblance|We tried to bring some semblance of order to the room.|我们尽量让这个房间显得稍微整齐些。
+laborious|Sorting the photographs by hand was a laborious task.|手工整理这些照片是件费力的事。
+laborious|The new tool replaces a slow and laborious process.|这一新工具取代了缓慢而繁琐的工序。
+prodigious|She has a prodigious memory for names.|她记人名的能力惊人。
+prodigious|The orchestra produced a prodigious volume of sound.|管弦乐团奏出了气势磅礴的乐声。
+predisposition|He has a natural predisposition towards optimism.|他天性乐观。
+predisposition|The study explores a possible predisposition to seek novelty.|这项研究探讨人们是否可能天生倾向于追求新奇。
+languid|We spent a languid afternoon beside the pool.|我们在泳池边度过了一个慵懒的下午。
+languid|The cat gave a languid stretch in the sunshine.|猫在阳光下懒洋洋地伸了个懒腰。
+mercantile|The port was once a major mercantile centre.|这座港口曾经是重要的商业中心。
+mercantile|The family made its fortune through mercantile trade.|这个家族靠经商积累了财富。
+tumult|I could barely hear the announcement above the tumult.|喧闹中，我几乎听不清广播。
+tumult|The city was in tumult after the surprise result.|出人意料的结果让整座城市一片喧腾。
+nicety|A thank-you note is more than a social nicety.|一封感谢信的意义不止是社交礼节。
+nicety|The cook judged the timing to a nicety.|厨师把时间掌握得恰到好处。
+obliging|The hotel staff were friendly and obliging.|酒店员工热情又乐于助人。
+obliging|An obliging neighbour watered the plants for us.|一位热心邻居替我们给植物浇了水。
+transgress|The artist liked to transgress the boundaries between art forms.|这位艺术家喜欢突破不同艺术形式的界限。
+transgress|The code explains what happens if members transgress the rules.|守则说明了成员违反规定的后果。
+carcase|The old text uses carcase where we would write carcass today.|这篇旧文使用了 carcase，今天通常写作 carcass。
+carcase|The cabinetmaker checked the wooden carcase before fitting the doors.|木工在安装柜门前检查了木制柜体。
+ostensible|The ostensible reason for the visit was a conference.|表面上，这次访问是为了参加会议。
+ostensible|His ostensible interest in gardening soon faded.|他表面上对园艺的兴趣很快就消失了。
+reverent|The audience listened in reverent silence.|听众怀着敬意静静聆听。
+reverent|She spoke in a reverent tone about her first teacher.|她谈起启蒙老师时语气恭敬。
+timidity|She gradually overcame her timidity on stage.|她逐渐克服了上台时的胆怯。
+timidity|The puppy approached us with surprising timidity.|小狗出奇地胆怯，小心翼翼地靠近我们。
+matrimony|The couple were joined in matrimony in June.|这对伴侣于六月成婚。
+matrimony|The novel explores changing attitudes towards matrimony.|小说探讨了人们对婚姻态度的变化。
+wreathe|Clouds often wreathe the summit in the early morning.|清晨，云雾常常缭绕着山顶。
+wreathe|The gardeners used ivy to wreathe the stone arch.|园丁们用常春藤环绕装饰石拱门。
+bitumen|The workers spread a layer of bitumen over the road.|工人们在路面上铺了一层沥青。
+bitumen|The sample contains sand and bitumen.|样品中含有沙子和沥青。
+politic|It seemed politic to wait before making an announcement.|等一等再发布消息，看来比较明智。
+politic|She thought it politic to keep her opinion to herself.|她觉得把看法放在心里比较妥当。
+existent|The team looked for evidence of a still existent local tradition.|团队在寻找一种至今仍存在的当地传统的证据。
+existent|The map shows all the bridges then existent in the county.|地图标出了当时该郡境内所有的桥梁。
+distend|The balloon began to distend as it filled with air.|气球充入空气后开始膨胀。
+distend|The sails distend as the wind grows stronger.|风力渐强，船帆鼓了起来。
+overwrought|She sounded tired and overwrought on the phone.|电话里，她听起来疲惫又紧张。
+overwrought|The critic found the final scene rather overwrought.|评论家觉得最后一场戏有些过分煽情。
+loth|I was loth to leave the warm kitchen.|我舍不得离开温暖的厨房。
+loth|He seemed loth to admit that the plan had failed.|他似乎不愿承认计划失败了。
+attacks|The author responded calmly to the attacks on her book.|作者平静回应了对她的书的抨击。
+attacks|The team built its attacks down the left wing.|这支球队从左路组织进攻。
+diseases|The gardeners learned to recognise common diseases of roses.|园丁们学习了如何识别月季的常见病害。
+diseases|The archive includes old records of plant diseases.|档案馆保存着有关植物病害的旧记录。
+drop-out|The college is working to reduce the drop-out rate.|学院正在努力降低辍学率。
+drop-out|The survey examines the reasons for student drop-out.|这项调查研究学生辍学的原因。
+instructors|The instructors demonstrated each movement slowly.|教练们慢慢示范了每个动作。
+instructors|Several experienced instructors helped design the course.|几位经验丰富的教师参与了课程设计。
+midmorning|We stopped for coffee at midmorning.|上午十点左右，我们停下来喝咖啡。
+midmorning|The fog had lifted by midmorning.|还没到中午，雾就散了。
+non-drinker|The only non-drinker at the table ordered sparkling water.|桌上唯一不喝酒的人点了气泡水。
+non-drinker|As a non-drinker, he enjoyed the wide choice of fruit juices.|他不喝酒，很喜欢这里种类丰富的果汁。
+retails|The paperback retails for ten dollars.|这本平装书的零售价是十美元。
+retails|The company retails handmade furniture online.|这家公司在网上零售手工家具。
+smokers|The survey included both smokers and non-smokers.|这项调查涵盖了吸烟者和不吸烟者。
+smokers|The café once had a separate area for smokers.|这家咖啡馆曾设有单独的吸烟区。
+threats|The report lists several threats to marine life.|报告列出了海洋生物面临的几种威胁。
+threats|The small shops face new threats from online competitors.|这些小商店面临来自线上竞争对手的新威胁。
+tributes|The concert included tributes to several jazz musicians.|音乐会安排了向多位爵士乐手致敬的节目。
+tributes|Tributes poured in from former students.|往届学生纷纷致以敬意。
+water-proof|An old label described the coat as water-proof.|一张旧标签上写着这件外套防水。
+water-proof|The catalogue uses water-proof for what we now spell waterproof.|目录中的 water-proof 如今通常连写为 waterproof。
+valuation|We asked an expert for a valuation of the painting.|我们请专家给这幅画估价。
+tenancy|The tenancy begins on the first of September.|租期从九月一日开始。
+indemnity|The translator asked what the word indemnity meant in the agreement.|译者询问协议中 indemnity 一词的含义。
+scum|A thin layer of green scum covered the pond.|池塘表面覆着一层薄薄的绿色浮沫。
+unilateral|The staff objected to the manager's unilateral decision.|员工们反对经理单方面作出的决定。
+saline|Few plants can grow in such saline soil.|很少有植物能在盐分这么高的土壤中生长。
+inert|The toy lay inert on the floor after its battery ran out.|电池耗尽后，玩具一动不动地躺在地板上。
+propriety|She questioned the propriety of accepting such an expensive gift.|她质疑收下如此昂贵的礼物是否合适。
+exhort|The posters exhort visitors to keep the beach clean.|海报呼吁游客保持海滩清洁。
+resonant|A deep, resonant voice filled the concert hall.|低沉而洪亮的声音回荡在音乐厅里。
+incongruous|The modern sculpture looked incongruous in the ancient courtyard.|这座现代雕塑放在古老的庭院里显得不太协调。
+deft|With a deft movement, she caught the falling glass.|她动作敏捷，一把接住了掉下来的玻璃杯。
+dingy|The hotel room was small and dingy.|酒店房间狭小又昏暗。
+gaudy|He wore a gaudy tie covered in bright orange flowers.|他打了一条花哨的领带，上面满是亮橙色的花。
+paraphernalia|The attic was full of camping paraphernalia.|阁楼里堆满了各种露营用具。
+superstructure|The ship's white superstructure rose above the deck.|船的白色上层建筑高出甲板。
+defraud|The court heard allegations of a plan to defraud investors.|法庭听取了有关企图欺诈投资者的指控。
+recline|You can recline the seat by pressing this button.|按下这个按钮就能将座椅靠背向后倾。
+reticent|He is usually reticent about his private life.|他通常不愿谈及私生活。
+storehouse|The museum is a storehouse of local history.|这座博物馆是当地历史的宝库。
+ruinous|Years of delay proved ruinous for the small company.|多年的拖延给这家小公司带来了毁灭性后果。
+chaste|The room was decorated in a chaste, elegant style.|房间的装饰风格简洁而优雅。
+granular|The report provides a more granular breakdown of costs.|这份报告对成本做了更细致的分类。
+mackintosh|He put on a mackintosh and stepped out into the rain.|他披上雨衣，走入雨中。
+horticulture|She studied horticulture before opening a small nursery.|她开苗圃之前学过园艺。
+sundial|The shadow on the sundial moved slowly towards noon.|日晷上的影子缓缓移向正午刻度。
+granary|The old granary now serves as a community hall.|旧粮仓如今成了社区礼堂。
+natal|Salmon often return to their natal rivers.|鲑鱼常常会回到出生的河流。
+profuse|She offered profuse thanks to everyone who helped.|她对每位帮忙的人都表达了由衷的谢意。
+ostentation|Their home was beautiful without a trace of ostentation.|他们的家很漂亮，丝毫没有炫耀的意味。
+co-operation|The project requires close co-operation between the two schools.|这个项目需要两所学校密切合作。
+contaminants|The report identifies the main contaminants in the river.|报告指出了河里的主要污染物。
+drop-off|There is a drop-off point outside the station.|车站外有一个下客点。
+drugs|The book explores the history of prescription drugs.|这本书探讨了处方药的历史。
+institutes|Several research institutes share this library.|几家研究所共用这座图书馆。
+keywords|Choose three keywords that describe your project.|选三个能描述你项目的关键词。
+photocopies|Please bring two photocopies of the form.|请带两份表格的复印件。
+respondents|Most respondents preferred the shorter questionnaire.|大多数受访者更喜欢较短的问卷。

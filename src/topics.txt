@@ -1,0 +1,341 @@
+海洋与生命
+Sea turtle|海龟
+Coral reef|珊瑚礁
+Humpback whale|座头鲸
+Sea otter|海獭
+Octopus|章鱼
+Dolphin|海豚
+Seahorse|海马
+Penguin|企鹅
+Lighthouse|灯塔
+Great Barrier Reef|大堡礁
+Starfish|海星
+Jellyfish|水母
+Tide|潮汐
+North Sea|北海
+Blue whale|蓝鲸
+Pacific Ocean|太平洋
+Mangrove|红树林
+Sailing|帆船航行
+Seashell|贝壳
+Kelp|海带
+Plankton|浮游生物
+Whale shark|鲸鲨
+Ocean current|洋流
+Deep sea|深海
+Clownfish|小丑鱼
+Beluga whale|白鲸
+Scuba diving|水肺潜水
+Ocean|海洋
+Sea ice|海冰
+Albatross|信天翁
+Manta ray|蝠鲼
+Atlantic Ocean|大西洋
+Island|岛屿
+Beach|海滩
+Marine biology|海洋生物学
+Seabird|海鸟
+
+自然与动物
+Red fox|赤狐
+Rainforest|雨林
+Giant panda|大熊猫
+Bamboo|竹子
+Honey bee|蜜蜂
+Butterfly|蝴蝶
+Koala|考拉
+Leaf|树叶
+Photosynthesis|光合作用
+Monarch butterfly|帝王蝶
+Sunflower|向日葵
+Elephant|大象
+Biodiversity|生物多样性
+Bird migration|候鸟迁徙
+Ecosystem|生态系统
+Bee|蜜蜂
+Pollen|花粉
+Kangaroo|袋鼠
+Squirrel|松鼠
+Red panda|小熊猫
+Amazon rainforest|亚马孙雨林
+Flower|花朵
+Fern|蕨类
+Giraffe|长颈鹿
+Bird|鸟类
+Cactus|仙人掌
+Orchid|兰花
+Pollination|授粉
+Snow leopard|雪豹
+Chimpanzee|黑猩猩
+Hummingbird|蜂鸟
+Hibernation|冬眠
+Seed|种子
+Tree|树木
+Mushroom|蘑菇
+Forest|森林
+
+太空与科学
+Saturn|土星
+Solar System|太阳系
+Astronaut|宇航员
+Moon|月球
+Milky Way|银河系
+Planet|行星
+Mars|火星
+Jupiter|木星
+Astronomy|天文学
+Telescope|望远镜
+International Space Station|国际空间站
+Light-year|光年
+Solar eclipse|日食
+Comet|彗星
+Sun|太阳
+Galaxy|星系
+Speed of light|光速
+Venus|金星
+Black hole|黑洞
+Lunar eclipse|月食
+Asteroid|小行星
+Hubble Space Telescope|哈勃望远镜
+Gravity|重力
+James Webb Space Telescope|韦布空间望远镜
+Earth|地球
+Space exploration|太空探索
+Neptune|海王星
+Star|恒星
+Supernova|超新星
+Constellation|星座
+Spaceflight|太空飞行
+Space probe|空间探测器
+Solar wind|太阳风
+Night sky|夜空
+Orbit|轨道
+Uranus|天王星
+
+旅行与交通
+High-speed rail|高速铁路
+Shinkansen|新干线
+Rail transport|铁路运输
+Venice|威尼斯
+Kyoto|京都
+Airport|机场
+Bicycle|自行车
+London Underground|伦敦地铁
+Tourism|旅游
+Sydney Opera House|悉尼歌剧院
+Hot air balloon|热气球
+Airplane|飞机
+Public transport|公共交通
+Paris|巴黎
+Eiffel Tower|埃菲尔铁塔
+Channel Tunnel|英吉利海峡隧道
+Cable car|缆车
+Silk Road|丝绸之路
+Singapore|新加坡
+Tram|有轨电车
+Cruise ship|邮轮
+Train|火车
+Ferry|渡轮
+Passport|护照
+Hotel|酒店
+Backpacking (travel)|背包旅行
+New Zealand|新西兰
+Mount Fuji|富士山
+Bus|巴士
+Golden Gate Bridge|金门大桥
+Map|地图
+Compass|指南针
+Tokyo|东京
+Bicycle-sharing system|共享单车
+Travel|旅行
+Railway station|火车站
+
+艺术与文化
+Cello|大提琴
+Piano|钢琴
+Jazz|爵士乐
+Orchestra|管弦乐团
+Animation|动画
+Photography|摄影
+Musical instrument|乐器
+Cinema|电影
+Museum|博物馆
+Library|图书馆
+Ballet|芭蕾
+Guitar|吉他
+Opera|歌剧
+Theatre|剧场
+Violin|小提琴
+Language|语言
+Poetry|诗歌
+Novel|小说
+Writing system|书写系统
+Painting|绘画
+Music|音乐
+Pottery|陶艺
+Origami|折纸
+Sculpture|雕塑
+Architecture|建筑学
+Art|艺术
+Dance|舞蹈
+Impressionism|印象派
+Calligraphy|书法
+Storytelling|讲故事
+Book|书籍
+English language|英语
+Alphabet|字母表
+Watercolor painting|水彩画
+Choir|合唱团
+Printing press|印刷机
+
+运动与探索
+Hiking|徒步
+Camping|露营
+Rock climbing|攀岩
+Running|跑步
+Olympic Games|奥运会
+Marathon|马拉松
+Tennis|网球
+Swimming (sport)|游泳
+Table tennis|乒乓球
+Cycling|骑行
+Backpack|背包
+Surfing|冲浪
+Badminton|羽毛球
+Skiing|滑雪
+Snowboarding|单板滑雪
+Basketball|篮球
+Skateboarding|滑板
+Gymnastics|体操
+Figure skating|花样滑冰
+Sport|体育
+Mount Everest|珠穆朗玛峰
+Mountaineering|登山
+Rowing (sport)|赛艇
+Volleyball|排球
+Trail|徒步小径
+Yoga|瑜伽
+Chess|国际象棋
+Track and field|田径
+Canoe|独木舟
+Kayak|皮划艇
+Bobsleigh|雪车
+Orienteering|定向运动
+Exercise|运动
+Association football|足球
+National park|国家公园
+Frisbee|飞盘
+
+饮食与生活
+Coffee|咖啡
+Tea|茶
+Chocolate|巧克力
+Bread|面包
+Orange (fruit)|橙子
+Honey|蜂蜜
+Coffeehouse|咖啡馆
+Croissant|可颂
+Tomato|番茄
+Strawberry|草莓
+Breakfast|早餐
+Baking|烘焙
+Noodle|面条
+Rice|大米
+Yogurt|酸奶
+Pizza|披萨
+Ice cream|冰淇淋
+Cheese|奶酪
+Cooking|烹饪
+Kitchen|厨房
+Green tea|绿茶
+Restaurant|餐厅
+Sushi|寿司
+Apple|苹果
+Watermelon|西瓜
+Banana|香蕉
+Cake|蛋糕
+Black pepper|黑胡椒
+Pasta|意大利面
+Milk|牛奶
+Cinnamon|肉桂
+Pancake|薄煎饼
+Lemon|柠檬
+Mango|芒果
+Vanilla|香草
+Breadfruit|面包果
+
+创新与商业
+Skyscraper|摩天大楼
+Suspension bridge|悬索桥
+Renewable energy|可再生能源
+Electric vehicle|电动汽车
+Internet|互联网
+Recycling|回收利用
+Wind turbine|风力发电机
+Artificial intelligence|人工智能
+Robot|机器人
+Computer|计算机
+3D printing|三维打印
+Solar power|太阳能发电
+Innovation|创新
+Entrepreneurship|创业
+International trade|国际贸易
+Supply chain|供应链
+E-commerce|电子商务
+Economics|经济学
+Marketing|市场营销
+Advertising|广告
+Business|商业
+Bank|银行
+Market research|市场调研
+Money|货币
+Currency|通货
+Remote work|远程工作
+Globalization|全球化
+Teamwork|团队合作
+Communication|沟通
+Smartphone|智能手机
+Machine learning|机器学习
+Management|管理
+Engineering|工程学
+Productivity|生产力
+Design|设计
+Urban planning|城市规划
+
+地球与天气
+Aurora|极光
+Rainbow|彩虹
+Water cycle|水循环
+Glacier|冰川
+Volcano|火山
+Cloud|云
+Waterfall|瀑布
+Desert|沙漠
+Alps|阿尔卑斯山
+Sahara|撒哈拉沙漠
+Wind|风
+Season|季节
+Snow|雪
+Antarctica|南极洲
+Atmosphere of Earth|地球大气层
+Climate|气候
+Solar energy|太阳能
+River|河流
+Grand Canyon|大峡谷
+Night|夜晚
+Weather|天气
+Geography|地理
+Geology|地质
+Lake|湖泊
+Spring (season)|春天
+Fog|雾
+Iceberg|冰山
+Rain|雨
+Autumn|秋天
+Winter|冬天
+Thunderstorm|雷暴
+Pacific Northwest|太平洋西北地区
+Mountain|山
+Arctic|北极
+Meteorology|气象学
+Northern Hemisphere|北半球

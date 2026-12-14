@@ -1,0 +1,17 @@
+* text=auto eol=lf
+*.png binary
+*.webp binary
+*.ico binary
+*.wav binary
+*.mp3 binary
+*.bin binary
+*.dll binary
+*.gz binary
+*.onnx binary
+/src/Notices.txt -text linguist-generated
+/src/verification.txt -text
+/src/*.json linguist-generated
+/src/broadcast/*.json linguist-generated
+/src/natural/* linguist-vendored
+/src/broadcast-lab/*.json linguist-generated
+/src/natural/ort-licenses.txt -text

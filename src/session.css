@@ -1,0 +1,356 @@
+.focuspage {
+  width: min(90%, 795px);
+  margin: auto;
+  padding: 32px 0 44px;
+}
+.sessionhead {
+  gap: 30px;
+  margin: 4px 0 28px;
+}
+.leave {
+  font-size: 15px;
+  font-weight: 550;
+  white-space: nowrap;
+  color: var(--muted);
+}
+.sessionprogress {
+  max-width: 420px;
+  flex: 1;
+}
+.sessionprogress .apart {
+  font-size: 14px;
+  margin-bottom: 8px;
+}
+.sessionprogress .apart span,
+.timer {
+  font-size: 14px;
+  color: var(--muted);
+  font-variant-numeric: tabular-nums;
+}
+.timer {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+}
+.sessioncard,
+.results {
+  padding: 22px 36px 32px;
+  border-radius: 25px;
+  box-shadow: 0 5px 24px #1a544209;
+}
+.cardtools {
+  min-height: 36px;
+}
+.cardtools .row + .row {
+  flex-shrink: 0;
+}
+.cardtools .textlink {
+  margin-right: 7px;
+  gap: 6px;
+}
+.question {
+  text-align: center;
+  margin: clamp(50px, 10vh, 111px) auto 0;
+}
+.bigword {
+  font:
+    600 clamp(42px, 5vw, 63px)/1.23 Lora,
+    Georgia,
+    serif;
+  letter-spacing: -1.6px;
+  overflow-wrap: anywhere;
+  text-wrap: balance;
+}
+.question .pronline {
+  justify-content: center;
+  margin-top: 15px;
+}
+.question .phon {
+  font-size: 18px;
+}
+.recall {
+  font-size: 15px;
+  text-align: center;
+  color: var(--muted);
+  margin: clamp(29px, 6vh, 65px) 0 clamp(50px, 10vh, 109px);
+}
+.revealbtn {
+  width: min(100%, 355px);
+  height: 54px;
+  border-radius: 15px;
+  margin: auto;
+  display: flex;
+  font-size: 17px;
+  gap: 20px;
+}
+.revealbtn kbd {
+  border-color: #ffffff54;
+  background: #ffffff12;
+  color: #fff;
+  padding: 1px 7px;
+}
+.revealed .question {
+  margin: 20px 0 25px;
+}
+.revealed .bigword {
+  font-size: 48px;
+}
+.answer {
+  border-top: 1px solid var(--line);
+}
+.answer .meanings {
+  font-size: 18px;
+}
+.answer .example > div {
+  font-size: 17px;
+}
+.expandline {
+  margin: 12px 0 22px;
+}
+.ratings,
+.choices {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 13px;
+}
+.rate,
+.choice,
+.pair {
+  border-radius: 15px;
+  min-height: 77px;
+  background: var(--soft);
+  border: 1px solid var(--line);
+}
+.rate {
+  flex-direction: column;
+  gap: 4px;
+  background: color-mix(in srgb, currentColor 8%, var(--paper));
+  border-color: color-mix(in srgb, currentColor 17%, var(--paper));
+}
+.rate > span {
+  font-size: 16px;
+  font-weight: 700;
+  display: flex;
+  gap: 6px;
+  align-items: center;
+}
+.rate small {
+  font-size: 13px;
+}
+.bluegrade {
+  color: #4975bb;
+}
+[data-theme='dark'] .bluegrade {
+  color: #9dbfff;
+}
+.rate:hover {
+  color: inherit;
+  transform: translateY(-2px);
+}
+.rate.red:hover {
+  color: var(--red);
+}
+.rate.green:hover {
+  color: var(--green);
+}
+.rate.amber:hover {
+  color: var(--amber);
+}
+.rate.bluegrade:hover {
+  color: #447cbe;
+}
+.rate:hover {
+  border-color: currentColor;
+}
+.keyhints {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 20px;
+  color: var(--muted);
+  font-size: 13px;
+  margin-top: 24px;
+}
+.keyhints span {
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+.gamecard .question {
+  margin: 30px 0 40px;
+}
+.gamecard .bigword {
+  font-size: 48px;
+}
+.gamecard .question .secondary {
+  margin: 16px 0 5px;
+}
+.choices {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.choice {
+  font-size: 16px;
+  justify-content: flex-start;
+  padding: 13px 16px;
+  gap: 13px;
+  min-height: 72px;
+}
+.letter {
+  width: 29px;
+  height: 29px;
+  flex-shrink: 0;
+  display: grid;
+  place-content: center;
+  border-radius: 9px;
+  background: var(--paper);
+  font:
+    650 14px DM,
+    sans-serif;
+}
+.choice svg {
+  margin-left: auto;
+}
+.choice:not([aria-disabled]):hover,
+.pair:not(:disabled):hover,
+.pair.chosen {
+  border-color: var(--green);
+  color: var(--green);
+  background: var(--pale);
+}
+.correct,
+.feedback.correct {
+  border-color: #61b8a4;
+  color: var(--deep);
+  background: var(--pale);
+}
+.incorrect,
+.feedback.incorrect {
+  border-color: #e18b7e;
+  color: var(--red);
+  background: color-mix(in srgb, var(--red) 8%, var(--paper));
+}
+.feedback {
+  border-radius: 14px;
+  padding: 14px 18px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin: 17px 0 0;
+}
+.feedback .link {
+  white-space: nowrap;
+  color: inherit;
+}
+.feedback b {
+  font-size: 16px;
+}
+.feedback p {
+  font-size: 14px;
+}
+.listen {
+  background: var(--pale);
+  color: var(--green);
+  border-radius: 50%;
+  width: 80px;
+  height: 80px;
+  box-shadow: 0 0 0 8px color-mix(in srgb, var(--pale) 40%, var(--paper));
+}
+.spellmean {
+  font-size: 23px;
+  margin-bottom: 15px;
+}
+.spellfield input {
+  width: 100%;
+  font-size: 24px;
+  text-align: center;
+  padding: 15px;
+  letter-spacing: 2px;
+}
+.spellfield input::placeholder {
+  font-size: 16px;
+  letter-spacing: 0;
+}
+.spellfield + .apart {
+  font-size: 13px;
+  margin: 9px 0;
+}
+#hintbox {
+  font-weight: 650;
+  color: var(--green);
+}
+.matchcard {
+  padding: 32px 36px;
+}
+.matchcols {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 26px;
+  margin-top: 25px;
+}
+.matchcol {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+.pair {
+  font-size: 16px;
+  font-weight: 550;
+  background: var(--paper);
+  height: auto;
+  flex: 1;
+  min-height: 67px;
+  text-align: center;
+  padding: 10px 14px;
+}
+.pair.paired {
+  opacity: 0.55;
+  background: var(--pale);
+  color: var(--deep);
+  border-color: var(--pale);
+}
+.results {
+  text-align: center;
+}
+.mascot {
+  width: 98px;
+  margin: 4px auto 12px;
+}
+.results p {
+  margin: 6px 0 23px;
+}
+.results .numbers {
+  background: var(--soft);
+  border-radius: 16px;
+  padding: 19px 0 14px;
+}
+.resactions {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 12px;
+  margin: 24px 0 28px;
+  flex-wrap: wrap;
+}
+.resultlist > .row {
+  padding: 11px 0;
+  border-top: 1px solid var(--line);
+  font-size: 14px;
+}
+.resultlist {
+  margin-top: 14px;
+  text-align: left;
+}
+.resword {
+  font-weight: 650;
+  font-size: 16px;
+  max-width: 35%;
+  justify-content: flex-start;
+  min-width: 20%;
+}
+.resultlist .secondary {
+  flex: 1;
+}
+.resultlist small {
+  color: var(--muted);
+}
