@@ -17,6 +17,9 @@ const readingTargets = {
   ielts: 61,
   toefl: 64,
   gre: 72,
+  tem4: 54, tem8: 69, sat: 61, gmat: 67,
+  b1: 44, b2: 55, c1: 65, c2: 76, nawl: 62, ox5: 58,
+  phave: 46, acl: 63, ai: 58, code: 55, med: 55, sport: 45,
 };
 const extraPictures = [
   /机器学习|计算机|人工智能|机器人|编程|互联网|软件|三维打印|智能手机|远程工作|云计算|网络安全|电子商务/,
@@ -37,9 +40,11 @@ const extraPictures = [
   /北极|南极|冰川|雪|冬天|阿尔卑斯|冰山|洲际|极地|雪山|珠穆朗玛|富士山|高山|冰河/,
 ];
 const catalogArticles = () => world.articles.concat(world.broadcast || [], Object.values(st.webArticles || {}));
-const topicLabel = (a) => (a.radio ? 'VOA 原声' : a.theme === -1 ? '在线选读' : world.topics[a.theme]);
+const topicLabel = (a) => (webReading(a)?'智能搜文':byAI(a)?'AI 短文':fromPress(a)?'时事新闻':a.radio ? 'VOA 原声' : a.theme === -1 ? '在线选读' : world.topics[a.theme]);
 function readingPicture(a) {
   if (a.radio) return a.art;
+  if (byAI(a)) return 28;
+  if (fromPress(a)||webReading(a)) return newsPicture(a);
   const alt = extraPictures.findIndex(
     (rx, i) => (i !== 12 || a.theme === 5) && (i !== 15 || [5, 8, 3].includes(a.theme)) && rx.test(a.zh),
   );
@@ -55,11 +60,15 @@ const tagBias = {
   ielts: [1, 4, 7],
   gre: [7, 4, 2],
   ky: [7, 4, 2],
+  tem4: [4,6,7], tem8:[4,7,2], sat:[4,2,8], gmat:[7,3,8],
+  b1:[6,3,5], b2:[7,4,5], c1:[4,7,8], c2:[4,2,7],
+  nawl:[2,8,7], ox5:[4,7,3], phave:[6,5,3], acl:[2,7,8],
+  ai:[7,2,4], code:[7,2,3], med:[6,2,0], sport:[5,6,1],
 };
 const readingWordsCount = (a) => engTokens(a.text).length;
 const simpleWiki = (a) => a.id.startsWith('simple-');
 const sourceTitle = (a) =>
-  a.radio ? 'VOA Learning English' : simpleWiki(a) ? 'Simple English Wikipedia' : 'English Wikipedia';
+  webReading(a)?webHost(a):fromPress(a)?publishers[a.publisher].name:byAI(a)?'AI 创作':a.radio ? 'VOA Learning English' : simpleWiki(a) ? 'Simple English Wikipedia' : 'English Wikipedia';
 const hashNumber = (s) => {
   let h = 2166136261;
   for (let c of s) h = Math.imul(h ^ c.charCodeAt(0), 16777619);
@@ -91,6 +100,9 @@ function readingIndex() {
   readingFactors = new Map();
   for (const a of catalogArticles()) indexArticle(a);
 }
+// Yesterday's timestamps are replaced when a page is offered again. Keep the
+// actual order as well, so a second visit cannot change today's ranking.
+const readingOrders = new WeakMap();
 function chooseArticles(b, day, seen = {}, custom = {}) {
   readingIndex();
   const entries = new Set(b.words);
@@ -105,7 +117,24 @@ function chooseArticles(b, day, seen = {}, custom = {}) {
   const target = baseTarget + adjustment;
   const amount = custom.amount ?? st.prefs?.readingAmount ?? 3;
   const bias = tagBias[b.id] || [];
-  const seed = day + ':' + b.id;
+  const seed = day + ':' + b.id + (custom.round?'#'+custom.round:'');
+  const radio = Boolean((custom.radio ?? st.prefs?.radioDaily) && world.broadcast?.length && amount > 1);
+  const signature = JSON.stringify([seed, target, favorite, amount, radio,
+    ownTitle ? hashNumber(b.words.join(' ')) : '', custom.previous || [], custom.shown || []]);
+  const order = readingOrders.get(seen);
+  if (order?.signature === signature && Array.isArray(order.ids) &&
+      order.ids.length === amount && new Set(order.ids).size === amount &&
+      order.ids.every((id, i) => articleLookup.has(id) && !!articleLookup.get(id).radio === (i === 1 && radio)
+        && seen[id] && localDay(seen[id]) === day)) {
+    const items = order.ids.map(id => ({...articleLookup.get(id), level: readingFactors.get(id).difficulty}));
+    return { items, target, baseTarget };
+  }
+  const priorBatch=new Set(custom.previous || []),offered=new Set(custom.shown||[]);
+  // Also avoid offering the other edition of a page the learner just skipped.
+  const titleOf=id=>articleLookup.get(id)?.zh;
+  const blockedNames=new Set([...priorBatch].map(titleOf).filter(Boolean));
+  const oldNames=new Set([...offered].map(titleOf).filter(Boolean));
+  const repeatCost=a=>priorBatch.has(a.id)||blockedNames.has(a.zh)?100000:offered.has(a.id)||oldNames.has(a.zh)?1400:0;
   const recentTopics = new Map();
   const prior = (id, at) => {
     const a = articleLookup.get(id);
@@ -126,7 +155,7 @@ function chooseArticles(b, day, seen = {}, custom = {}) {
       level: difficulty,
       topic: a.theme,
       score:
-        recent +
+        repeatCost(a)+recent +
         ((hashNumber(seed + '#' + a.id) % 10007) / 10007) * 18 -
         (a.theme === bias[0] ? 11 : bias.includes(a.theme) ? 4 : 0) -
         match * 4 -
@@ -149,7 +178,7 @@ function chooseArticles(b, day, seen = {}, custom = {}) {
   }
   // Reserve one slot for an original radio segment. Spoken English makes
   // demands of its own, so compare spoken passages within their own range.
-  if ((custom.radio ?? st.prefs?.radioDaily) && world.broadcast?.length && chosen.length >= 2) {
+  if (radio && chosen.length >= 2) {
     const levels = world.broadcast.map((a) => readingFactors.get(a.id).difficulty);
     const goal = clamp(target - 7, Math.min(...levels) + 1, Math.max(...levels) - 1);
     const gap = Math.min(21, Math.floor(world.broadcast.length * 0.72));
@@ -160,7 +189,7 @@ function chooseArticles(b, day, seen = {}, custom = {}) {
         const hits = terms.filter((w) => !easyReadingWords.has(w) && w.length >= 4 && entries.has(w)).length;
         const recent = age <= gap ? 240 - age * 3 : age <= 44 ? 24 - age * 0.45 : 0;
         const score =
-          recent +
+          repeatCost(a)+recent +
           Math.abs(difficulty - goal) * 0.66 -
           Math.min(8, hits * 0.55) +
           ((hashNumber(seed + '@' + a.id) % 9973) / 9973) * 16;
@@ -170,6 +199,7 @@ function chooseArticles(b, day, seen = {}, custom = {}) {
     const { a, level } = programs[0];
     chosen[1] = { ...a, level };
   }
+  readingOrders.set(seen, {signature, ids: chosen.map(a => a.id)});
   return { items: chosen, target, baseTarget };
 }
 const recommendationsKey = () => {
@@ -187,9 +217,28 @@ const recommendationsKey = () => {
   );
 };
 const offeredKey = 'Ciyu.recommendations.v2';
+const dailyOrderKey = 'Ciyu.readingOrder.v1';
+function dailyOrderList() {
+  try {
+    const data = JSON.parse(localStorage.getItem(dailyOrderKey) || '[]');
+    const prefix = localDay() + ':';
+    if (Array.isArray(data)) return data.filter(v => typeof v?.key === 'string' && v.key.startsWith(prefix)).slice(-39);
+  } catch {}
+  return [];
+}
+function saveOfferedTopics(key, seen, items) {
+  localStorage.setItem(offeredKey, JSON.stringify(seen));
+  const order = readingOrders.get(seen);
+  if (!order) return;
+  const list = dailyOrderList().filter(v => v.key !== key);
+  list.push({key, signature: order.signature, ids: items.map(a => a.id)});
+  localStorage.setItem(dailyOrderKey, JSON.stringify(list));
+}
 function offeredTopics(key) {
   const seen = map0();
   try {
+    const saved = dailyOrderList().find(v => v.key === key);
+    if (saved) readingOrders.set(seen, saved);
     const obj = JSON.parse(localStorage.getItem(offeredKey) || '{}');
     if (!obj || typeof obj !== 'object') return seen;
     for (const [id, at] of Object.entries(obj))
@@ -205,6 +254,36 @@ function offeredTopics(key) {
   return seen;
 }
 const dailyFeeds = new Map();
+const batchKey='Ciyu.readingBatches.v1';
+function readingBatch(key) {
+  try{
+    const data=JSON.parse(localStorage.getItem(batchKey) || '[]');
+    const batch=Array.isArray(data) && data.find(x=>x?.key===key);
+    const valid=ids=>Array.isArray(ids)&&ids.length<=500&&ids.every(x=>typeof x==='string'&&/^(simple|en|news|voa)-\d{1,12}$/.test(x));
+    if(batch && Number.isSafeInteger(batch.round) && batch.round>0 && valid(batch.previous) && valid(batch.shown))
+      return {round:batch.round,previous:batch.previous,shown:batch.shown};
+  }catch{}
+  return null;
+}
+function shuffleReading() {
+  const base=ensureRecommendations(),before=dailyReading(base),key=base.key;
+  const previous=before.items.map(a=>a.id);
+  const shown=uniq([...(base.batch?.shown||[]),...previous]).slice(-500);
+  const batch={round:(base.batch?.round||0)+1,previous,shown};
+  const seen=offeredTopics(key),next=chooseArticles(book(),localDay(),seen,batch);
+  for(const a of next.items)seen[a.id]=Date.now();
+  const feed=recommendations={...next,batch,key,status:'已备好',busy:false,tried:false};
+  dailyFeeds.set(key,feed);
+  stashArticles(feed);
+  try {
+    saveOfferedTopics(key, seen, feed.items);
+    const saved=JSON.parse(localStorage.getItem(batchKey)||'[]');
+    const others=Array.isArray(saved)?saved.filter(b=>b?.key!==key && typeof b?.key==='string' && b.key.startsWith(localDay()+':')).slice(-16):[];
+    localStorage.setItem(batchKey,JSON.stringify([...others,{key,...batch}]));
+  }catch{}
+  updateReadStrip();
+  refreshArticles();
+}
 const readToday = (id) => st.reads[id] && localDay(st.reads[id]) === localDay();
 function ensureRecommendations() {
   const key = recommendationsKey();
@@ -212,11 +291,12 @@ function ensureRecommendations() {
   if (dailyFeeds.has(key)) return (recommendations = dailyFeeds.get(key));
   readingIndex();
   const seen = offeredTopics(key);
-  const picked = chooseArticles(book(), localDay(), seen);
-  let r = (recommendations = { ...picked, key, status: '已备好', busy: false, tried: false });
+  const batch=readingBatch(key);
+  const picked = chooseArticles(book(), localDay(), seen,batch||{});
+  let r = (recommendations = { ...picked, batch, key, status: '已备好', busy: false, tried: false });
   try {
     const cached = JSON.parse(localStorage.getItem('Ciyu.articles.v2') || 'null');
-    if (cached?.key === key && Array.isArray(cached.items) && cached.items.length === r.items.length) {
+    if (cached?.key === key && (cached.round||0)===(batch?.round||0) && Array.isArray(cached.items) && cached.items.length === r.items.length) {
       const arr = cached.items.map(({ id, rev, text, live }) => {
         const a = articleLookup.get(id);
         if (!a || !Number.isSafeInteger(rev) || typeof text !== 'string' || !text || text.length > 4100)
@@ -236,7 +316,7 @@ function ensureRecommendations() {
   } catch {}
   for (const a of r.items) seen[a.id] = Date.now();
   try {
-    localStorage.setItem(offeredKey, JSON.stringify(seen));
+    saveOfferedTopics(key, seen, r.items);
   } catch {}
   if (dailyFeeds.size >= 18) dailyFeeds.delete(dailyFeeds.keys().next().value);
   dailyFeeds.set(key, r);
@@ -247,7 +327,7 @@ function stashArticles(r) {
   try {
     localStorage.setItem(
       'Ciyu.articles.v2',
-      JSON.stringify({ key: r.key, items: r.items.map(({ id, rev, text, live }) => ({ id, rev, text, live })) }),
+      JSON.stringify({ key: r.key, round:r.batch?.round||0, items: r.items.map(({ id, rev, text, live }) => ({ id, rev, text, live })) }),
     );
   } catch {}
 }
@@ -265,6 +345,7 @@ function updateReadStrip() {
   }
 }
 async function refreshArticles(manual = false) {
+  refreshNews(manual);
   const r = ensureRecommendations();
   // A single request per language, independent hosts. A slow response must not
   // block the other edition or replace text underneath someone already reading.
@@ -300,7 +381,7 @@ async function refreshArticles(manual = false) {
           const checked = { ...live, level: a.level, live: true };
           r.items[idx] = checked;
           fresh++;
-          if (view === 'reader' && reader?.feed === r && reader.a.id === a.id) notifyRevision(reader, checked);
+          if (view === 'reader' && (reader?.feed === r || reader?.feed?.base===r) && reader.a.id === a.id) notifyRevision(reader, checked);
         }
         stashArticles(r);
       } catch {}
@@ -311,7 +392,7 @@ async function refreshArticles(manual = false) {
   if (r !== recommendations) return;
   stashArticles(r);
   updateReadStrip();
-  if (manual && view === 'home')
+  if (manual && view === 'home' && !prefs().newsDaily)
     toast(fresh ? '已核对 ' + fresh + ' 篇在线文章。' : '无法取得新版正文，继续使用已保存的节选。');
 }
 function labelLevel(a, r) {
@@ -319,11 +400,14 @@ function labelLevel(a, r) {
   return n < -4 ? '轻松' : n > 5 ? '挑战' : '适中';
 }
 function shelfInner(r) {
+  r=dailyReading(r);
   const inQueue = clipQueue().length,
     nFinished = r.items.filter((a) => readToday(a.id)).length;
-  return `<div class="apart readingHead"><div class="row"><h2>每日阅读</h2><span class="readingCount">${nFinished} / ${r.items.length} 篇</span></div>
+  return `<div class="apart readingHead"><div class="row"><h2>每日阅读</h2><span class="readingCount">${nFinished} / ${r.items.length} 篇</span>${btn('shuffleFeed','',I('RefreshCw',14)+'换一批','textlink shuffleFeed','更换当前 '+r.items.length+' 篇推荐')}</div>
  <div class="row readTools">${inQueue ? btn('begin', 'clips', I('BookPlus', 14) + '加学 ' + inQueue + ' 词', 'textlink studyClips') : ''}
- ${btn('refreshFeed', '', I('RefreshCw', 14) + (prefs().articles ? r.status : '联网更新'), 'textlink fetchFeed' + (r.busy ? ' busy' : ''), '重新获取今日文章', r.busy ? 'disabled' : '')}
+ ${btn('seekOpen','',I('Globe',15)+'AI 搜文','textlink toSmartSearch','AI 智能搜文')}
+ ${btn('refreshFeed', '', I('CloudDownload', 14) + (prefs().articles ? r.status : '联网更新'), 'textlink fetchFeed' + (r.busy ? ' busy' : ''), '重新获取今日文章', r.busy ? 'disabled' : '')}
+ ${newsEnabled()?btn('newsList','',I('Newspaper',15)+'时事新闻','textlink newsLink','更多近期英文新闻'):''}
  ${world.broadcast?.length ? btn('radioList', '', I('Headphones', 15) + '原声精听', 'textlink openRadio', 'VOA 原声精听') : ''}
  ${btn('readingCenter', 'browse', I('BookOpenText', 15) + '文章库', 'textlink openLibrary', '浏览全部文章，调整推荐与主题')}
  ${btn('readHistory', '', I('History', 15) + '阅读记录', 'textlink historyShortcut', '阅读记录')}</div></div>
@@ -333,7 +417,7 @@ function shelfInner(r) {
        'openArticle',
        a.id,
        `<span class="readPhoto">${art(readingPicture(a))}</span><span class="topicInfo">
- <span class="topicCap${a.radio ? ' airCap' : ''}">${a.radio ? I('AudioLines', 13) : ''}${esc(topicLabel(a))}<i></i>${a.radio ? airTime(a.radio.duration) : readingWordsCount(a) + ' 词'}</span>
+ <span class="topicCap${a.radio ? ' airCap' : fromPress(a)?' newsCap':''}">${fromPress(a)?I('Newspaper',13):a.radio ? I('AudioLines', 13) : ''}${esc(topicLabel(a))}<i></i>${a.radio ? airTime(a.radio.duration) : readingWordsCount(a) + ' 词'}</span>
  <b lang="en">${esc(a.title.replace(/ \([^()]+\)$/, ''))}</b>
  <span class="readSub">${esc(a.zh)} <span class="lvl">${readToday(a.id) ? I('CircleCheck', 14) + '已读' : labelLevel(a, r)}</span></span></span>${r.items.length === 1 ? `<span class="singlePreview" lang="en">${esc(sentenceChunks(a.text)[0] || a.text.slice(0, 160))}</span>${I('ChevronRight', 20)}` : ''}`,
        'story paper',
@@ -389,10 +473,10 @@ function showReadingTargets(r) {
 // A subject may have two independently authored English versions. Keep
 // reading position, selection and translation state separate until leaving.
 function parallelArticle(a) {
-  if (a.radio) return;
+  if (a.radio||fromPress(a)||byAI(a)||webReading(a)) return;
   if (a.theme === -1)
     return Object.values(st.webArticles).find(
-      (b) => simpleWiki(a) !== simpleWiki(b) && normalTitle(a.title) === normalTitle(b.title),
+      (b) => !webReading(b)&&!fromPress(b)&&!byAI(b)&&simpleWiki(a) !== simpleWiki(b) && normalTitle(a.title) === normalTitle(b.title),
     );
   const list = world.articles.filter((x) => x.zh === a.zh && x.theme === a.theme && simpleWiki(x) !== simpleWiki(a));
   return list.find((x) => normalTitle(a.title) === normalTitle(x.title)) || list[0];
@@ -426,9 +510,9 @@ function swapArticle(id) {
   } else openArticle(id, r.other, r, r.results);
 }
 function openArticle(id, revision, backTo, results, other) {
-  const feed = ensureRecommendations(),
+  const feed = dailyReading(ensureRecommendations()),
     i = feed.items.findIndex((a) => a.id === id),
-    a = revision || (i < 0 ? articleLookup.get(id) : feed.items[i]);
+    a = revision || (i < 0 ? articleLookup.get(id) || currentBulletin().items.find(a=>a.id===id) : feed.items[i]);
   if (!a) return;
   let font = 20;
   try {
@@ -438,6 +522,9 @@ function openArticle(id, revision, backTo, results, other) {
   const targets = new Set(
     terms.filter((k) => available(k) && bookIndex[k]?.includes(book().id) && !easyReadingWords.has(k) && k.length > 2),
   );
+  for (const line of a.text.split('\n')) {
+    for (const {k} of expressionsIn(line, undefined, true)) targets.add(k);
+  }
   reader = {
     a,
     i,
@@ -550,16 +637,23 @@ function linkedParagraph(t, r) {
     result = '';
   const group = r.words.length,
     ranges = phraseSpans(r, t),
-    terms = sentenceTerms(t);
-  for (let m of t.matchAll(wordPattern())) {
+    terms = sentenceTerms(t),
+    tokens = Array.from(t.matchAll(wordPattern())),
+    phrases = new Map();
+  for (const hit of expressionsIn(t,tokens)) {
+    const range = {...hit,from:group+hit.from,to:group+hit.to};
+    for (let i = range.from;i<=range.to;i++) phrases.set(i,range);
+  }
+  for (let m of tokens) {
     const surface = m[0],
       ix = r.words.length,
       lemma = terms[ix - group],
-      k = r.chosenForms?.get(ix) || lemma;
-    r.words.push({ surface, k, lemma, sentence: t, group, start: m.index, end: m.index + surface.length });
+      k = r.chosenForms?.get(ix) || lemma,
+      expression = phrases.get(ix);
+    r.words.push({ surface, k, lemma, sentence: t, group, expression, start: m.index, end: m.index + surface.length });
     result +=
       esc(t.slice(pos, m.index)) +
-      `<button lang="en" class="wordToken${r.targets.has(k) ? ' inBook' : ''}${isPointSelected(r, ix) ? ' chosen' : ''}${st.clips[k]?.id === r.a.id || ranges.some(([from, to]) => m.index >= from && m.index < to) ? ' pickedWord' : ''}" ${act('pointWord', ix)}>${esc(surface)}</button>`;
+      `<button lang="en" class="wordToken${r.targets.has(k) || (expression && r.targets.has(expression.k)) ? ' inBook' : ''}${isPointSelected(r, ix) ? ' chosen' : ''}${st.clips[k]?.id === r.a.id || (expression && st.clips[expression.k]?.id===r.a.id) || ranges.some(([from, to]) => m.index >= from && m.index < to) ? ' pickedWord' : ''}" ${act('pointWord', ix)}>${esc(surface)}</button>`;
     pos = m.index + surface.length;
     const punctuation = t.slice(pos).match(/^[.,;:!?”’)\]]+/)?.[0];
     if (punctuation) {
@@ -583,10 +677,10 @@ function readerPage() {
   r.phraseKeys = clipList(a.id).filter((k) => /[ -]/.test(k));
   return `<div class="readNav apart">
  ${r.results ? btn('discoverBack', '', I('ChevronLeft', 18) + '搜索结果', 'leave') : btn('nav', 'home', I('ChevronLeft', 18) + '今日学习', 'leave')}
- <b>每日阅读${r.i >= 0 ? '　' + (r.i + 1) + ' / ' + r.feed.items.length : ''}</b>
+ <b>${webReading(a)?'智能搜文':byAI(a)?'AI 创作':'每日阅读'}${r.i >= 0 ? '　' + (r.i + 1) + ' / ' + r.feed.items.length : ''}</b>
  <div class="row toolgroup">${btn('readSize', '-2', 'A−', 'sizeBtn', '缩小文字')}${btn('readSize', '2', 'A+', 'sizeBtn', '放大文字')}${a.radio ? btn('readingCenter', 'radio', I('ListMusic', 17) + '<span>选节目</span>', 'subtle compact', '查看全部原声节目') : btn('playArticle', '', I(r.auto ? 'Square' : 'Headphones', 17) + '<span>' + (r.auto ? '停止' : '听全文') + '</span>', 'subtle compact', '听全文或停止')}</div></div>
  <div class="readLayout" style="--readSize:${r.font}px"><article class="paper readPaper${a.radio ? ' radioPaper' : ''}">${readCaption(r)}
- <div class="readSource apart"><span class="readingFrom">${a.radio ? a.radio.date + ' 原声选段' : a.live ? '在线节选' : '已保存的节选'} · ${external(articleURL(a), sourceTitle(a))}</span>${soundStatus()}<div class="readInlineActions">${companionButton(r)}${pinArticle(a)}${r.targets.size ? showReadingTargets(r) : ''}</div></div>
+ <div class="readSource apart"><span class="readingFrom">${sourceNotice(a)}</span>${soundStatus()}<div class="readInlineActions">${companionButton(r)}${pinArticle(a)}${btn('mineArticle','',I('ScanText',15)+'按词书摘词','textlink mineHere','从当前文章摘词')}${r.targets.size ? showReadingTargets(r) : ''}</div></div>
  <div id="revisionNotice" aria-live="polite">${r.revision ? btn('useRevision', a.id, I('RefreshCw', 14) + '有更新的在线节选，点此切换', 'textlink') : ''}</div>
  ${
    a.radio
@@ -603,7 +697,7 @@ function readerPage() {
              )}</p><div class="paraTools">${btn('sayParagraph', i, I('Volume2', 16) + '朗读', 'textlink')}${btn('readTranslate', i, I('Languages', 15) + (r.gloss[i] ? '收起译文' : '译文'), 'textlink')}</div><div class="paraMeaning" ${r.gloss[i] ? '' : 'hidden'}>${r.gloss[i] && cn ? '参考译文 · ' + esc(cn) : ''}</div></div>`;
          })
          .join('')}</div>
- <div class="sourceArticle">节选自 ${external(articleURL(a), a.title)}，由 ${sourceTitle(a)} 贡献者撰写。文本按 ${external('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0')} 共享，已节选导语、整理断句与标注，个别拼写已修正。</div>`
+ <div class="sourceArticle">${articleFooter(a)}</div>`
  }
  <div class="readFinish apart">${btn('markRead', a.id, I('BookOpenCheck', 17) + (readToday(a.id) ? '已读 · 取消标记' : st.reads[a.id] ? '本次重读完成' : '标记已读'), readToday(a.id) ? 'subtle' : 'primary')}${r.i >= 0 && r.i < r.feed.items.length - 1 ? btn('openArticle', r.feed.items[r.i + 1].id, '下一篇' + I('ArrowRight', 16), 'outline') : btn('nav', 'home', '回到首页', 'outline')}</div>
  </article><aside class="readerRail"><div id="wordLookup">${lookupPanel(r)}</div><div id="readBag">${readBag(r)}</div></aside></div>`;
@@ -647,7 +741,7 @@ function lookupPanel(r) {
          .map((t) => '<div>' + formatDef(t) + '</div>')
          .join('')}</div>
  <div class="apart readMore">${btn('detail', k, '单词详情' + I('ChevronRight', 14), 'textlink')}${canQuery(k) ? btn('online', k, I('Globe2', 14) + '在线词典', 'textlink') : ''}</div>`
-     : `<p class="hint">词典暂未收录。可输入释义或获取参考译文。</p><div class="unknownField"><input id="manualMeaning" placeholder="补充中文释义" aria-label="补充中文释义" maxlength="280">${btn('wordCn', k, '在线翻译', 'textlink')}</div>`
+     : `<p class="hint">${supplementalGloss(k)?'ECDICT 简释 · 可按原文语境修改后加学。':'词典暂未收录。可输入释义或获取参考译文。'}</p><div class="unknownField"><input id="manualMeaning" value="${esc(supplementalGloss(k))}" placeholder="补充中文释义" aria-label="补充中文释义" maxlength="280">${btn('wordCn', k, '在线翻译', 'textlink')}</div>`
  }
  ${contextPracticeButtons(r, word)}${phraseRibbon(r)}
  ${c?.retired ? btn('detail', k, '查看免学状态', 'outline fill') : active ? btn('removeClip', k, I('Check', 15) + '已加学 · 点击取消', 'subtle fill') : saved || c?.relearn ? btn('nav', 'home', '回首页继续学习', 'subtle fill') : btn('addClip', k, I('Plus', 18) + (c ? '加入今日复习' : '加入今日学习'), 'primary fill')}
@@ -742,6 +836,9 @@ async function readingAction(a, v, el) {
       r.lit = !r.lit;
       $('.readText').classList.toggle('isMarked', r.lit);
       el.outerHTML = showReadingTargets(r);
+      break;
+    case 'shuffleFeed':
+      shuffleReading();
       break;
     case 'refreshFeed':
       refreshArticles(true);

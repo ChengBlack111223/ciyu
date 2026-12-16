@@ -71,9 +71,10 @@ let view = 'home',
   reading = '',
   picked = [],
   editor = null;
-let lastInput = Date.now(),
+// Elapsed study time must stay monotonic even when the local clock is corrected.
+let lastInput = performance.now(),
   seconds = 0,
-  tickTime = Date.now(),
+  tickTime = performance.now(),
   lastDue = 0;
 const validModes = ['light', 'dark', 'auto'];
 function initial() {
@@ -90,10 +91,13 @@ function initial() {
       auto: true,
       speed: 1,
       accent: 'us',
-      audio: 'oxford',
+      audio: 'youdao',
+      audioRevision: 1,
       narrator: 'female',
       humanFirst: true,
       articles: true,
+      newsDaily: true,
+      newsCount: 1,
       radioDaily: true,
       radioSpeed: 1,
       readingAmount: 3,
@@ -106,6 +110,7 @@ function initial() {
       theme: 'light',
       avatar: 4,
     },
+    creations: map0(),
     cards: map0(),
     clips: map0(),
     reads: map0(),
@@ -128,8 +133,16 @@ function initial() {
 const prefs = () => st.prefs,
   book = (id = prefs().book) => base.find((b) => b.id === id) || st.custom.find((b) => b.id === id) || base[0];
 const allBooks = () => base.concat(st.custom);
-const data = (k) => st.extra[k] || DB[k],
-  known = (k) => !!data(k),
+// Progress always uses the normalized dictionary key. Within a specialist
+// course the first meaning and example can change, never the user's own entry.
+function courseSense(k) {
+  if (!st || st.extra[k]) return;
+  const id = (view === 'books' && listing?.id) || prefs().book;
+  const key = id + '/' + k;
+  return rootDB?.courseSenses?.[key];
+}
+const data = (k) => st.extra[k] || courseSense(k)?.row || DB[k],
+  known = (k) => !!(st.extra[k] || DB[k]),
   W = (k) => data(k)?.[0] || k,
   mean = (k) => data(k)?.[3] || '';
 const IPA = (k) => {
@@ -153,6 +166,8 @@ const defaultsDay = () => ({
   spokenOk: 0,
   readings: [],
   keys: [],
+  newKeys: [],
+  reviewKeys: [],
   wrong: [],
 });
 const dayStats = (s = localDay()) => st.days[s] || defaultsDay();
@@ -160,10 +175,10 @@ function dayEdit() {
   return (st.days[localDay()] ??= defaultsDay());
 }
 const activeDay = (d) => !!d && d.n + d.r + d.q + (d.readings?.length || 0) > 0;
-function streak() {
-  let k = activeDay(st.days[localDay()]) ? localDay() : dayAfter(localDay(), -1),
+function streak(counts = activeDay, end = localDay()) {
+  let k = counts(st.days[end]) ? end : dayAfter(end, -1),
     n = 0;
-  while (activeDay(st.days[k])) {
+  while (counts(st.days[k])) {
     n++;
     k = dayAfter(k, -1);
   }
@@ -188,18 +203,29 @@ const clipQueue = () =>
     .sort((a, b) => st.clips[a].at - st.clips[b].at);
 const cardStatus = (c) =>
   c.retired ? '熟悉 · 永久免学' : c.relearn ? '今日重学 · 认识 ' + c.hits + '/2' : when(c.due);
-function tasks() {
+function tasks(now = Date.now()) {
+  const day = localDay(now),
+    tomorrow = new Date(now).setHours(24, 0, 0, 0);
+  // Some older schedules have a second appointment later on the same day.
+  let nextDue = 0,
+    later = 0;
+  for (const k of Object.keys(st.cards)) {
+    const c = card(k);
+    if (c.retired || c.relearn || c.due <= now || pendingClip(k)) continue;
+    if (!nextDue || c.due < nextDue) nextDue = c.due;
+    if (c.due < tomorrow) later++;
+  }
   const additions = clipQueue(),
     extraNew = additions.filter((k) => !card(k)),
-    due = uniq(dueWords(st.cards).concat(additions.filter((k) => card(k))));
-  const d = dayStats(),
+    due = uniq(dueWords(st.cards, now).concat(additions.filter((k) => card(k))));
+  const d = dayStats(day),
     regular = Math.min(
       Math.max(0, prefs().goal - d.n + (d.bonus || 0)),
       book().words.filter((k) => !card(k) && !pendingClip(k)).length,
     );
   const n = regular + extraNew.length;
   const relearn = due.filter((k) => card(k)?.relearn);
-  return { due, n, regular, extraNew, additions, relearn, total: due.length + n };
+  return { day, due, n, regular, extraNew, additions, relearn, total: due.length + n, nextDue, later };
 }
 function checkData(o) {
   const guard = (v) => {
@@ -229,8 +255,12 @@ function checkData(o) {
   z.prefs = Object.fromEntries(Object.keys(z.prefs).map((k) => [k, p[k]]));
   z.prefs.humanFirst = p.humanFirst !== false;
   z.prefs.narrator = ['female', 'male', 'online'].includes(p.narrator) ? p.narrator : 'female';
-  z.prefs.audio = ['online', 'oxford', 'youdao', 'device'].includes(p.audio) ? p.audio : 'oxford';
+  // Before 2.2 the old Oxford default did not carry a preference marker.
+  z.prefs.audio = ['online', 'youdao', 'device'].includes(p.audio) || (p.audio === 'oxford' && p.audioRevision === 1) ? p.audio : 'youdao';
+  z.prefs.audioRevision = 1;
   z.prefs.articles = p.articles !== false;
+  z.prefs.newsDaily = p.newsDaily !== false;
+  z.prefs.newsCount = [1,2,3].includes(p.newsCount) ? p.newsCount : 1;
   z.prefs.radioDaily = p.radioDaily !== false;
   z.prefs.radioSpeed = [0.7, 0.85, 1, 1.15, 1.3].includes(p.radioSpeed) ? p.radioSpeed : 1;
   z.prefs.readingAmount = [1, 2, 3].includes(p.readingAmount) ? p.readingAmount : 3;
@@ -307,7 +337,7 @@ function checkData(o) {
       } else if (category === 'exPins') {
         guard(lookup(k) && validPin(v));
       } else if (category === 'reads' || category === 'readingPins') {
-        guard(/^(en|simple|voa)-[0-9]{1,12}$/.test(k) && int(v));
+        guard(/^(en|simple|voa|news|ai|web)-[0-9]{1,12}$/.test(k) && int(v));
       } else if (category === 'clips') {
         guard(
           lookup(k) &&
@@ -320,16 +350,19 @@ function checkData(o) {
             (v.surface === undefined || str(v.surface, 100)) &&
             (v.start === undefined || int(v.start, 720)) &&
             str(v.id, 40) &&
-            (!v.id || /^(en|simple|voa)-[0-9]{1,12}$/.test(v.id)),
+            (!v.id || /^(en|simple|voa|news|ai|web)-[0-9]{1,12}$/.test(v.id)),
         );
       } else if (category === 'days') {
+        // Older releases could write negative durations after a clock rollback.
+        // The word history and check-in for that day are still valid.
+        if (Number.isSafeInteger(v?.sec) && v.sec < 0) v.sec = 0;
         guard(
           date(k) &&
             (v?.bonus === undefined || int(v.bonus, v.n)) &&
             (v?.readings === undefined ||
               (Array.isArray(v.readings) &&
                 v.readings.length <= 2000 &&
-                v.readings.every((id) => typeof id === 'string' && /^(en|simple|voa)-[0-9]{1,12}$/.test(id)))) &&
+                v.readings.every((id) => typeof id === 'string' && /^(en|simple|voa|news|ai|web)-[0-9]{1,12}$/.test(id)))) &&
             (v?.spoken === undefined || int(v.spoken, v.q)) &&
             (v?.spokenOk === undefined || int(v.spokenOk, v.spoken || 0)) &&
             v &&
@@ -367,6 +400,21 @@ function checkData(o) {
         if (category === 'errors') guard(v && int(v.count) && int(v.right, 2) && num(v.last));
       }
       if (category === 'days') {
+        // Only an explicit check-in has a local time. Older activity is not a check-in.
+        guard(
+          v.checkIn === undefined ||
+            (str(v.checkIn, 5) && /^(?:[01]\d|2[0-3]):[0-5]\d$/.test(v.checkIn) && v.n + v.r > 0),
+        );
+        // Old days combined quizzes, retries and formal study in a single list.
+        // Recover only identifiable new words. Preserve all original totals and due dates.
+        const firstDayOf = key => z.cards[key] && localDay(z.cards[key].first);
+        v.newKeys ??= uniq(v.keys.filter(key => firstDayOf(key) === k)).slice(0,v.n);
+        v.reviewKeys ??= uniq(v.keys.filter(key => firstDayOf(key) < k && localDay(z.cards[key].last) === k)).slice(0,v.r);
+        const activities = new Set(v.keys);
+        guard([v.newKeys,v.reviewKeys].every(list=>Array.isArray(list) && list.every(key=>activities.has(key))));
+        v.newKeys = uniq(v.newKeys).slice(0,v.n);
+        const newSet = new Set(v.newKeys);
+        v.reviewKeys = uniq(v.reviewKeys).filter(key=>!newSet.has(key)).slice(0,v.r);
         v.spoken ??= 0;
         v.spokenOk ??= 0;
         v.readings = uniq(v.readings || []);
@@ -397,6 +445,7 @@ function checkData(o) {
   }
   guard(ids.has(p.book));
   z.recent = Array.isArray(o.recent) ? o.recent.filter(lookup).slice(0, 10) : [];
+  z.creations=checkedCreations(o.creations,lookup,date);
   return z;
 }
 async function restore() {
@@ -485,6 +534,10 @@ function exportList(keys) {
             ? ex[7].name + ' · ' + ex[7].url + ' · ' + ex[7].lic + ' ' + ex[7].licUrl
             : ex?.[2]
               ? credit(ex)
+              : ex?.[3] === 'KB' ? 'KyleBing · https://github.com/KyleBing/english-vocabulary · BSD-3-Clause'
+              : ex?.[3] === 'Course' ? '词屿 · AI 辅助编写'
+              : ex?.[3] === 'WordNet' ? 'Princeton WordNet 3.0 · ' + ex[4]
+              : ex?.[3] === 'SimpleWiki' ? 'Simple English Wikipedia · https://simple.wikipedia.org/?curid='+ex[4]+' · CC BY-SA 3.0'
               : ex?.[3] === 'Wikipedia'
                 ? 'Wikipedia 贡献者 · ' + articleURL({ id: ex[4] }) + ' · CC BY-SA 3.0'
                 : ex?.[3] === 'Wiktionary'
@@ -497,12 +550,13 @@ function exportList(keys) {
 }
 const readSoon = (k, force = false) => {
   clearTimeout(voiceTimer);
+  if(view==='study')warmStudySound(k);
   if (force || prefs().auto)
     voiceTimer = setTimeout(() => {
       if (view === 'game' && game?.mode === 7 && k === game.items[game.at]) earReplay();
       else if (view === 'game' && game?.mode === 5 && k === game.items[game.at]) oralSample(k);
       else speak(W(k));
-    }, 200);
+    }, 100);
 };
 function markError(k, bad) {
   let e = st.errors[k];
@@ -515,32 +569,44 @@ function record(k, kind, right) {
   d[kind]++;
   if (kind === 'q' && right) d.ok++;
   if (kind === 'r' && right) d.recall++;
+  if (kind === 'n' && !d.newKeys.includes(k)) d.newKeys.push(k);
+  if (kind === 'r' && !d.newKeys.includes(k) && !d.reviewKeys.includes(k)) d.reviewKeys.push(k);
   if (!d.keys.includes(k)) d.keys.push(k);
   if (!right && !d.wrong.includes(k)) d.wrong.push(k);
   d.sec += seconds;
   seconds = 0;
 }
 function tick() {
-  let t = Date.now(),
-    span = t - tickTime;
-  tickTime = t;
-  if ((view === 'study' || view === 'game') && !document.hidden && !dialog.open && t - lastInput < 90000 && span < 2500)
+  const t = Date.now(),
+    elapsed = performance.now(),
+    span = elapsed - tickTime;
+  tickTime = elapsed;
+  if (
+    (view === 'study' || view === 'game') &&
+    !document.hidden && !dialog.open &&
+    elapsed - lastInput < 90000 && span > 0 && span < 2500
+  )
     seconds += Math.round(span / 1000);
   if (view === 'game' && $('#clock') && game) $('#clock').textContent = mmss(game.seconds + seconds);
   if (view === 'study' && $('#clock') && study) $('#clock').textContent = mmss(study.seconds + seconds);
-  if (dialog.open || !st) return;
-  if (today !== localDay() && view !== 'study' && view !== 'game' && view !== 'listen') {
-    today = localDay();
+  if (!st || (dialog.open && !['checkStatus', 'date'].includes(currentPop()?.type))) return;
+  if (today !== localDay(t) && view !== 'study' && view !== 'game' && view !== 'listen') {
+    today = localDay(t);
     month = dayDate(today);
     wordOffset = 0;
+    if (currentPop()?.type === 'checkStatus') closeAll();
     render();
+    if (dialog.open) paintPop();
   }
-  if (view === 'home' && lastDue && t >= lastDue) {
+  if (['home', 'stats', 'result'].includes(view) && lastDue && t >= lastDue) {
+    lastDue = 0;
     render();
+    if (dialog.open) paintPop();
     toast('有单词到复习时间了。');
   }
 }
 function indexWords() {
+  resetCoursePhrases();
   radioExamples = null;
   searchKeys = uniq([...Object.keys(st.extra), ...Object.keys(DB)]);
   bookIndex = map0();
@@ -580,8 +646,18 @@ async function boot() {
   usageExamples = map0(lex.usage.examples);
   usageRecordings = map0(lex.usage.recordings);
   rootDB = lex.morph;
+  for (const [key, sense] of Object.entries(rootDB.courseSenses || {})) {
+    const row = DB[key.slice(key.indexOf('/') + 1)].slice();
+    row[3] = sense.zh;
+    row[5] = sense.examples[0];
+    if (sense.display) row[0] = sense.display;
+    if (sense.ipa) [row[1],row[2]] = sense.ipa;
+    sense.row = row;
+  }
   world = lex.world;
   for (const index of Object.values(rootDB)) if (!Array.isArray(index)) Object.setPrototypeOf(index, null);
+  if(desk)desk.addEventListener('message',receiveService);
+  aiService.prepare();
   st = await restore();
   if (!st.stamp && !bootWarning) save();
   indexWords();
@@ -605,6 +681,8 @@ async function boot() {
   matchMedia('(prefers-color-scheme:dark)').addEventListener('change', theme);
   setInterval(tick, 1000);
   window.addEventListener('pagehide', () => {
+    dropStudySound();
+    for(const o of overlay)leaveCreation(o);
     if (st && seconds && activeDay(dayStats())) {
       dayEdit().sec += seconds;
       seconds = 0;

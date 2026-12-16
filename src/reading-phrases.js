@@ -7,6 +7,7 @@ function phraseBetween(r, start, end) {
   const a = r.words[from],
     b = r.words[to];
   if (!a || !b || from === to || to - from >= 8 || a.group !== b.group) return null;
+  if (a.expression?.from===from && a.expression.to===to) return a.expression;
   const surface = a.sentence.slice(a.start, b.end);
   const k = readingSpelling(surface).replace(/[‐‑]/g, '-');
   if (!wordValid(k) || /[.](?![a-z]\.)/.test(k) || /[,;!?/]/.test(surface)) return null;
@@ -14,6 +15,8 @@ function phraseBetween(r, start, end) {
 }
 function phraseSuggestion(r) {
   if (r.range || r.anchored || r.finger < 0) return null;
+  const found = r.words[r.finger]?.expression;
+  if (found && available(found.k)) return found;
   for (let width = 6; width >= 2; width--) {
     for (let i = r.finger - width + 1; i <= r.finger; i++) {
       let pair = phraseBetween(r, i, i + width - 1);
@@ -29,7 +32,7 @@ function phraseRibbon(r) {
   if (r.anchored)
     return `<div class="rangeTools rangeActive"><b>再点同一句中的另一个词</b>${btn('phraseBack', '', '取消', 'textlink')}<small>选取连续的 2 至 8 个词，保留原句。</small></div>`;
   const hint = phraseSuggestion(r);
-  return `<div class="rangeTools">${btn('phraseStart', '', I('TextSelect', 15) + '选词组', 'textlink')}${hint ? btn('phrasePick', hint.from + ',' + hint.to, I('Link2', 14) + esc(hint.surface), 'rangeHint', '查询词组 ' + hint.surface) : ''}</div>`;
+  return `<div class="rangeTools">${btn('phraseStart', '', I('TextSelect', 15) + '选词组', 'textlink')}${hint ? btn('phrasePick', hint.from + ',' + hint.to, I('Link2', 14) + esc(hint.surface), 'rangeHint', '查询词组 ' + hint.surface + (hint.k===normalize(hint.surface)?'':' · '+hint.k)) : ''}</div>`;
 }
 function markPhrase(r, range) {
   if (!range) return;

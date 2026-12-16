@@ -5,14 +5,15 @@ let streamState = null,
   spokenPart = null,
   limitTimer = 0;
 function listenSetup(list = null, withSentence = false) {
-  let choice = list ? 'selected' : activePool(dayStats().keys).length ? 'today' : 'book';
+  let choice = list ? 'selected' : activePool(dayStats().newKeys).length ? 'today' : activePool(dayStats().reviewKeys).length ? 'reviewed' : 'book';
   pop('listenSetup', '', { list, choice, withSentence });
 }
 function listeningForm(o) {
   const choices = [
     ...(o.list ? [['selected', '当前列表']] : []),
     ['book', '当前词书 · ' + esc(book().title)],
-    ['today', '今日所学'],
+    ['today', '今日新学'],
+    ['reviewed','今日复习'],
     ['clips', '阅读生词'],
     ['pins', '首选例句'],
     ['learned', '全部已学'],

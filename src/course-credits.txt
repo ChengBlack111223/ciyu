@@ -1,0 +1,136 @@
+2.4 新增词书与资料来源
+
+词屿按学习场景汇集公开词汇资料，对拼写、大小写、词形、排序和歧义作了整理。词目会合并同形词或不同词性的重复项，也会增补常见用法。词书页显示整理后的实际卡片数。同一张卡可属于多本书，复习记录共享。考试与级别只用于选书参考，覆盖范围不等同于任何机构的完整考纲。各机构、作者与项目均未参与词屿的评分或推荐。
+
+大学考试与留学
+英语专业四级、英语专业八级、SAT、GMAT 参考 KyleBing / english-vocabulary 的词表、部分释义和配对例句。部分词形和标点做了整理。带 KB 标记的例句在详情中附出处。BSD 3-Clause 许可原文见本节末尾。
+https://github.com/KyleBing/english-vocabulary
+
+分级词汇
+B1、B2 参考 The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from http://www.cefr-j.org/download.html on 1/20/2020. Copyright Tono Laboratory at TUFS. C1、C2 参考 Octanove Vocabulary Profile for C1/C2 v1.0。经 Open Language Profiles 取得，选取层级、拆分可选形式、调整拼写并按同一拼写合并。Octanove 对应的分级数据改编按 CC BY-SA 4.0 共享。CEFR-J 和 Open Language Profiles 不对资料中的误差或使用结果负责。
+https://github.com/openlanguageprofiles/olp-en-cefrj
+https://creativecommons.org/licenses/by-sa/4.0/
+
+牛津进阶词汇
+分级与选词参考 Oxford University Press 的 The Oxford 5000 by CEFR level 中 B2、C1 进阶部分。词屿自行匹配释义与示例，同形不同词性合并。此书为学习索引，不含原版 PDF 或牛津词典的成套释义。Oxford 等名称和标志归各权利人所有。
+https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000
+
+学术英语、医疗英语、运动英语
+New Academic Word List 1.2 (NAWL) — C. Browne, B. Culligan, J. Phillips
+https://www.newgeneralservicelist.com/new-academic-word-list
+Medical Oral English List (MOEL) — R. Chartrand & R. Dilenschneider
+https://www.newgeneralservicelist.com/medical-oral-english-list
+Fitness English List (FEL) — C. Browne & B. Culligan
+https://www.newgeneralservicelist.com/fitness-english-list
+上述三份词表及其在词屿中的相应改编数据按 CC BY-SA 4.0 共享。整理包括统一拼写、拆分部分词组和缩写、调整顺序、补充词目及中文学习提示。查看许可和原作者授予的权利。
+https://creativecommons.org/licenses/by-sa/4.0/
+医疗英语的缩写另参考美国国家医学图书馆 MedlinePlus 的常用缩写表。医疗与运动场景供语言学习使用，例句不提供诊疗意见。
+https://medlineplus.gov/appendixb.html
+
+高频短语动词与学术写作搭配
+高频短语动词的选词参考 Mélodie Garnier & Norbert Schmitt (2015), The PHaVE List: A pedagogical list of phrasal verbs and their most frequent meaning senses. Language Teaching Research. 重点语义、中文用法说明和配对练习重新编写。
+https://doi.org/10.1177/1362168814559798
+写作搭配参考 Pearson / University of Auckland, Academic Collocation List (ACL)。另对照 EAPFoundation 的频率排序。统一了部分词组写法，补正转录遗漏，按学习场景和频率重新安排。练习例句、词形和释义另行整理。原始研究及名单可在作者和发布方页面查阅。
+https://www.pearsonpte.com/content/dam/ELL/pte/pearsonpte/pdfs/the-academic-collocation-list.pdf
+https://www.eapfoundation.com/vocab/academic/acl/frequency/
+
+人工智能与程序开发
+机器学习术语的选词及部分中英文术语参考 Google for Developers, Machine Learning Glossary。词屿选取、整理并补充了部分缩写和常用表达。Google Developers 网站文字适用 CC BY 4.0，页面另有说明的除外。
+https://developers.google.com/machine-learning/glossary
+https://developers.google.com/machine-learning/glossary?hl=zh-cn
+https://creativecommons.org/licenses/by/4.0/
+程序员英语参考 Wei Xia, most-frequent-technology-english-words，并增补了代码开发、数据类型、协同评审等词汇。MIT 许可原文附后。
+https://github.com/Wei-Xia/most-frequent-technology-english-words
+
+补充的例句、语音与词形
+除上述材料外，新增内容沿用 ECDICT、ipa-dict、CMUdict、Tatoeba、Wiktionary、Wikipedia 等来源及其相应条款。外部例句可从单词详情查看具体出处。Princeton WordNet 3.0 例句沿用其原始许可，文本附后。词形与读音预处理另用到 LemmInflect、inflect、eSpeak NG。整理工具无需随应用运行。
+https://wordnet.princeton.edu/license-and-commercial-use
+https://github.com/bjascob/LemmInflect
+https://github.com/jaraco/inflect
+https://github.com/espeak-ng/espeak-ng
+
+部分英文例句和中译使用 Qwen3.5-9B 在构建前辅助起草，经过自动检查及人工整理。应用会标注辅助例句和补译。释义、翻译、音标和选例仍可能出错。词库不含此语言模型，打开词书不需要配置 AI 服务。
+https://huggingface.co/Qwen/Qwen3.5-9B
+
+BSD 3-Clause License
+
+Copyright (c) 2022-2026, KyleBing
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+MIT License
+
+Copyright (c) 2019 Wei Xia
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+WordNet Release 3.0
+
+This software and database is being provided to you, the LICENSEE, by  
+Princeton University under the following license.  By obtaining, using  
+and/or copying this software and database, you agree that you have  
+read, understood, and will comply with these terms and conditions.:  
+  
+Permission to use, copy, modify and distribute this software and  
+database and its documentation for any purpose and without fee or  
+royalty is hereby granted, provided that you agree to comply with  
+the following copyright notice and statements, including the disclaimer,  
+and that the same appear on ALL copies of the software, database and  
+documentation, including modifications that you make for internal  
+use or for distribution.  
+  
+WordNet 3.0 Copyright 2006 by Princeton University.  All rights reserved.  
+  
+THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON  
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR  
+IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON  
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-  
+ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE  
+OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT  
+INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR  
+OTHER RIGHTS.  
+  
+The name of Princeton University or Princeton may not be used in  
+advertising or publicity pertaining to distribution of the software  
+and/or database.  Title to copyright in this software, database and  
+any associated documentation shall at all times remain with  
+Princeton University and LICENSEE agrees to preserve same.

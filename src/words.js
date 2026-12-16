@@ -103,14 +103,14 @@ function morphology(k, full = false) {
       (!hint
         ? `<div class="relatedShort">${assoc
             .slice(0, 3)
-            .map((w) => btn('detail', w, esc(W(w)), 'textlink'))
+            .map((w) => btn('detail', w, relativeLabel(w), 'textlink'))
             .join('')}</div>`
         : '')
     }</div>${hint ? `<p>${esc(hint)}</p>` : ''}</section>`;
   return `<section class="morphBox fullMorph"><div class="apart"><h4>${art(14)}词根词缀与助记</h4><div class="familyLinks">${btn('familyHome', '', '词素索引', 'textlink')}${canQuery(k) ? external('https://en.wiktionary.org/wiki/' + encodeURIComponent(k) + '#English', '查词源') : ''}</div></div>${parts}
  ${hint ? `<p>${esc(hint)}</p>` : parts ? '<small>以常见词素或词基展示，组合时拼写与含义可能变化。</small>' : rootDB.origins[k] ? '' : '<p>这个词暂未收录可靠的拆分。可以结合例句和词形整体记忆。</p>'}
  ${rootDB.wikiParts?.includes(k) ? '<small>词素取自 Wiktionary 贡献者 · CC BY-SA 4.0，中文释义经整理。</small>' : ''}
- ${assoc.length ? `<div class="relatives"><small>关联词</small>${assoc.map((w) => btn('detail', w, esc(W(w)), 'wordPill', brief(w))).join('')}</div>` : ''}${wordOrigins(k)}</section>`;
+ ${assoc.length ? `<div class="relatives"><small>关联词</small>${assoc.map((w) => btn('detail', w, relativeLabel(w), 'wordPill', brief(w))).join('')}</div>` : ''}${wordOrigins(k)}</section>`;
 }
 function extractedSentence(k) {
   let clip = st.clips[k];
@@ -131,6 +131,7 @@ function extractedSentence(k) {
 function examplesFor(k) {
   const r = data(k),
     main = r?.[5],
+    topical = courseSense(k)?.examples || [],
     more = usageExamples[k] || [],
     memo = extractedSentence(k);
   const recorded = more.find((e) => e[1] && linkedRecording(e));
@@ -138,6 +139,7 @@ function examplesFor(k) {
   const variants = heteronyms(k).map((row, index) => contrastExample(k, { row, index }));
   const list = [
     memo,
+    ...topical,
     match,
     main,
     recorded,
@@ -160,6 +162,8 @@ const pickListeningExample = (k) => {
   return (
     pinnedExample(k, list) ||
     list.find((e) => e[7]?.kind === 'read' && !e[7]?.offer) ||
+    courseSense(k)?.examples[0] ||
+    (rootDB.specialized?.[k] && data(k)?.[5]) ||
     contrastExample(k) ||
     list.find((e) => linkedRecording(e) && e[1]) ||
     list.find(airExcerpt) ||
@@ -177,7 +181,10 @@ function exampleSource(ex, k) {
   const rec = linkedRecording(ex),
     meta = ex?.[7];
   let text = '';
-  if (meta?.kind === 'read' && meta.id?.startsWith('voa-'))
+  if (meta?.kind==='read' && meta.id?.startsWith('ai-')) text='AI 创作 · '+esc(meta.title)+' · 阅读摘句';
+  else if(meta?.kind==='read' && meta.id?.startsWith('web-'))text='智能搜文 · '+(articleURL(meta)?external(articleURL(meta),meta.title):esc(meta.title))+' · 阅读摘句';
+  else if(meta?.kind==='read' && meta.id?.startsWith('news-'))text='时事新闻 · '+(articleURL(meta)?external(articleURL(meta),meta.title):esc(meta.title))+' · 阅读摘句';
+  else if (meta?.kind === 'read' && meta.id?.startsWith('voa-'))
     text = external(articleURL(meta), meta.title) + ' · VOA Learning English · 主持人原声选段';
   else if (meta?.kind === 'read')
     text =
@@ -186,6 +193,10 @@ function exampleSource(ex, k) {
       external('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0') +
       ' · 阅读摘句';
   else if (meta?.kind === 'web') text = external(meta.url, meta.name) + ' · ' + external(meta.licUrl, meta.lic);
+  else if (ex?.[3] === 'KB') text = external('https://github.com/KyleBing/english-vocabulary','KyleBing · 英语词汇') + ' · BSD 3-Clause · ' + (['专八','专四','SAT','GMAT'][ex[4]] || '考试词汇') + '例句';
+  else if (ex?.[3] === 'WordNet') text = external('https://wordnet.princeton.edu/license-and-commercial-use','Princeton WordNet 3.0') + ' · ' + esc(ex[4]) + ' · 大小写和标点经整理';
+  else if (ex?.[3] === 'Course') text = '词屿 · 词书配套例句，AI 辅助编写';
+  else if (ex?.[3] === 'SimpleWiki') text = external('https://simple.wikipedia.org/wiki/?curid='+encodeURIComponent(ex[4]),ex[5]) + ' · Simple English Wikipedia 贡献者 · Wikimedia 2023-11-01 · ' + external('https://creativecommons.org/licenses/by-sa/3.0/', 'CC BY-SA 3.0');
   else if (ex?.[3] === 'Wikipedia')
     text =
       external(articleURL({ id: ex[4] }), ex[5]) +
@@ -198,6 +209,7 @@ function exampleSource(ex, k) {
       external('https://creativecommons.org/licenses/by-sa/4.0/', 'CC BY-SA 4.0');
   else if (ex?.[2]) text = esc(credit(ex)) + (ex[1] && !ex[4] ? ' · 中文由词屿补译' : '');
   else text = st.extra[k]?.[5] === ex ? '自建词书例句' : '词屿编写';
+  if (ex?.[7]?.assisted) text += ' · 中文由 AI 辅助翻译';
   if (rec)
     text +=
       '　录音 ' +
@@ -247,14 +259,25 @@ function sentenceCard(k, index = 0, detail = false) {
  ${detail ? `<div class="exFooter"><details class="source"><summary>出处与许可</summary>${exampleSource(ex, k)}</details>${airSourceButton(air)}${(original || air) && prefs().audio !== 'device' ? exButton(prefs().humanFirst ? 'synthEx' : 'humanEx', k, index, I('Headphones', 14) + (prefs().humanFirst ? '听合成版' : '听真人版'), 'textlink') : ''}</div>` : air ? `<small class="exby">VOA Learning English · ${esc(air.a.title)}</small>` : original ? `<small class="exby">Tatoeba · ${esc(original[1])} · ${esc(original[2])}</small>` : ''}
  </article>`;
 }
+// When usage and the visible example point to the very same sentence,
+// keep one player, its source and any separate usage guidance.
+function sampleContents(k, index, full) {
+  const item = sentenceCard(k, index);
+  if (!full) return item;
+  const ex = examplesFor(k)[index], note = wordUsage(k);
+  if (!note.ex || !ex || note.ex[0] !== ex[0]) return usePanel(k, note) + item;
+  const tip = note.zh && note.zh !== ex[1] && note.zh !== brief(k) ? '<p>'+esc(note.zh)+'</p>' : '';
+  const heading = note.kind === '词书语境' ? '用法 · 词书语境' : '用法 · 语境';
+  return `<section class="usePanel jointExample"><h4>${I('NotebookPen',16)}${heading}</h4>${tip}${item}<details class="source"><summary>出处与许可</summary>${exampleSource(ex,k)}</details></section>`;
+}
 function sampleBox(k, full) {
   const all = examplesFor(k);
   if (!all.length)
-    return `<div class="noExamples">${btn('allEx', k, I('Globe2', 16) + '在线寻找例句', 'textlink')}</div>`;
+    return `${full ? usePanel(k) : ''}<div class="noExamples">${btn('allEx', k, I('Globe2', 16) + '在线寻找例句', 'textlink')}</div>`;
   let index = 0;
   const pin = pinnedExample(k, all);
   if (pin) index = all.indexOf(pin);
-  else if (!st.clips[k]?.text && !preferredSense(k) && all.length > 1 && !st.extra[k]) {
+  else if (!st.clips[k]?.text && !preferredSense(k) && !courseSense(k) && !rootDB.specialized?.[k] && all.length > 1 && !st.extra[k]) {
     let recorded = all.findIndex((e) => linkedRecording(e) && e[1]);
     if (recorded < 0) recorded = all.findIndex(airExcerpt);
     if (recorded < 0 && !all[0][1]) recorded = all.findIndex(linkedRecording);
@@ -266,7 +289,7 @@ function sampleBox(k, full) {
     )
       index = recorded;
   }
-  return `<div class="sampleBox">${sentenceCard(k, index)}</div>`;
+  return `<div class="sampleBox${full?' fullSample':''}">${sampleContents(k, index, full)}</div>`;
 }
 function sentenceList(k) {
   const list = examplesFor(k);
@@ -385,7 +408,7 @@ async function loadExamples(k, el) {
     el.disabled = got;
   }
 }
-function saveClip(k, article = null, sentence = '', surface = '', start) {
+function saveClip(k, article = null, sentence = '', surface = '', start, deferSave = false) {
   if (!available(k) || pendingClip(k)) return;
   const before = st.clips[k]?.id;
   keepDiscovery(article);
@@ -400,5 +423,5 @@ function saveClip(k, article = null, sentence = '', surface = '', start) {
     done: false,
   };
   if (before && before !== article?.id) forgetUnusedReading(before);
-  save();
+  if(!deferSave)save();
 }

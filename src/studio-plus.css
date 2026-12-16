@@ -1,0 +1,792 @@
+/* Reading and writing tools. */
+/* A quiet row of language tools above the illustrated activities. */
+.labSkills {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 16px;
+  margin-bottom: 20px;
+}
+.labSkill {
+  text-align: left;
+  justify-content: flex-start;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  padding: 20px 16px;
+  gap: 12px;
+  border-radius: 19px;
+  box-shadow: var(--shadow);
+  min-width: 0;
+}
+.labSkill i {
+  width: 43px;
+  height: 43px;
+  flex: none;
+  display: grid;
+  place-items: center;
+  color: var(--deep);
+  background: var(--pale);
+  border-radius: 14px;
+}
+.labSkill:nth-child(2) i {
+  background: color-mix(in srgb, #5c84e5 12%, var(--paper));
+  color: color-mix(in srgb, #5082e9 76%, var(--ink));
+}
+.labSkill:nth-child(3) i {
+  background: color-mix(in srgb, var(--amber) 10%, var(--paper));
+  color: var(--amber);
+}
+.labSkill b {
+  font-size: 17px;
+  font-weight: 650;
+  display: block;
+}
+.labSkill small {
+  display: block;
+  font-size: 13px;
+  line-height: 1.55;
+  color: var(--muted);
+  margin-top: 4px;
+}
+.labSkill > svg {
+  margin-left: auto;
+  color: var(--muted);
+  flex: none;
+}
+.labSkill:hover {
+  border-color: color-mix(in srgb, var(--green) 52%, var(--line));
+  transform: translateY(-2px);
+}
+.readingHead .shuffleFeed {
+  border-radius: 10px;
+  background: var(--pale);
+  color: var(--deep);
+  padding: 5px 9px;
+  font-size: 13px;
+  white-space: nowrap;
+  gap: 5px;
+}
+.readingHead .shuffleFeed:hover {
+  background: var(--green);
+  color: var(--paper);
+}
+.readingHead .toSmartSearch {
+  color: var(--deep);
+  font-weight: 600;
+}
+.readingHead > .row:first-child {
+  flex: none;
+}
+.readingHead .readTools {
+  justify-content: flex-end;
+}
+.coachArea {
+  margin-top: 18px;
+}
+.coachArea .genActions {
+  margin-top: 16px;
+}
+#talkDraft {
+  font-size: 17px;
+  min-height: 110px;
+  padding: 13px 15px;
+  margin-top: 10px;
+}
+#talkPanel .draftLabel {
+  gap: 6px;
+  flex-wrap: wrap;
+}
+#talkStats {
+  font-size: 12px;
+  font-weight: 450;
+}
+.oralOpt {
+  color: var(--muted);
+  margin: 0 0 16px;
+  font-size: 13px;
+}
+.markHead strong {
+  font-size: 36px;
+  color: var(--deep);
+  line-height: 1;
+}
+.markHead small {
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 500;
+}
+.markHead b,
+.coachExample > .apart b {
+  font-size: 18px;
+}
+.markHead div small {
+  display: block;
+  margin-top: 4px;
+}
+.coachBusy {
+  padding: 10px 0;
+  color: var(--deep);
+  font-size: 14px;
+}
+.coachBusy span,
+.mineHeader b,
+.seekMeta,
+.seekLoading,
+.seekWhy {
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+.feedbackBox,
+.coachExample {
+  margin-top: 18px;
+  border: 1px solid var(--line);
+  border-radius: 18px;
+  padding: 18px 20px;
+  scroll-margin-top: 14px;
+  line-height: 1.7;
+}
+.feedbackBox {
+  background: linear-gradient(164deg, color-mix(in srgb, var(--pale) 56%, var(--paper)) 0%, var(--paper) 180px);
+}
+.feedbackBox p,
+.coachExample p {
+  margin: 0;
+  white-space: pre-line;
+}
+.feedbackBox h4 {
+  font-size: 15px;
+  margin: 18px 0 4px;
+  color: var(--deep);
+}
+.feedbackBox > p {
+  font-size: 14px;
+}
+.markBars {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px 18px;
+  margin: 18px 0;
+}
+.markBars > div {
+  font-size: 13px;
+  color: var(--muted);
+}
+.markBars b {
+  float: right;
+  color: var(--ink);
+}
+.markBars small {
+  font-weight: 400;
+  color: var(--muted);
+}
+.markBars meter {
+  width: 100%;
+  display: block;
+  height: 8px;
+  margin-top: 4px;
+}
+.markBars meter::-webkit-meter-bar {
+  border: none;
+  background: var(--line);
+  height: 5px;
+}
+.markBars meter::-webkit-meter-optimum-value {
+  background: var(--green);
+  border-radius: 6px;
+}
+.markEdit,
+.markUse {
+  margin-top: 9px;
+  border-radius: 11px;
+  padding: 12px 14px;
+  background: var(--soft);
+}
+.markEdit p,
+.markUse p {
+  font-size: 16px;
+}
+.markEdit p:first-child {
+  color: var(--muted);
+}
+.markEdit p span {
+  font-size: 12px;
+  font-weight: 600;
+  display: inline-block;
+  min-width: 35px;
+  color: var(--deep);
+}
+.markEdit p:first-child span {
+  color: var(--muted);
+}
+.markEdit small {
+  display: block;
+  margin-top: 6px;
+  font-size: 13px;
+}
+.markUse span {
+  font-size: 13px;
+}
+.markUse button {
+  margin-right: 8px;
+}
+.markUse p {
+  margin-top: 6px;
+}
+.coachExample p {
+  line-height: 1.8;
+  font-size: 17px;
+}
+.oldDraft {
+  font-size: 13px;
+  margin-top: 12px;
+  color: var(--amber);
+}
+.oldDraft p {
+  color: var(--muted);
+  margin-top: 5px;
+}
+.miner .apart {
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.miner .mineHeader {
+  padding: 14px 18px;
+  background: var(--soft);
+  border-radius: 15px;
+  margin: 0 0 16px;
+}
+.mineHeader p,
+.miner .hint,
+.seeker .hint {
+  font-size: 13px;
+  color: var(--muted);
+  margin: 6px 0 0;
+  line-height: 1.65;
+}
+.mineHeader b {
+  color: var(--deep);
+  font-size: 16px;
+}
+.mineHeader label {
+  font-size: 14px;
+  margin: 0;
+}
+.miner textarea#article {
+  padding: 15px;
+  min-height: 160px;
+  height: clamp(150px, 23vh, 245px);
+  font-size: 17px;
+  margin: 0;
+}
+.mineActions {
+  margin: 10px 0;
+}
+.miner .readerwords {
+  max-height: clamp(230px, 42vh, 465px);
+  padding-right: 5px;
+}
+.mineItem {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+}
+.mineItem .row {
+  gap: 7px;
+}
+.mineItem b {
+  font-size: 17px;
+}
+.mineItem .mineNote,
+.mineItem details {
+  margin-left: 30px;
+}
+.mineNote {
+  font-size: 13px;
+  color: var(--muted);
+  line-height: 1.6;
+  margin-top: 1px;
+}
+.mineNote span {
+  color: var(--deep);
+  margin-right: 10px;
+  font-weight: 600;
+}
+.mineItem summary,
+.oldDraft summary {
+  cursor: pointer;
+}
+.mineItem summary {
+  color: var(--muted);
+  font-size: 12px;
+  margin: 6px 0 0;
+  width: fit-content;
+}
+.mineItem p {
+  font-size: 15px;
+  line-height: 1.6;
+  margin: 5px 0 0;
+}
+.mineItem mark {
+  background: var(--pale);
+  color: var(--deep);
+  font-weight: 650;
+}
+.mineFooter .actions {
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.seekForm .netSearch {
+  margin: 0;
+}
+.seeker .hint {
+  margin: 6px 0;
+  line-height: 1.65;
+}
+.seekTopics,
+.seekFilters > div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.seekTopics {
+  margin: 12px 0 17px;
+}
+.seekTopics button,
+.seekFilters button {
+  padding: 5px 12px;
+  background: var(--soft);
+  border: 1px solid transparent;
+  border-radius: 20px;
+  font-size: 13px;
+  color: var(--muted);
+  font-weight: 500;
+}
+.seekTopics button:hover,
+.seekFilters button:hover,
+.seekTopics button.selected,
+.seekFilters button.selected {
+  background: var(--pale);
+  color: var(--deep);
+  border-color: color-mix(in srgb, var(--green) 28%, var(--pale));
+}
+.seekProfile {
+  border-top: 1px solid var(--line);
+  padding-top: 15px;
+  gap: 12px;
+}
+.seekProfile select {
+  padding: 6px 9px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  font-size: 14px;
+  background: var(--paper);
+  min-width: 0;
+  max-width: 75%;
+}
+.seekProfile .textlink {
+  white-space: nowrap;
+  flex: none;
+  font-size: 13px;
+}
+.seekIndex {
+  font-size: 13px;
+  margin: 8px 0;
+}
+.seekWelcome {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 18px;
+  border-radius: 17px;
+  background: var(--soft);
+  padding: 26px 24px;
+  margin-top: 20px;
+}
+.seekWelcome .spot {
+  width: 90px;
+  flex: none;
+}
+.seekWelcome b {
+  font-size: 17px;
+}
+.seekWelcome p {
+  font-size: 14px;
+  max-width: 420px;
+  line-height: 1.65;
+  color: var(--muted);
+  margin: 6px 0 0;
+}
+.seekLoading {
+  min-height: 175px;
+  justify-content: center;
+  gap: 15px;
+  flex-wrap: wrap;
+  color: var(--deep);
+  font-size: 14px;
+}
+.seekFilters {
+  margin: 20px 0 12px;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+.seekFilters strong {
+  font-size: 15px;
+}
+.seekFilters button {
+  padding: 4px 10px;
+}
+.seekList {
+  display: grid;
+  gap: 12px;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+.seekCard {
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 16px;
+  padding: 15px 16px;
+  display: flex;
+  min-width: 0;
+  flex-direction: column;
+  transition: border-color 0.2s;
+}
+.seekCard:focus-within,
+.seekCard:hover {
+  border-color: color-mix(in srgb, var(--green) 50%, var(--line));
+}
+.seekMeta {
+  gap: 9px;
+  color: var(--muted);
+  font-size: 12px;
+  flex-wrap: wrap;
+}
+.seekMeta b {
+  background: var(--pale);
+  color: var(--deep);
+  font-size: 13px;
+  padding: 3px 9px;
+  border-radius: 8px;
+}
+.seekCard .articlePin {
+  height: 30px;
+  width: 30px;
+  position: static;
+  flex: none;
+}
+.seekTitle {
+  display: block;
+  text-align: left;
+  font:
+    600 19px/1.38 Lora,
+    Georgia,
+    serif;
+  margin: 12px 0 8px;
+  overflow-wrap: anywhere;
+}
+.seekExcerpt {
+  font-size: 15px;
+  line-height: 1.62;
+  color: var(--muted);
+  margin: 0 0 15px;
+  display: -webkit-box;
+  -webkit-line-clamp: 3;
+  -webkit-box-orient: vertical;
+  overflow: hidden;
+}
+.seekWhy {
+  margin: auto 0 0;
+  font-size: 13px;
+  line-height: 1.65;
+  background: var(--soft);
+  border-radius: 10px;
+  padding: 9px 11px;
+  align-items: flex-start;
+}
+.seekWhy svg {
+  margin-top: 3px;
+  color: var(--deep);
+  flex: none;
+}
+.seekSource {
+  gap: 8px;
+  padding-top: 13px;
+}
+.seekSource > div {
+  font-size: 12px;
+  min-width: 0;
+}
+.seekSource small {
+  display: block;
+  color: var(--muted);
+  margin-top: 3px;
+  font-size: 12px;
+}
+.seekSource .link {
+  font-size: 13px;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.seekSource .ext {
+  font-size: 13px;
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+@media (max-width: 1240px) {
+  .labSkills {
+    gap: 12px;
+  }
+  .labSkill {
+    padding: 15px 12px;
+    gap: 10px;
+  }
+  .labSkill > svg {
+    display: none;
+  }
+  .labSkill small {
+    font-size: 12px;
+  }
+  .readingHead .row.readTools {
+    gap: 6px 10px;
+  }
+}
+@media (max-width: 1080px) {
+  .readingHead {
+    flex-wrap: wrap;
+  }
+  .readingHead .row.readTools {
+    gap: 6px 15px;
+    justify-content: flex-start;
+    margin: 0;
+  }
+}
+@media (max-width: 880px) {
+  .labSkills {
+    grid-template-columns: 1fr;
+    margin-bottom: 14px;
+    gap: 9px;
+  }
+  .labSkill {
+    border-radius: 15px;
+    padding: 12px 14px;
+    gap: 12px;
+  }
+  .labSkill > svg {
+    display: block;
+  }
+  .labSkill small {
+    font-size: 13px;
+    margin-top: 2px;
+  }
+  .labSkill i {
+    width: 40px;
+    height: 40px;
+  }
+  .labSkill b {
+    font-size: 16px;
+  }
+}
+@media (max-width: 700px) {
+  .seekList {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .readingHead .row.readTools {
+    gap: 2px 11px;
+  }
+  .miner .mineHeader {
+    padding: 12px 14px;
+  }
+  .mineFooter .actions {
+    width: 100%;
+  }
+  .seekTopics {
+    gap: 5px;
+    margin-top: 10px;
+  }
+  .seekTopics button {
+    padding: 5px 9px;
+  }
+  .seekWelcome {
+    padding: 20px 15px;
+    gap: 13px;
+  }
+  .seekWelcome .spot {
+    width: 65px;
+  }
+  .markBars {
+    gap: 10px 13px;
+  }
+}
+@media (max-width: 520px) {
+  .readingHead > .row:first-child {
+    width: 100%;
+  }
+  .shuffleFeed {
+    margin-left: auto;
+  }
+  .seeker .netSearch {
+    gap: 7px;
+  }
+  .seeker .netSearch button {
+    padding: 0 12px;
+  }
+  .seeker .netSearch button svg {
+    display: none;
+  }
+  .seekProfile {
+    gap: 7px;
+  }
+  .seekProfile select {
+    font-size: 13px;
+    flex: 1;
+  }
+  .seekProfile button svg {
+    display: none;
+  }
+  .seekWelcome .spot {
+    width: 58px;
+  }
+  .seekWelcome {
+    padding: 15px 12px;
+  }
+  .seekWelcome p {
+    font-size: 13px;
+  }
+  .seekWelcome b {
+    font-size: 15px;
+  }
+  .seekTitle {
+    font-size: 18px;
+  }
+  .seekCard {
+    padding: 13px;
+  }
+  .mineActions button,
+  .mineFooter button,
+  .coachArea .genActions button {
+    font-size: 13px;
+    padding: 9px;
+    gap: 5px;
+    min-height: 39px;
+  }
+  .mineFooter .actions {
+    gap: 6px;
+  }
+  .mineFooter .actions button {
+    flex: 1;
+    white-space: nowrap;
+  }
+  .mineItem label,
+  .mineItem .row {
+    gap: 7px;
+  }
+  .mineItem .tag {
+    display: none;
+  }
+  .mineItem b {
+    font-size: 15px;
+  }
+  .mineItem .secondary {
+    font-size: 13px;
+  }
+  .mineItem .mineNote,
+  .mineItem details {
+    margin-left: 23px;
+  }
+  .mineActions .row {
+    gap: 7px;
+  }
+  .mineActions .textlink {
+    padding: 0;
+  }
+  .feedbackBox,
+  .coachExample {
+    padding: 14px;
+  }
+  .markEdit,
+  .markUse {
+    padding: 10px;
+  }
+  .markBars > div {
+    font-size: 12px;
+  }
+  .markEdit p,
+  .markUse p,
+  .coachExample p {
+    font-size: 15px;
+  }
+  .oralOpt {
+    align-items: flex-start;
+  }
+  .oralOpt input {
+    flex: none;
+  }
+}
+@media (max-width: 370px) {
+  .mineFooter .actions button:last-child {
+    flex-basis: 100%;
+  }
+  .mineActions .primary,
+  .mineActions > .outline {
+    width: 100%;
+  }
+  .markBars {
+    grid-template-columns: 1fr;
+  }
+  .coachArea .genActions button svg,
+  .seekWelcome .spot {
+    display: none;
+  }
+  .labSkill {
+    padding: 10px 12px;
+  }
+}
+
+.miner:has(.mineItem) textarea#article:not(:focus) {
+  min-height: 82px;
+  height: 96px;
+}
+.miner #pickedFooter:has(.mineFooter) {
+  border-top: 1px solid var(--line);
+  padding: 10px 0;
+  bottom: -2px;
+  z-index: 2;
+}
+.miner .mineFooter {
+  margin: 0;
+}
+.mineAttribution {
+  color: var(--deep);
+  font-weight: 550;
+  font-size: 14px;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.mineAttribution svg {
+  flex: none;
+}
+.readInlineActions .mineHere {
+  color: var(--deep);
+  font-weight: 550;
+  min-height: 28px;
+  font-size: 13px;
+}
+.coachArea #coachResult,
+.coachArea #coachModel {
+  scroll-margin-top: 86px;
+}
+.readInlineActions button {
+  max-width: 100%;
+}
+
+@media (max-width: 570px) {
+  .librarySearch.netSearch:has([data-act='discoverOpen']) {
+    flex-wrap: wrap;
+  }
+  .librarySearch.netSearch:has([data-act='discoverOpen']) .filter {
+    flex-basis: 100%;
+  }
+  .librarySearch.netSearch:has([data-act='discoverOpen']) button {
+    flex: 1;
+  }
+}

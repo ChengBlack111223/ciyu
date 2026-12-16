@@ -1,0 +1,355 @@
+/* Course library */
+.cover.plum {
+  --c1: #a05f89;
+  --c2: #6b365f;
+}
+.cover.mulberry {
+  --c1: #96506e;
+  --c2: #5a234a;
+}
+.cover.copper {
+  --c1: #db8151;
+  --c2: #a04736;
+}
+.cover.celadon {
+  --c1: #39a892;
+  --c2: #096860;
+}
+.cover.lagoon {
+  --c1: #3b9db3;
+  --c2: #185d78;
+}
+.cover.dusk {
+  --c1: #597ebe;
+  --c2: #363b78;
+}
+.cover.iris {
+  --c1: #8572c2;
+  --c2: #4b3584;
+}
+.cover.denim {
+  --c1: #427695;
+  --c2: #1d405c;
+}
+.cover.teal {
+  --c1: #3d967e;
+  --c2: #1a5147;
+}
+.cover.tangerine {
+  --c1: #e99b46;
+  --c2: #bd4c26;
+}
+.cover.courseCover strong {
+  font-size: 0.96em;
+  letter-spacing: -0.02em;
+}
+.cover.courseCover.sm strong {
+  font-size: 0.76em;
+}
+.shelfTools {
+  display: grid;
+  gap: 14px;
+  margin: 24px 0 20px;
+}
+.shelfExplore {
+  gap: 14px;
+  flex-wrap: wrap;
+}
+.shelfExplore .filter {
+  flex: 1;
+  max-width: 425px;
+  min-width: 230px;
+}
+.shelfExplore .filter input {
+  background: var(--paper);
+}
+.shelfScope .tabs {
+  gap: 4px;
+}
+.shelfScope button {
+  display: flex;
+  align-items: center;
+  gap: 7px;
+}
+.shelfScope .tabs .selected {
+  background: var(--deep);
+  color: var(--paper);
+}
+.shelfCategories .tabs {
+  gap: 4px;
+}
+.shelfCategories .tabs button {
+  padding: 8px 14px;
+}
+.shelfCategories .tabs button:first-child {
+  margin-left: -4px;
+}
+.shelfCategories {
+  border-bottom: 1px solid var(--line);
+  padding-bottom: 12px;
+}
+.shelfTop {
+  min-height: 22px;
+  gap: 8px;
+}
+.bookcard .shelfTop .arrival {
+  font-size: 11px;
+  line-height: 1.65;
+  color: var(--deep);
+  border-radius: 5px;
+  background: var(--pale);
+  padding: 0 5px;
+  font-weight: 600;
+}
+.shelfHint {
+  font-size: 13px;
+  line-height: 1.6;
+  margin: 18px 0 0;
+  text-overflow: ellipsis;
+  overflow: hidden;
+  white-space: nowrap;
+}
+.bookcard .bottom {
+  margin-top: 12px;
+  padding-top: 9px;
+}
+.bookcard .desc .bname {
+  font-size: clamp(16px, 1.27vw, 18px);
+  margin-block: 6px 8px;
+}
+.bookcard .desc .small {
+  font-variant-numeric: tabular-nums;
+}
+.bookcard .desc .bar {
+  margin-top: 9px;
+}
+.courseRef {
+  display: flex;
+  align-items: baseline;
+  gap: 8px;
+  margin-top: 14px;
+  font-size: 13px;
+  line-height: 1.7;
+  color: var(--muted);
+  overflow-wrap: anywhere;
+}
+.courseRef > svg {
+  flex: none;
+  align-self: flex-start;
+  margin-top: 3px;
+}
+.courseRef a {
+  color: var(--deep);
+  font-weight: 600;
+}
+.courseRef a svg {
+  vertical-align: middle;
+  margin-left: 2px;
+}
+.courseUsage {
+  margin-top: 14px;
+  color: var(--deep);
+  font-size: 13px;
+  font-weight: 700;
+  display: flex;
+  gap: 7px;
+  align-items: center;
+}
+.courseRelated {
+  margin: 12px 0 4px;
+  padding: 10px 13px;
+  background: var(--soft);
+  border-radius: 12px;
+  font-size: 14px;
+  line-height: 1.7;
+}
+.courseRelated > div + div {
+  margin-top: 6px;
+}
+.courseRelated b {
+  font-size: 12px;
+  margin-right: 10px;
+  color: var(--deep);
+}
+.courseRelated [lang='en'] {
+  display: block;
+  font-weight: 550;
+  line-height: 1.5;
+}
+.courseRelated p {
+  margin: 3px 0 0;
+  color: var(--muted);
+  font-size: 13px;
+}
+.courseRelated summary {
+  cursor: pointer;
+  color: var(--deep);
+  font-weight: 600;
+}
+.courseRelated[open] summary {
+  margin-bottom: 8px;
+}
+.bigword.expressionLong,
+.gamecard .bigword.expressionLong {
+  font-size: clamp(29px, 3.4vw, 45px);
+  letter-spacing: -0.6px;
+}
+.pronline .phon,
+.lookupTerm b,
+.detailword,
+.wordkey b,
+.rangeHint,
+.wordToken {
+  overflow-wrap: anywhere;
+}
+.popbody .detailword {
+  min-width: 0;
+  text-wrap: balance;
+}
+.pronline .phon {
+  min-width: 0;
+  line-height: 1.48;
+}
+.pronline button,
+.pronline .tiny {
+  flex-shrink: 0;
+}
+@media (max-width: 1210px) {
+  .bookshelf .bookcard > .row {
+    gap: 15px;
+  }
+  .bookshelf .bookcard .cover {
+    width: 70px;
+  }
+  .bookcard .desc .bname {
+    font-size: 16px;
+  }
+}
+@media (max-width: 880px) {
+  .shelfExplore .filter {
+    max-width: none;
+  }
+  .shelfCategories .tabs button {
+    font-size: 13px;
+    padding: 8px 12px;
+  }
+}
+@media (max-width: 670px) {
+  .shelfTools {
+    margin-top: 15px;
+    gap: 8px;
+  }
+  .shelfExplore .filter {
+    flex: 1 1 100%;
+  }
+  .shelfExplore {
+    gap: 10px;
+  }
+  .shelfCategories .tabs {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 4px;
+  }
+  .shelfCategories .tabs button {
+    padding: 7px 0;
+    font-size: clamp(11px, 3.1vw, 13px);
+  }
+  .shelfCategories .tabs button:first-child {
+    margin-left: 0;
+  }
+  .shelfHint {
+    margin-top: 16px;
+  }
+  .bookshelf .bookcard > .row {
+    gap: 18px;
+  }
+  .bookcard .desc .bname {
+    font-size: 17px;
+  }
+  .question .pronline {
+    flex-wrap: wrap;
+  }
+  .question .pronline .phon {
+    max-width: 100%;
+    font-size: 16px;
+  }
+  .lookupTerm b {
+    min-width: 0;
+  }
+}
+
+@media (min-width: 1220px) {
+  .bookshelf {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 17px;
+  }
+  .bookshelf .bookcard {
+    padding: 18px 17px 12px;
+  }
+  .bookshelf .bookcard > .row {
+    gap: 15px;
+  }
+  .bookshelf .bookcard .cover {
+    width: 74px;
+    height: 100px;
+    font-size: 15px;
+  }
+  .bookshelf .bookcard .desc .bname {
+    font-size: 17px;
+  }
+  .bookshelf .shelfHint {
+    margin-top: 15px;
+  }
+  .bookshelf .bookcard .bottom {
+    margin-top: 11px;
+    padding-top: 8px;
+  }
+}
+
+/* Long headwords must leave space for both the note and favorite controls. */
+.detailHeader {
+  flex-wrap: wrap;
+  gap: 6px 16px;
+}
+.detailHeader > .row {
+  flex: none;
+  margin-inline-start: auto;
+}
+.detailHeader > .detailword {
+  max-width: 100%;
+}
+.detailHeader.wideTerm > .detailword {
+  font-size: clamp(24px, 3.6vw, 30px);
+  line-height: 1.23;
+}
+.popbody .exEnglish,
+.popbody .exEnglish mark {
+  overflow-wrap: anywhere;
+}
+@media (max-width: 470px) {
+  .detailHeader > .detailword {
+    font-size: clamp(24px, 7.6vw, 30px);
+    line-height: 1.22;
+  }
+  .detailHeader.wideTerm {
+    gap: 4px 12px;
+  }
+}
+
+.jointExample .usageItem {
+  margin: 8px 0 0;
+  background: none;
+  padding: 0;
+  border: 0;
+}
+.jointExample .source {
+  margin-top: 8px;
+}
+.jointExample .exTitle {
+  flex-wrap: wrap;
+  gap: 6px;
+}
+.jointExample .exActions {
+  flex-wrap: wrap;
+  margin-left: auto;
+}

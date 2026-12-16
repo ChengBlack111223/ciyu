@@ -13,13 +13,24 @@ const full = icon('M3 9V3h6m6 0h6v6M3 15v6h6m6 0h6v-6', 16);
 const close = icon('M6 6l12 12M18 6 6 18', 21);
 const shots = [
   [
+    'courses',
+    '选词书',
+    '从 28 本词书里选一本',
+    [
+      '点「词书馆 → 新上架 16」。可以搜专八、牛津、编程或医疗，也可以按学习方向筛选。',
+      '点书名浏览单词。打开 class 试试「对照其他词义」，在程序员英语里它表示“类”，在人工智能英语里表示“类别”。',
+      '点「选用词书」开始学习。换书后同一个词共享进度，原来词书里到期的词也会照常复习。',
+    ],
+    '新上架词书的前两行分别是考试词汇和 B1 到 C2 四个级别。',
+  ],
+  [
     'study',
     '背单词',
     '先回忆，再选熟悉程度',
     [
       '从首页点「开始学习」。想好意思再按空格翻卡，点喇叭听发音，点「换一句」看别的用法。',
       '选「遗忘」或「模糊」后，这个词会在今天反复出现。连续两次选「认识」，它才会排到以后的复习里。',
-      '已经很熟的词，按 4 或点「熟悉」就能永久免学。误点按 Z，也可以从单词本恢复。',
+      '点「熟悉」永久免学，误点按 Z 撤销。完成今天的全部背词任务后，点「立即签到」。',
     ],
     '展开卡片后可以看到例句、拆词记忆和四档评分。',
   ],
@@ -28,7 +39,7 @@ const shots = [
     '读文章',
     '把读到的词带回今天',
     [
-      '首页根据词书每天推荐 1 至 3 篇。想换主题，在「文章库」搜索中文或英文，再点「联网找文」。',
+      '首页按词书难度每天推荐 1 至 3 篇。点「换一批」更换整组。想多读几篇报道，可以点「时事新闻」。',
       '点一下 computers 就能查到 computer。想记整个短语，点「选词组」再点末尾的词。',
       '点「加入今日学习」，原句会一起保存，今天原定的新词数不变。读到末尾，可以标记已读。',
     ],
@@ -55,6 +66,50 @@ const shots = [
       '用「识别我读的英文」检查有没有漏词。转写只在本机进行，重音和节奏请听回放自评。',
     ],
     '以动词 record 为例，选择正常或慢速示范，在麦克风按钮处开始跟读。',
+  ],
+  [
+    'search',
+    '智能搜文',
+    '从感兴趣的话题开始',
+    [
+      '在首页点「AI 搜文」或到练习室打开「AI 智能搜文」。输入中文或英文主题，点「搜文章」。',
+      '支持联网的 OpenAI、通义千问模型可搜全网。也可多站检索，或另填 Tavily 搜索密钥。无密钥可本机估级。',
+      '按四级、六级、雅思、托福等参考难度筛选。留意原文节选、摘要和 AI 导读的区别，点来源查看原文。',
+    ],
+    '以文化为主题的智能搜文界面，支持选择检索方式与设置 API Key。',
+  ],
+  [
+    'extract',
+    '阅读摘词',
+    '把新词连同语境一起带走',
+    [
+      '在「练习室 → 阅读摘词」粘贴英文。已有文章也能直接在精读页点「按词书摘词」。',
+      '点「AI 按词书摘词」查看词书匹配、文中义和原句。想只学当前词表中的词，勾选「仅限本书收录」。',
+      '选好后点「加入今日学习」，也能收藏或生成词书。不想把文章发给模型时，用本地提取。图中为模拟示例。',
+    ],
+    '文章摘词示例，explored 对应词书词 explore，示例同时显示另一条同级推荐。',
+  ],
+  [
+    'create',
+    'AI 创作',
+    '把今日新词写进你的表达',
+    [
+      '在「设置 → AI 服务与密钥」选择服务商，填好模型和自己的 API Key。保存设置不会调用模型。',
+      '学完今天的新词和复习后，从首页、结算页或练习室打开「AI 创作」。选词后再点生成，每次 AI 请求可能计费。',
+      '可以生成英文短文、作文题和口语题。作文草稿自动保存在本机，绿色词表示已经用到。范文使用原题和选词。图中为模拟示例。',
+    ],
+    'AI 作文练习示例。输入草稿后，下方显示已用词和可用词。',
+  ],
+  [
+    'review',
+    'AI 批改',
+    '读懂建议，再试一次',
+    [
+      '点「AI 批改作文」看分项反馈、逐句修改和目标词用法。可以改写后再交，也能点「生成范文」。',
+      '口语题可录 90 秒。核对本机转写后点「AI 口语批改」，也能勾选录完自动批改，再听参考回答。',
+      '录音留在本机。批改会提交回答文字与计时信息，不能评定口音。评分只作参考，图中为模拟结果。',
+    ],
+    '模拟批改记录，展示分项分数、逐句理由与词汇建议。',
   ],
 ];
 const slides = shots
@@ -100,7 +155,7 @@ const block = (s) => {
   return '<p>' + inline(s) + '</p>';
 };
 const chapters = read('README.md').replace(/\r/g, '').split('\n## 从源码构建')[0].split('\n## ').slice(1);
-if (chapters.length !== 6) throw Error('Review guide sections');
+if (chapters.length !== 8) throw Error('Review guide sections');
 const manual = chapters
   .map((s, i) => {
     const [name, ...rest] = s.trim().split('\n\n');
@@ -220,7 +275,7 @@ header{background:var(--paper);border-bottom:1px solid var(--line)}
 .intro img{width:139px;height:auto;margin:0 10px 0 20px}
 .tour,.pair,.manual{background:var(--paper);border:1px solid var(--line);border-radius:23px;box-shadow:0 5px 23px #02383504}
 .tour{padding:0 23px 23px}
-.tabs{gap:28px;min-height:67px;margin:0 8px 22px;border-bottom:1px solid var(--line)}
+.tabs{gap:8px;justify-content:space-between;min-height:67px;margin:0 8px 22px;border-bottom:1px solid var(--line)}
 .tabs button{position:relative;min-height:66px;font-weight:650;flex:none;color:var(--note)}
 .tabs span{font-size:13px;margin-right:8px;font-variant-numeric:tabular-nums;font-weight:500}
 .tabs button[aria-selected=true],.tabs button:hover{color:var(--ink)}
@@ -306,12 +361,13 @@ footer a{text-decoration:none}
  .sense{gap:11px;grid-template-columns:107px auto}
  .play{font-size:15px;padding-inline:5px}
 }
-@media(max-width:840px){
+@media(max-width:950px){
  .links{gap:16px}.links a[href="#start"]{display:none}
  .tour{padding-inline:20px}
  article{grid-template-columns:minmax(0,1fr)}
  .steps{padding:0 6px}
- .tabs{margin-inline:3px}
+ .tabs{margin-inline:3px;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:0 9px}
+ .tabs button{min-height:47px;justify-content:center;text-align:center;font-size:14px}
  .intro img{width:110px;margin-left:0}
  .pairs{grid-template-columns:1fr;gap:14px}
  .intro{padding:28px 0 25px}
@@ -330,7 +386,7 @@ footer a{text-decoration:none}
  .tour{padding:0 15px 15px}
  .tour,.pair,.manual{border-radius:17px}
  .tabs{gap:0;justify-content:space-between;min-height:52px;margin-bottom:18px}
- .tabs button{min-height:52px;font-size:14px}
+ .tabs button{min-height:44px;font-size:14px}
  .tabs span{display:none}
  .steps{padding-inline:1px}
  .steps li{padding-left:29px}
@@ -353,7 +409,7 @@ footer a{text-decoration:none}
 @media(max-width:370px){
  .wrap{padding-inline:11px}.steps li{padding-left:27px}
  .intro h1{font-size:25px}
- .tabs button{font-size:13px}
+ .tabs{column-gap:2px;margin-inline:0} .tabs button{font-size:13px}
  .sense{grid-template-columns:96px auto;gap:9px}
  .pair{padding-inline:13px}
  .play{font-size:14px}
@@ -542,17 +598,17 @@ const result = `<!doctype html>
 <html lang="zh-CN">
 <head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; media-src data:; script-src 'unsafe-inline'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
-<meta name="referrer" content="no-referrer"><title>词屿 2.0 · 上手指南</title><link rel="icon" href="${logo}"><style>figure{margin:0}${css}</style></head>
+<meta name="referrer" content="no-referrer"><title>词屿 2.4 · 上手指南</title><link rel="icon" href="${logo}"><style>figure{margin:0}${css}</style></head>
 <body id="top">
 <header><div class="wrap bar">
-<div class="brand"><img width="35" height="35" alt="" src="${logo}">词屿<small>2.0 上手指南</small></div>
+<div class="brand"><img width="35" height="35" alt="" src="${logo}">词屿<small>2.4 上手指南</small></div>
 <nav class="links" aria-label="指南导航"><a href="#start">看演示</a><a href="#sounds">听读音</a><a href="#voices">试声线</a><a href="#handbook">使用手册</a>
 <a id="launch" class="go" href="./词屿网页版.html" rel="noopener" target="_blank">打开网页版 ${right}</a></nav></div></header>
 <main class="wrap">
 <div class="intro"><div><h1>今天，从哪一个词开始？</h1>
 <p>在 Windows 上双击 <b>词屿.exe</b>，或打开同目录中的网页版。<br>点首页的「切换词书」选一本，再用「调整计划」定好每天学几个词。<a id="migration" href="#manual0">从旧版升级</a></p></div>
 <img alt="" width="136" height="136" src="${media('asset16.webp')}"></div>
-<section class="tour" id="start" aria-label="四个学习场景">
+<section class="tour" id="start" aria-label="九个学习场景">
 <div class="tabs" role="tablist" aria-label="学习演示">${shots.map(([id, title], i) => `<button type="button" role="tab" id="tab-${id}" aria-selected="${i === 0}" tabindex="${i === 0 ? 0 : -1}" aria-controls="panel-${id}"><span aria-hidden="true">0${i + 1}</span>${title}</button>`).join('')}</div>
 ${slides}</section>
 <section id="sounds" aria-labelledby="soundTitle">
@@ -578,7 +634,7 @@ ${slides}</section>
 <p>按主题展开查看。桌面版与网页版之间可以用 JSON 备份迁移进度。</p></div>
 <button type="button" class="smallBtn" id="fold">全部展开</button></div>
 <div class="manual">${manual}<details><summary>演示素材与署名</summary><div class="copy"><ul>${refs}</ul></div></details></div></section>
-<footer><span>词屿 2.0　·　个人学习版</span><a href="#top">返回顶部 ↑</a></footer>
+<footer><span>词屿 2.4　·　个人学习版</span><a href="#top">返回顶部 ↑</a></footer>
 </main>
 <dialog id="light" aria-label="学习界面放大图"><button autofocus type="button" aria-label="关闭放大图">${close}</button><figure></figure></dialog>
 <script>(${attachGuide.toString()})();</script>

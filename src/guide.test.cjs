@@ -61,10 +61,10 @@ const exercise = async (g) => {
   await g.locator('.speaker').last().click();
   test(await g.evaluate(() => Array.from(document.querySelectorAll('audio')).every((a) => a.paused)), 'stop sample');
   await g.locator('#fold').click();
-  test((await g.locator('details[open]').count()) === 7, 'handbook');
+  test((await g.locator('details[open]').count()) === 9, 'handbook');
   for (let width of [320, 360, 391, 640, 768, 840, 841, 960, 1180, 1536]) {
     await g.setViewportSize({ width, height: 730 });
-    for (let i of ['study', 'read', 'radio', 'oral']) {
+    for (let i of ['courses', 'study', 'read', 'radio', 'oral','create','search','extract','review']) {
       let fit = await g.evaluate((t) => {
         document.querySelector('#tab-' + t).click();
         return [document.documentElement.scrollWidth, document.documentElement.clientWidth];
@@ -103,6 +103,9 @@ const exercise = async (g) => {
         ),
       ).href,
     );
+    assert.equal(await g.locator('#tab-courses').getAttribute('aria-selected'),'true');
+    assert.match(await g.innerText('#panel-courses'),/新上架 16/);
+    assert.match(await g.locator('#manual7').textContent(),/学术写作搭配/);
     await g.locator('#tab-study').click();
     await g.keyboard.press('ArrowRight');
     assert.equal(await g.locator('#tab-read').getAttribute('aria-selected'), 'true');
@@ -112,8 +115,10 @@ const exercise = async (g) => {
     await g.locator('#migration').click();
     assert.ok(await g.locator('#manual0[open]').isVisible());
     let info = await exercise(g);
-    assert.equal(info.title, '词屿 2.0 · 上手指南');
-    assert.equal(info.counts.length, 6);
+    assert.equal(info.title, '词屿 2.4 · 上手指南');
+    assert.equal(info.counts.length, 11);
+    assert.ok((await g.locator('#manual4').textContent()).includes('API Key'));
+    assert.ok((await g.locator('#manual0').textContent()).includes('立即签到'));
     assert.deepEqual(g.errors, []);
     console.log('PASS', info.status);
   } finally {

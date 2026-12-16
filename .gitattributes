@@ -11,6 +11,10 @@
 /src/Notices.txt -text linguist-generated
 /src/verification.txt -text
 /src/*.json linguist-generated
+# Preserve generated lexical data exactly as packaged by the Windows build.
+/src/collocations.json -text
+/src/synonym-glosses.json -text
+/src/usage-context.json -text
 /src/broadcast/*.json linguist-generated
 /src/natural/* linguist-vendored
 /src/broadcast-lab/*.json linguist-generated

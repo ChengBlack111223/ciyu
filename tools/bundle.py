@@ -40,9 +40,9 @@ def note(desktop):
     )
     return (
         f'词屿 {VERSION}\n\n{start}\n\n'
-        '初次使用可以打开「词屿上手指南.html」，试听发音并查看四种学习场景。\n'
+        '初次使用可以打开「词屿上手指南.html」，试听四种声线并查看九个学习场景。\n'
         '两个版本之间可以用「设置」中的 JSON 备份迁移，进度不会自动同步。\n'
-        '阅读更新、查词、翻译和在线播音会访问第三方服务。录音仅在本机处理。\n\n'
+        '阅读更新、查词、翻译和在线播音会访问第三方服务。录音在本机识别。使用 AI 搜文、摘词、创作或批改时，相关文字会发给所选服务商，口语批改还会发送计时信息。请自备 API Key，服务商可能计费。\n\n'
         '用于个人非商业学习。第三方数据、语音和组件适用各自许可，见 Notices.txt。\n'
         f'项目主页　{PROJECT}\n版本下载　{PROJECT}/releases/tag/v{VERSION}\n'
     ).replace('\n', '\r\n').encode('utf-8-sig')
@@ -76,7 +76,7 @@ def create(folder, destination, desktop):
     target = destination / name
     with ZipFile(target, 'x') as archive:
         for label, source in files.items():
-            info = ZipInfo(Path(name).stem + '/' + label, (2026, 12, 14, 0, 0, 0))
+            info = ZipInfo(Path(name).stem + '/' + label, (2026, 12, 16, 0, 0, 0))
             info.compress_type = ZIP_DEFLATED
             info.create_system = 3
             info.external_attr = (0o100644 << 16)

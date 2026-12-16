@@ -2,6 +2,7 @@
 // starts a search. Plain text stays in the dialog until a story is opened.
 // Only canonical Wikimedia page IDs can be used for attribution or refresh.
 function validDiscovery(id, value) {
+  if (/^(news|ai|web)-/.test(id)) return specialReading(id,value);
   if (!/^((?:simple|en)-[1-9]\d{0,11})$/.test(id) || !value || value.id !== id) return null;
   const { rev, title, zh, text } = value;
   if (
@@ -29,7 +30,7 @@ function keepDiscovery(a) {
   indexArticle(snapshot);
 }
 function forgetUnusedReading(id) {
-  if (!st.webArticles[id] || st.readingPins[id] || st.reads[id] || Object.values(st.clips).some((c) => c.id === id))
+  if (!st.webArticles[id] || st.readingPins[id] || st.reads[id] || Object.values(st.exPins).some(p=>p.id===id) || Object.values(st.clips).some((c) => c.id === id))
     return;
   delete st.webArticles[id];
 }
@@ -196,6 +197,7 @@ async function runDiscovery() {
   }
 }
 function discoveryArticle(id) {
+  if(currentPop()?.type==='seek')return currentPop().found?.find(x=>x.id===id);
   return discoveryInDialog()?.results?.find((hit) => hit.a.id === id)?.a;
 }
 function discoveryAction(a, v) {
@@ -207,7 +209,8 @@ function discoveryAction(a, v) {
   }
   if (a === 'discoverBack' && reader?.results) {
     const { scroll, ...opts } = reader.results;
-    pop('discovery', '', opts);
+    if(opts.smart)pop('seek','',opts);
+    else pop('discovery', '', opts);
     $('#inside').scrollTop = scroll || 0;
     return;
   }

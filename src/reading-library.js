@@ -12,6 +12,7 @@ function openReadingCenter(section) {
     focusTopic: prefs().readingTopic,
     radio: prefs().radioDaily,
     amount: prefs().readingAmount,
+    newsCount: prefs().newsCount,
   });
 }
 function pinArticle(a, compact = false) {
@@ -45,7 +46,7 @@ function readingCenterPage(o) {
       ? `<div class="libraryItems">${list.map((a) => libraryItem(a, ensureRecommendations())).join('')}</div>`
       : `<div class="emptyLibrary">${art(16)}<b>还没有收藏的文章</b><p>在文章旁点书签，方便下次接着读。</p>${btn('libraryTab', 'browse', '去选一篇', 'subtle compact')}</div>`;
   } else
-    content = `<div class="librarySearch netSearch">${findField('readingSearch', '标题、主题或正文单词', o.q)}${btn('discoverOpen', '', I('Globe2', 16) + '联网找文', 'subtle compact', '按关键词搜索英语维基百科')}</div>
+    content = `<div class="librarySearch netSearch">${findField('readingSearch', '标题、主题或正文单词', o.q)}${btn('seekOpen','',''+I('Sparkles',15)+'AI 搜文','primary compact','按主题搜索英文文章与难度')+btn('discoverOpen', '', I('Globe2', 16) + '联网找文', 'subtle compact', '按关键词搜索英语维基百科')}</div>
  <div class="libraryFilters">
  <select id="readingTheme" aria-label="主题筛选">${['所有主题', ...world.topics].map((t, i) => `<option value="${i - 1}" ${i - 1 === o.topic ? 'selected' : ''}>${esc(t)}</option>`).join('')}</select>
  <select id="readingGrade" aria-label="难度筛选">${[
@@ -114,11 +115,31 @@ function libraryBody(o) {
   );
 }
 function readingOptions(o) {
-  const choice = chooseArticles(book(), localDay(), offeredTopics(), {
-    step: o.step,
-    topic: o.focusTopic,
-    radio: o.radio,
-    amount: o.amount,
+  const maxNews = o.amount - (o.radio && o.amount >= 2 ? 1 : 0);
+  const quotaHint = !prefs().articles
+    ? '自动联网已关闭。可在首页手动更新。'
+    : o.newsCount <= maxNews
+      ? '优先匹配最近一周的新闻，数量不足时用百科文章补齐。'
+      : '当前组合最多放 ' +
+        maxNews +
+        ' 篇新闻。' +
+        (o.amount === 3
+          ? '关闭精听可放 3 篇。'
+          : o.amount === 1 || !o.radio
+            ? '想多读新闻，可增加总篇数。'
+            : o.newsCount === 3
+              ? '想读 3 篇，可增加总篇数并关闭精听。'
+              : '可增加总篇数或关闭精听。');
+  const choice = dailyReading({
+    preview: true,
+    newsCount: o.newsCount,
+    key: 'preview' + o.amount + o.step + o.focusTopic + o.radio,
+    ...chooseArticles(book(), localDay(), offeredTopics(), {
+      step: o.step,
+      topic: o.focusTopic,
+      radio: o.radio,
+      amount: o.amount,
+    }),
   });
   return `<div class="readingPrefs">
  <div class="prefHeading"><b>每天推荐几篇？</b><small>随时可在文章库加读</small></div>
@@ -134,8 +155,19 @@ function readingOptions(o) {
    [8, '挑战一下'],
  ])}
  <p class="hint">换词书后难度也会更新。系统会参考句长、生词比例和篇幅来挑选文章。</p>
- ${o.amount === 1 ? '<p class="airPreference hint">每天一篇时优先推荐英文百科。原声精听仍可在首页点开。</p>' : `<div class="settingline airPreference"><div><b>每天搭配一篇原声精听</b><p class="hint">从 VOA 往期节目中选一段，附原声、双语字幕和听后练习。</p></div>${btn('readingRadio', '', '<i></i>', 'toggle' + (o.radio ? ' checked' : ''), '每日原声精听', 'role="switch" aria-checked="' + !!o.radio + '"')}</div>`}
- <div class="prefHeading"><b>优先主题</b><small>每天尽量推荐一篇</small></div>
+ ${o.amount === 1 ? '<p class="airPreference hint">每天一篇时优先推荐近期新闻，关闭时事推荐或新闻不可用时选英文百科。原声精听仍可在首页点开。</p>' : `<div class="settingline airPreference"><div><b>每天搭配一篇原声精听</b><p class="hint">从 VOA 往期节目中选一段，附原声、双语字幕和听后练习。</p></div>${btn('readingRadio', '', '<i></i>', 'toggle' + (o.radio ? ' checked' : ''), '每日原声精听', 'role="switch" aria-checked="' + !!o.radio + '"')}</div>`}
+ ${
+   prefs().newsDaily
+     ? `<div class="prefHeading"><b>优先推荐几篇新闻？</b><small>包含在每日总篇数内</small></div>
+ ${tabs('readingNews', o.newsCount, [
+   [1, '1 篇'],
+   [2, '2 篇'],
+   [3, '3 篇'],
+ ])}
+ <p class="hint">${quotaHint}</p>`
+     : '<p class="hint">时事新闻已关闭，可在「设置」中开启。</p>'
+ }
+ <div class="prefHeading"><b>百科优先主题</b><small>有百科文章时优先推荐</small></div>
  <div class="favoriteTopics">${['不限主题', ...world.topics].map((t, i) => btn('topicBoost', i - 1, (i > 0 ? art(17 + i) : I('Shuffle', 20)) + esc(t), o.focusTopic === i - 1 ? 'selected' : '', '', 'aria-pressed="' + (o.focusTopic === i - 1) + '"')).join('')}</div>
  <div class="sampleHeading">按当前设置预览</div>
  <div class="articlePreview feedCount${o.amount}">${choice.items.map((a) => `<span>${art(readingPicture(a))}<b>${esc(a.zh)}</b><small>${labelLevel(a, choice)}</small></span>`).join('')}</div>
@@ -192,8 +224,15 @@ function libraryAction(a, v, el) {
     paintPop();
     return;
   }
-  if (a === 'readingStep' || a === 'topicBoost' || a === 'readingRadio' || a === 'readingAmount') {
+  if (
+    a === 'readingStep' ||
+    a === 'topicBoost' ||
+    a === 'readingRadio' ||
+    a === 'readingAmount' ||
+    a === 'readingNews'
+  ) {
     if (a === 'readingAmount') o.amount = +v;
+    else if (a === 'readingNews') o.newsCount = +v;
     else if (a === 'readingStep') o.step = +v;
     else if (a === 'readingRadio') o.radio = !o.radio;
     else o.focusTopic = +v;
@@ -204,6 +243,7 @@ function libraryAction(a, v, el) {
   }
   if (a === 'readingApply') {
     prefs().readingAmount = o.amount;
+    prefs().newsCount = o.newsCount;
     prefs().readingStep = o.step;
     prefs().readingTopic = o.focusTopic;
     prefs().radioDaily = o.radio;
@@ -232,7 +272,7 @@ function filterArticles(field, value) {
 // Looking at an archived page should never replace the paragraph the user is
 // reading. Changes are applied only when requested and never edit saved clips.
 async function verifyReading(r) {
-  if (r.a.radio) return;
+  if (r.a.radio || fromPress(r.a) || byAI(r.a)) return;
   const lang = r.a.id.split('-')[0];
   const id = r.a.id.split('-')[1];
   const notice = $('#revisionNotice');

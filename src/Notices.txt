@@ -1,4 +1,4 @@
-词屿 2.0 · 数据、声音与许可
+词屿 2.4 · 数据、声音与许可
 
 本版本为个人学习制作，含限非商业使用的素材。各部分保留各自的许可。具体例句、文章和分义录音的作者与链接可以在相应内容的详情中查看。词典、新闻机构和开源项目并未为词屿背书。
 
@@ -6,7 +6,7 @@
 
 ECDICT · skywind3000 · MIT
 https://github.com/skywind3000/ECDICT
-本软件选取英汉词条并修改了部分释义、词形、拼写、大小写和词性顺序。考试词书由开源标签与主题词表整理，不能保证覆盖完整考纲。
+本软件选取英汉词条、补充简释和双语搭配，修改了部分释义、词形、拼写、大小写和词性顺序。考试词书由开源标签与主题词表整理，不能保证覆盖完整考纲。
 美式音标参考 ipa-dict（dohliam）en_US、cmudict-ipa 和 CMUdict。词屿选取常见读法，整理符号并补充了多音词、英式和美式读音。
 https://github.com/open-dict-data/ipa-dict
 https://github.com/lingz/cmudict-ipa
@@ -75,6 +75,40 @@ https://commons.wikimedia.org/
 https://tatoeba.org/
 在线来源提供的结果依各自页面、条目或录音上的条款使用。
 
+用法与在线阅读
+
+双语词组由 ECDICT 词条筛选。用法提示、辨析和语法框架由词屿整理。语境例句取自 Tatoeba 和维基词典，沿用对应作者和许可，来源见各词详情。
+英语新闻节选来自公开订阅，内容与标题归各发布者所有。程序按需获取导语或正文片段，保留来源、日期和原文链接。新闻不包含在发布包中。
+The Guardian · https://www.theguardian.com/world/rss
+FRANCE 24 · https://www.france24.com/en/rss
+MIT News · https://news.mit.edu/rss/feed
+ScienceDaily · https://www.sciencedaily.com/rss/top/science.xml
+NASA · https://www.nasa.gov/feed/
+DW · https://rss.dw.com/rdf/rss-en-all
+The New York Times · https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+
+智能搜文
+
+仅在使用者主动搜索时联系相关来源。公开站点使用检索接口取得英语文章节选，标出域名和原文入口。内容权利及许可见各自原文。维基百科和维基新闻文本已节选并整理断句，贡献者与修订信息见来源页。OpenAlex 提供论文索引信息，摘要由各论文作者或出版方提供。独立搜索服务返回摘要，模型根据检索来源生成的内容标为 AI 导读。难度是学习建议。
+Wikimedia · https://en.wikipedia.org/ · https://simple.wikipedia.org/ · https://en.wikinews.org/
+OpenAlex · https://openalex.org/
+KFF Health News · https://kffhealthnews.org/
+TechCrunch · https://techcrunch.com/
+Sportico · https://www.sportico.com/
+Colossal · https://www.thisiscolossal.com/
+History Hit · https://www.historyhit.com/
+NASA · https://www.nasa.gov/
+The 74 · https://www.the74million.org/
+Popular Science · https://www.popsci.com/
+Tavily（可选） · https://docs.tavily.com/
+
+AI 练习
+
+创作、批改、摘词与搜文按需调用使用者配置的服务。AI 可能出现事实或语言错误。分数只供学习参考。口语批改基于本机转写的英文和计时信息，录音不上传。接口、模型、计费与数据处理以所选服务为准。安装包不附带 API Key。
+DeepSeek · https://api-docs.deepseek.com/
+OpenAI · https://developers.openai.com/api/docs/
+阿里云百炼 · https://help.aliyun.com/zh/model-studio/
+
 Windows 版英文自然合成
 Kokoro-82M by hexgrad · Apache 2.0
 ONNX Community 量化模型，声线 af_heart、am_michael、bf_emma、bm_george
@@ -105,6 +139,144 @@ https://doi.org/10.1038/s44159-022-00089-1
 组件与插画
 
 图标 Lucide，字体 DM Sans、Lora，Windows 桌面版使用 Microsoft Edge WebView2。插画由词屿使用 OpenAI 图像生成工具制作，素材和提示词收录在源码包中。构建时使用 OpenCC-JS 进行部分繁简转换，使用 Sharp、png-to-ico 处理发布资源，使用 Playwright 做独立界面测试。以下附有逐项来源和许可。
+
+
+2.4 新增词书与资料来源
+
+词屿按学习场景汇集公开词汇资料，对拼写、大小写、词形、排序和歧义作了整理。词目会合并同形词或不同词性的重复项，也会增补常见用法。词书页显示整理后的实际卡片数。同一张卡可属于多本书，复习记录共享。考试与级别只用于选书参考，覆盖范围不等同于任何机构的完整考纲。各机构、作者与项目均未参与词屿的评分或推荐。
+
+大学考试与留学
+英语专业四级、英语专业八级、SAT、GMAT 参考 KyleBing / english-vocabulary 的词表、部分释义和配对例句。部分词形和标点做了整理。带 KB 标记的例句在详情中附出处。BSD 3-Clause 许可原文见本节末尾。
+https://github.com/KyleBing/english-vocabulary
+
+分级词汇
+B1、B2 参考 The CEFR-J Wordlist Version 1.5. Compiled by Yukio Tono, Tokyo University of Foreign Studies. Retrieved from http://www.cefr-j.org/download.html on 1/20/2020. Copyright Tono Laboratory at TUFS. C1、C2 参考 Octanove Vocabulary Profile for C1/C2 v1.0。经 Open Language Profiles 取得，选取层级、拆分可选形式、调整拼写并按同一拼写合并。Octanove 对应的分级数据改编按 CC BY-SA 4.0 共享。CEFR-J 和 Open Language Profiles 不对资料中的误差或使用结果负责。
+https://github.com/openlanguageprofiles/olp-en-cefrj
+https://creativecommons.org/licenses/by-sa/4.0/
+
+牛津进阶词汇
+分级与选词参考 Oxford University Press 的 The Oxford 5000 by CEFR level 中 B2、C1 进阶部分。词屿自行匹配释义与示例，同形不同词性合并。此书为学习索引，不含原版 PDF 或牛津词典的成套释义。Oxford 等名称和标志归各权利人所有。
+https://www.oxfordlearnersdictionaries.com/wordlists/oxford3000-5000
+
+学术英语、医疗英语、运动英语
+New Academic Word List 1.2 (NAWL) — C. Browne, B. Culligan, J. Phillips
+https://www.newgeneralservicelist.com/new-academic-word-list
+Medical Oral English List (MOEL) — R. Chartrand & R. Dilenschneider
+https://www.newgeneralservicelist.com/medical-oral-english-list
+Fitness English List (FEL) — C. Browne & B. Culligan
+https://www.newgeneralservicelist.com/fitness-english-list
+上述三份词表及其在词屿中的相应改编数据按 CC BY-SA 4.0 共享。整理包括统一拼写、拆分部分词组和缩写、调整顺序、补充词目及中文学习提示。查看许可和原作者授予的权利。
+https://creativecommons.org/licenses/by-sa/4.0/
+医疗英语的缩写另参考美国国家医学图书馆 MedlinePlus 的常用缩写表。医疗与运动场景供语言学习使用，例句不提供诊疗意见。
+https://medlineplus.gov/appendixb.html
+
+高频短语动词与学术写作搭配
+高频短语动词的选词参考 Mélodie Garnier & Norbert Schmitt (2015), The PHaVE List: A pedagogical list of phrasal verbs and their most frequent meaning senses. Language Teaching Research. 重点语义、中文用法说明和配对练习重新编写。
+https://doi.org/10.1177/1362168814559798
+写作搭配参考 Pearson / University of Auckland, Academic Collocation List (ACL)。另对照 EAPFoundation 的频率排序。统一了部分词组写法，补正转录遗漏，按学习场景和频率重新安排。练习例句、词形和释义另行整理。原始研究及名单可在作者和发布方页面查阅。
+https://www.pearsonpte.com/content/dam/ELL/pte/pearsonpte/pdfs/the-academic-collocation-list.pdf
+https://www.eapfoundation.com/vocab/academic/acl/frequency/
+
+人工智能与程序开发
+机器学习术语的选词及部分中英文术语参考 Google for Developers, Machine Learning Glossary。词屿选取、整理并补充了部分缩写和常用表达。Google Developers 网站文字适用 CC BY 4.0，页面另有说明的除外。
+https://developers.google.com/machine-learning/glossary
+https://developers.google.com/machine-learning/glossary?hl=zh-cn
+https://creativecommons.org/licenses/by/4.0/
+程序员英语参考 Wei Xia, most-frequent-technology-english-words，并增补了代码开发、数据类型、协同评审等词汇。MIT 许可原文附后。
+https://github.com/Wei-Xia/most-frequent-technology-english-words
+
+补充的例句、语音与词形
+除上述材料外，新增内容沿用 ECDICT、ipa-dict、CMUdict、Tatoeba、Wiktionary、Wikipedia 等来源及其相应条款。外部例句可从单词详情查看具体出处。Princeton WordNet 3.0 例句沿用其原始许可，文本附后。词形与读音预处理另用到 LemmInflect、inflect、eSpeak NG。整理工具无需随应用运行。
+https://wordnet.princeton.edu/license-and-commercial-use
+https://github.com/bjascob/LemmInflect
+https://github.com/jaraco/inflect
+https://github.com/espeak-ng/espeak-ng
+
+部分英文例句和中译使用 Qwen3.5-9B 在构建前辅助起草，经过自动检查及人工整理。应用会标注辅助例句和补译。释义、翻译、音标和选例仍可能出错。词库不含此语言模型，打开词书不需要配置 AI 服务。
+https://huggingface.co/Qwen/Qwen3.5-9B
+
+BSD 3-Clause License
+
+Copyright (c) 2022-2026, KyleBing
+
+Redistribution and use in source and binary forms, with or without
+modification, are permitted provided that the following conditions are met:
+
+1. Redistributions of source code must retain the above copyright notice, this
+   list of conditions and the following disclaimer.
+
+2. Redistributions in binary form must reproduce the above copyright notice,
+   this list of conditions and the following disclaimer in the documentation
+   and/or other materials provided with the distribution.
+
+3. Neither the name of the copyright holder nor the names of its
+   contributors may be used to endorse or promote products derived from
+   this software without specific prior written permission.
+
+THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS"
+AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE
+IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE
+DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE
+FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL
+DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR
+SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER
+CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY,
+OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE
+OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+MIT License
+
+Copyright (c) 2019 Wei Xia
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+WordNet Release 3.0
+
+This software and database is being provided to you, the LICENSEE, by  
+Princeton University under the following license.  By obtaining, using  
+and/or copying this software and database, you agree that you have  
+read, understood, and will comply with these terms and conditions.:  
+  
+Permission to use, copy, modify and distribute this software and  
+database and its documentation for any purpose and without fee or  
+royalty is hereby granted, provided that you agree to comply with  
+the following copyright notice and statements, including the disclaimer,  
+and that the same appear on ALL copies of the software, database and  
+documentation, including modifications that you make for internal  
+use or for distribution.  
+  
+WordNet 3.0 Copyright 2006 by Princeton University.  All rights reserved.  
+  
+THIS SOFTWARE AND DATABASE IS PROVIDED "AS IS" AND PRINCETON  
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR  
+IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, PRINCETON  
+UNIVERSITY MAKES NO REPRESENTATIONS OR WARRANTIES OF MERCHANT-  
+ABILITY OR FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE  
+OF THE LICENSED SOFTWARE, DATABASE OR DOCUMENTATION WILL NOT  
+INFRINGE ANY THIRD PARTY PATENTS, COPYRIGHTS, TRADEMARKS OR  
+OTHER RIGHTS.  
+  
+The name of Princeton University or Princeton may not be used in  
+advertising or publicity pertaining to distribution of the software  
+and/or database.  Title to copyright in this software, database and  
+any associated documentation shall at all times remain with  
+Princeton University and LICENSEE agrees to preserve same.
 
 
 VOA Learning English · 原声节目

@@ -1,4 +1,4 @@
-词屿 2.0 · 数据、声音与许可
+词屿 2.4 · 数据、声音与许可
 
 本版本为个人学习制作，含限非商业使用的素材。各部分保留各自的许可。具体例句、文章和分义录音的作者与链接可以在相应内容的详情中查看。词典、新闻机构和开源项目并未为词屿背书。
 
@@ -6,7 +6,7 @@
 
 ECDICT · skywind3000 · MIT
 https://github.com/skywind3000/ECDICT
-本软件选取英汉词条并修改了部分释义、词形、拼写、大小写和词性顺序。考试词书由开源标签与主题词表整理，不能保证覆盖完整考纲。
+本软件选取英汉词条、补充简释和双语搭配，修改了部分释义、词形、拼写、大小写和词性顺序。考试词书由开源标签与主题词表整理，不能保证覆盖完整考纲。
 美式音标参考 ipa-dict（dohliam）en_US、cmudict-ipa 和 CMUdict。词屿选取常见读法，整理符号并补充了多音词、英式和美式读音。
 https://github.com/open-dict-data/ipa-dict
 https://github.com/lingz/cmudict-ipa
@@ -74,6 +74,40 @@ https://dictionaryapi.dev/
 https://commons.wikimedia.org/
 https://tatoeba.org/
 在线来源提供的结果依各自页面、条目或录音上的条款使用。
+
+用法与在线阅读
+
+双语词组由 ECDICT 词条筛选。用法提示、辨析和语法框架由词屿整理。语境例句取自 Tatoeba 和维基词典，沿用对应作者和许可，来源见各词详情。
+英语新闻节选来自公开订阅，内容与标题归各发布者所有。程序按需获取导语或正文片段，保留来源、日期和原文链接。新闻不包含在发布包中。
+The Guardian · https://www.theguardian.com/world/rss
+FRANCE 24 · https://www.france24.com/en/rss
+MIT News · https://news.mit.edu/rss/feed
+ScienceDaily · https://www.sciencedaily.com/rss/top/science.xml
+NASA · https://www.nasa.gov/feed/
+DW · https://rss.dw.com/rdf/rss-en-all
+The New York Times · https://rss.nytimes.com/services/xml/rss/nyt/World.xml
+
+智能搜文
+
+仅在使用者主动搜索时联系相关来源。公开站点使用检索接口取得英语文章节选，标出域名和原文入口。内容权利及许可见各自原文。维基百科和维基新闻文本已节选并整理断句，贡献者与修订信息见来源页。OpenAlex 提供论文索引信息，摘要由各论文作者或出版方提供。独立搜索服务返回摘要，模型根据检索来源生成的内容标为 AI 导读。难度是学习建议。
+Wikimedia · https://en.wikipedia.org/ · https://simple.wikipedia.org/ · https://en.wikinews.org/
+OpenAlex · https://openalex.org/
+KFF Health News · https://kffhealthnews.org/
+TechCrunch · https://techcrunch.com/
+Sportico · https://www.sportico.com/
+Colossal · https://www.thisiscolossal.com/
+History Hit · https://www.historyhit.com/
+NASA · https://www.nasa.gov/
+The 74 · https://www.the74million.org/
+Popular Science · https://www.popsci.com/
+Tavily（可选） · https://docs.tavily.com/
+
+AI 练习
+
+创作、批改、摘词与搜文按需调用使用者配置的服务。AI 可能出现事实或语言错误。分数只供学习参考。口语批改基于本机转写的英文和计时信息，录音不上传。接口、模型、计费与数据处理以所选服务为准。安装包不附带 API Key。
+DeepSeek · https://api-docs.deepseek.com/
+OpenAI · https://developers.openai.com/api/docs/
+阿里云百炼 · https://help.aliyun.com/zh/model-studio/
 
 Windows 版英文自然合成
 Kokoro-82M by hexgrad · Apache 2.0

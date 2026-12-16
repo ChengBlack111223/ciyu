@@ -101,7 +101,7 @@ async function main() {
       for (const k of ['notes', 'starred', 'custom', 'extra', 'errors']) assert.deepEqual(s[k], v1[k], k);
       for (const k of ['name', 'goal', 'batch', 'theme', 'book']) assert.equal(s.prefs[k], v1.prefs[k]);
       assert.equal(s.prefs.radioDaily, true);
-      assert.equal(s.prefs.audio, 'oxford');
+      assert.equal(s.prefs.audio, 'youdao');
       for (const k of ['explore', 'approach']) {
         assert.equal(s.cards[k].relearn, true);
         assert.equal(s.cards[k].hits, 0);

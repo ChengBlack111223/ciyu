@@ -44,6 +44,10 @@ function drill(list) {
   openPractice(0, list);
 }
 function doAction(a, v, el) {
+  if(a.startsWith('coach'))return coachAction(a,el);
+  if(a.startsWith('mine'))return mineAction(a,v);
+  if(a.startsWith('seek'))return seekAction(a,v,el);
+  if(/^ai[A-Z]/.test(a))return studioAction(a,v,el);
   if (a.startsWith('discover')) return discoveryAction(a, v);
   if (a.startsWith('dictate')) return dictateAction(a, v);
   if (a.startsWith('radio')) return radioAction(a, v, el);
@@ -61,6 +65,7 @@ function doAction(a, v, el) {
       'libraryClear',
       'readingStep',
       'readingAmount',
+      'readingNews',
       'topicBoost',
       'readingRadio',
       'readingApply',
@@ -87,6 +92,7 @@ function doAction(a, v, el) {
     [
       'readingTargets',
       'refreshFeed',
+      'shuffleFeed',
       'readHistory',
       'openArticle',
       'otherEdition',
@@ -125,9 +131,10 @@ function doAction(a, v, el) {
       cb();
       break;
     }
+    case 'read':
+      pop(a,v,{mineStrict:!!picked[0]?.strictMode});break;
     case 'guide':
     case 'search':
-    case 'read':
     case 'profile':
     case 'credits':
     case 'settings':
@@ -142,7 +149,7 @@ function doAction(a, v, el) {
       onlineLookup(v);
       break;
     case 'newRemote':
-      editList('', [v + '|'], '在线查词');
+      editList('', [v + '|' + supplementalGloss(v)], '在线查词');
       break;
     case 'clip':
       playClip(+v);
@@ -154,6 +161,12 @@ function doAction(a, v, el) {
       break;
     case 'simulate':
       $('#curveBox').innerHTML = curvePreview(+v);
+      break;
+    case 'checkIn':
+      signToday(v);
+      break;
+    case 'checkStatus':
+      pop('checkStatus', localDay());
       break;
     case 'postcard':
       pop(a, v);
@@ -186,9 +199,7 @@ function doAction(a, v, el) {
       undo();
       break;
     case 'undoLast':
-      study = report.session;
-      view = 'study';
-      undo();
+      undoResult();
       break;
     case 'star':
       toggleStar(v);
@@ -257,10 +268,16 @@ function doAction(a, v, el) {
       break;
     case 'siblingEx':
       stopSpeech();
-      el.closest('.sampleBox').innerHTML = sentenceCard(v, +el.dataset.index);
+      {
+        const box = el.closest('.sampleBox');
+        box.innerHTML = sampleContents(v, +el.dataset.index, box.classList.contains('fullSample'));
+      }
       break;
     case 'findExamples':
       loadExamples(v, el);
+      break;
+    case 'translateSynonym':
+      if (canQuery(v)) translateLine(v, el);
       break;
     case 'translateOrigin':
       translateLine(rootDB.origins[v][0], el);
@@ -296,6 +313,12 @@ function doAction(a, v, el) {
         hint: { key: v, sense: +el.dataset.index },
       });
       break;
+    case 'useAudio': {
+      const u=wordUsage(v);
+      if(u.ex) speakExample(u.ex,el);
+      else speak(u.en,false,{el,sentence:true});
+      break;
+    }
     case 'speak':
     case 'slow':
     case 'example':
@@ -310,6 +333,11 @@ function doAction(a, v, el) {
     case 'today':
       month = a === 'today' ? dayDate(today) : new Date(month.getFullYear(), month.getMonth() + Number(v), 1);
       $('#calendar').innerHTML = calendar();
+      break;
+    case 'resetShelf':
+      bookQuery='';
+      bookFilter='全部';
+      render();
       break;
     case 'bookfilter':
       bookFilter = v;
@@ -425,7 +453,7 @@ function doAction(a, v, el) {
       extract();
       break;
     case 'pickall':
-      picked.forEach((r) => (r.on = v === 'new' ? !card(r.k) : v === 'all'));
+      picked.forEach((r) => (r.on = v === 'new' ? !card(r.k) && !pendingClip(r.k) : v === 'all'));
       $('#candidates').innerHTML = readingWords();
       $('#pickedFooter').innerHTML = readerFooter();
       break;
@@ -464,6 +492,7 @@ function doAction(a, v, el) {
     case 'auto':
     case 'autospeech':
       prefs().auto = !prefs().auto;
+      if(!prefs().auto){clearTimeout(voiceTimer);dropStudySound();}
       save();
       if (a === 'auto') paintPop();
       else {
@@ -476,13 +505,21 @@ function doAction(a, v, el) {
     case 'theme':
       stopSpeech();
       prefs()[a] = v;
+      if(a==='accent'||a==='audio')dropStudySound();
       save();
       theme();
       paintPop();
       redraw();
       break;
+    case 'newsList':
+      pop('newsList');refreshNews();break;
+    case 'newsUpdate':
+      refreshNews(true);break;
+    case 'newsDaily':
+      prefs().newsDaily=!prefs().newsDaily;clearNews();save();paintPop();redraw();break;
     case 'articles':
       prefs().articles = !prefs().articles;
+      clearNews();
       save();
       paintPop();
       redraw();
@@ -684,13 +721,20 @@ function doAction(a, v, el) {
   }
 }
 document.addEventListener('click', (e) => {
-  lastInput = Date.now();
+  lastInput = performance.now();
   let el = e.target.closest('button[data-act]');
   if (el && !el.disabled) doAction(el.dataset.act, el.dataset.v, el);
 });
 document.addEventListener('input', (e) => {
   let t = e.target,
     v = t.value;
+  if(t.id==='talkDraft'&&currentPop()?.type==='aiStudio'){
+    currentPop().transcript=v.slice(0,6500);
+    return editedCoach(currentPop());
+  }
+  if(t.id==='seekQuery')return editSeek(v);
+  if(t.id==='aiDraft')return updateDraft(v);
+  if(t.id==='aiBase')return aiKeyChanged();
   if (t.id === 'heardText' && currentPop()?.type === 'dictation') {
     const item = currentPop();
     item.attempt = v;
@@ -734,6 +778,7 @@ document.addEventListener('input', (e) => {
   }
   if (t.id === 'article') {
     reading = v;
+    resetMining();
     picked = [];
     $('#pickedFooter').innerHTML = '';
     $('#candidates').innerHTML = '';
@@ -742,9 +787,15 @@ document.addEventListener('input', (e) => {
 document.addEventListener('change', (e) => {
   let t = e.target,
     v = t.value;
+  if(t.id==='aiProvider' && currentPop()?.type==='aiSettings' && Object.hasOwn(aiProviders,v)){currentPop().provider=v;paintPop();return;}
+  if(t.id==='seekChannel'&&currentPop()?.type==='seek')return editSeek($('#seekQuery').value,v);
+  if(t.id==='coachAuto' && currentPop()?.type==='aiStudio')currentPop().autoMark=t.checked;
+  if(t.id==='mineStrict' && currentPop()?.type==='read')return setMiningRule(t.checked);
+  if(t.id==='aiTheme' && currentPop()?.type==='aiStudio' && aiTopics[+v])currentPop().topic=+v;
   if (t.id === 'airSeek' && reader?.air) keepAir(reader);
   if (t.id === 'audioSource' && ['online', 'oxford', 'youdao', 'device'].includes(v)) {
     stopSpeech();
+    dropStudySound();
     prefs().audio = v;
     save();
     paintPop();
@@ -786,11 +837,12 @@ dialog.addEventListener('click', (e) => {
   }
 });
 document.addEventListener('keydown', (e) => {
-  lastInput = Date.now();
+  lastInput = performance.now();
   if (!st || e.isComposing || e.keyCode === 229 || e.altKey || e.metaKey || e.ctrlKey || e.repeat) return;
   let k = e.key.toLowerCase(),
     el = e.target;
   if (el.matches('input,textarea,select')) {
+    if(e.key==='Enter' && el.id==='seekQuery' && !e.isComposing){e.preventDefault();return seekAction('seekRun');}
     if (e.key === 'Enter' && el.id === 'webKeyword') {
       e.preventDefault();
       runDiscovery();

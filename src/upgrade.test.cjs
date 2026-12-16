@@ -250,7 +250,7 @@ async function grades() {
   eq(migrated.cards[k].retired, false);
   eq(migrated.cards[w2].relearn, true);
   eq(migrated.cards[w3].relearn, true);
-  eq(migrated.prefs.audio, 'oxford');
+  eq(migrated.prefs.audio, 'youdao');
 }
 
 const feed = () =>
@@ -809,7 +809,7 @@ async function online() {
   ok(!(await saved()).items.some((a) => a.text.includes('<script>')));
   breakWiki = false;
   stage('word pronunciation, explicit Oxford US/UK and failover, morphology, examples and attribution');
-  await fixture({ goal: 1 });
+  await fixture({ goal: 1, audio: 'oxford', audioRevision: 1 });
   await start();
   await click('speak');
   await waitText('.audioSource', '牛津词典 · 美');
@@ -955,7 +955,7 @@ async function online() {
   await click('oralJudge', 1);
   eq((await state()).days[day].spokenOk, 1);
   stage('Continuous listening plays the five displayed words exactly once, in order');
-  await fixture({ articles: false, auto: false });
+  await fixture({ articles: false, auto: false, audio: 'oxford', audioRevision: 1 });
   await nav('lab');
   await click('listenSetup');
   await el('#readParts').selectOption('en');
@@ -967,7 +967,7 @@ async function online() {
   eq(tracksPlayed, firstBook.words.slice(0, 5));
   await click('exitlisten');
   stage('A delayed dictionary switches to another source; stale callbacks stay silent.');
-  await fixture({ auto: false, goal: 2, articles: false });
+  await fixture({ auto: false, goal: 2, articles: false, audio: 'oxford', audioRevision: 1 });
   delayOxford = true;
   await start();
   const at = Date.now();
@@ -1480,7 +1480,7 @@ async function dictationTests() {
 async function passageChecks() {
   stage('Inflected spelling, original sentence, direct speaking and return to selected word');
   await open(true);
-  await fixture({ auto: false, articles: false });
+  await fixture({ auto: false, articles: false, audio: 'oxford', audioRevision: 1 });
   const choose = async (id, q) => {
     await click('readingCenter');
     await el('#readingSearch').fill(q);

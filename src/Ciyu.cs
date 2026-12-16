@@ -13,10 +13,11 @@ using System.Speech.Synthesis;
 using System.Threading.Tasks;
 using Microsoft.Web.WebView2.WinForms;
 using Microsoft.Web.WebView2.Core;
+[assembly:System.Runtime.Versioning.TargetFramework(".NETFramework,Version=v4.8")]
 [assembly:AssemblyTitle("词屿 · 英语单词")]
 [assembly:AssemblyProduct("词屿")]
 [assembly:AssemblyDescription("词书学习与个性化间隔复习")]
-[assembly:AssemblyVersion("2.0.0.0")]
+[assembly:AssemblyVersion("2.4.0.0")]
 namespace Ciyu {
  static class Launcher {
 #if CHECK
@@ -100,6 +101,7 @@ namespace Ciyu {
   const string Origin="https://ciyu.local/";
   const string Page=Origin+"index.html";
   VoiceBridge narrator;
+  OnlineServices online;
   void VoiceResult(string result){
    if(IsDisposed||Disposing||!IsHandleCreated)return;
    try{
@@ -116,9 +118,21 @@ namespace Ciyu {
   bool SafeExternal(string s){
    Uri u;
    if(!Uri.TryCreate(s,UriKind.Absolute,out u)||u.Scheme!="https"||!u.IsDefaultPort)return false;
-   return u.Host=="learningenglish.voanews.com"||u.Host=="en.wiktionary.org"||u.Host=="simple.wiktionary.org"||u.Host=="commons.wikimedia.org"||u.Host=="creativecommons.org"||u.Host=="dictionaryapi.dev"||
+   if(!String.IsNullOrEmpty(u.UserInfo))return false;
+   return OnlineServices.ArticleHost(u.Host)||u.Host=="learningenglish.voanews.com"||u.Host=="en.wiktionary.org"||u.Host=="simple.wiktionary.org"||u.Host=="commons.wikimedia.org"||u.Host=="creativecommons.org"||u.Host=="dictionaryapi.dev"||
     u.Host=="simple.wikipedia.org"||u.Host=="en.wikipedia.org"||u.Host=="dictionary.cambridge.org"||
-    u.Host=="www.oxfordlearnersdictionaries.com"||u.Host=="tatoeba.org"||u.Host=="www.manythings.org";
+    u.Host=="www.oxfordlearnersdictionaries.com"||u.Host=="tatoeba.org"||u.Host=="www.manythings.org"||
+    UserReadingLink(u,s);
+  }
+  // Only evaluated for an actual click in the bundled document. No web search
+  // result is fetched with user credentials or opened inside this application.
+  static bool UserReadingLink(Uri u,string href){
+   string host=u.IdnHost.ToLowerInvariant();
+   if(href.Length>1800||u.IsLoopback||u.HostNameType!=UriHostNameType.Dns ||
+      !host.Contains(".")||host.EndsWith(".")||host.Length>253)return false;
+   foreach(string tail in new[]{".local",".localhost",".home",".lan",".internal",".corp",".test",".invalid",".onion",".arpa"})
+    if(host.EndsWith(tail,StringComparison.Ordinal))return false;
+   return System.Text.RegularExpressions.Regex.IsMatch(host,@"\A[a-z0-9.-]+\.[a-z][a-z0-9-]+\z");
   }
   public Island(){
    Text="词屿 · 英语单词";
@@ -160,7 +174,7 @@ namespace Ciyu {
     core.NavigationStarting+=(s,e)=>{e.Cancel=e.Uri.Split('#')[0]!=Page;};
     core.NewWindowRequested+=(s,e)=>{
      e.Handled=true;
-     if(SafeExternal(e.Uri)&&e.IsUserInitiated){
+     if(e.IsUserInitiated&&core.Source.Split('#')[0]==Page&&SafeExternal(e.Uri)){
 #if !CHECK
       try{Process.Start(new ProcessStartInfo(e.Uri){UseShellExecute=true});}catch{}
 #endif
@@ -308,6 +322,11 @@ namespace Ciyu {
   void MessageFromApp(object sender,CoreWebView2WebMessageReceivedEventArgs e){
    if(e.Source.Split('#')[0]!=Page)return;
    string msg=e.TryGetWebMessageAsString();
+   if(msg!=null&&msg.StartsWith("service ",StringComparison.Ordinal)){
+    if(online==null)online=new OnlineServices(VoiceResult);
+    online.Receive(msg.Substring(8));
+    return;
+   }
    try{
     if(msg=="micRequest")micUntil=DateTime.UtcNow.AddSeconds(10);
     if(msg=="micClosed")micUntil=DateTime.MinValue;
@@ -329,9 +348,116 @@ namespace Ciyu {
   protected override void OnFormClosed(FormClosedEventArgs e){
    if(speaker!=null){speaker.SpeakAsyncCancelAll();speaker.Dispose();}
    if(narrator!=null)narrator.Dispose();
+   if(online!=null)online.Dispose();
    StopPlaylist();web.Dispose();base.OnFormClosed(e);
   }
 #if CHECK
+  async Task WaitForCondition(string condition,int count){
+   for(int n=0;n<count;n++){
+    if(await web.ExecuteScriptAsync("Boolean("+condition+")")=="true")return;
+    await Task.Delay(120);
+   }
+   throw new InvalidDataException("Timeout at "+condition);
+  }
+  async Task VerifyOnline(){
+   string file=Path.Combine(Launcher.Folder,"ai-credential.bin");
+   if(File.Exists(file)){
+    await web.ExecuteScriptAsync("document.querySelector('[data-act=settings]').click()");
+    await WaitForCondition("document.querySelector('.aiSettingEntry').textContent.includes('自定义')",25);
+    await web.ExecuteScriptAsync("document.querySelector('.aiSettingEntry').click()");
+    await WaitForCondition("document.querySelector('#aiToken')?.value===''&&document.querySelector('#aiRemember').checked",15);
+    await web.ExecuteScriptAsync("document.querySelector('[data-act=aiForget]').click();document.querySelector('[data-act=confirm]').click()");
+    await WaitForCondition("document.querySelector('#aiToken')&&!document.querySelector('[data-act=aiForget]')",20);
+    if(File.Exists(file))throw new InvalidDataException("Credential did not clear.");
+    Launcher.Log("Encryption restore and removal verified");return;
+   }
+   try {await WaitForCondition("document.querySelector('.newsCap')",200);}catch(InvalidDataException){
+     Launcher.Log("No reachable news in this run");
+   }
+   Launcher.Log("News "+await web.ExecuteScriptAsync(@"(()=>{
+     const items=JSON.parse(localStorage.getItem('Ciyu.news.v1'))?.items||[];
+     return [items.length,Array.from(new Set(items.map(v=>v.publisher))),document.querySelector('.newsCap')?.textContent];
+   })()"));
+   await web.ExecuteScriptAsync(@"(()=>{
+    const q=s=>document.querySelector(s),click=s=>q(s).click();
+    click('[data-act=settings]');click('.aiSettingEntry');
+    q('#aiProvider').value='custom';q('#aiProvider').dispatchEvent(new Event('change',{bubbles:true}));
+    q('#aiModel').value='check';q('#aiBase').value='https://exercise.invalid/v1';
+    q('#aiToken').value='test-credential-for-check';q('#aiRemember').checked=true;
+    click('[data-act=aiSave]');
+   })()");
+   await WaitForCondition("document.querySelector('.aiSettingEntry')?.textContent.includes('自定义')",25);
+   if(!File.Exists(file)||Encoding.UTF8.GetString(File.ReadAllBytes(file)).Contains("test-credential-for-check"))
+    throw new InvalidDataException("Credential encryption missing");
+   await web.ExecuteScriptAsync(@"(()=>{
+     const q=s=>document.querySelector(s),click=s=>q(s).click();
+     click('#pop [data-act=close]');click('[data-act=plan]');
+     q('#goal').value='1';click('[data-act=savePlan]');click('.primary.start');
+   })()");
+   try{await WaitForCondition("document.querySelector('.audioSource')?.textContent.includes('有道词典 ·')",42);}catch(InvalidDataException){}
+   Launcher.Log("Dictionary "+await web.ExecuteScriptAsync("document.querySelector('.audioSource')?.textContent"));
+   await web.ExecuteScriptAsync(@"(()=>{
+     const q=s=>document.querySelector(s),click=s=>q(s).click();
+     click('.revealbtn');click('.rate.green');click('.resultCreate');
+     click('#pop [data-act=aiGenerate][data-v=all]');
+   })()");
+   await WaitForCondition("document.querySelectorAll('.createTabs i').length===3",30);
+   string result=await web.ExecuteScriptAsync(@"(()=>{
+    const state=JSON.parse(localStorage.getItem('Ciyu.v1'));
+    const entry=Object.values(state.creations)[0];
+    return entry.article.keys[0]==='explore'&&!!entry.writing&&!!entry.speaking&&
+      !JSON.stringify(state).includes('test-credential-for-check')&&!JSON.stringify(state).includes('exercise.invalid');
+   })()");
+   if(result!="true")throw new InvalidDataException("Incorrect selected words or saved credentials");
+   Launcher.Log("Generated all 3 exercises with test-only endpoint. No secret in progress.");
+  }
+  // Dedicated, isolated WebView2 test. Only the public topic index goes
+  // online; the CHECK-only handler supplies all model responses.
+  async Task VerifyStudio(){
+   await VerifyOnline();
+   await web.ExecuteScriptAsync(@"(()=>{
+    window.qaClick=s=>document.querySelector(s).click();
+    window.qaSet=(s,v,e='input')=>{const q=document.querySelector(s);q.value=v;q.dispatchEvent(new Event(e,{bubbles:true}));};
+    qaClick('[data-act=aiMode][data-v=writing]');
+    qaSet('#aiDraft','I wants to explore the park with my best friend this week.');
+    qaClick('[data-act=coachGrade]');
+   })()");
+   await WaitForCondition("document.querySelector('.markHead')?.innerText.includes('82')&&document.querySelector('.markEdit')&&document.querySelector('.markUse')",40);
+   await web.ExecuteScriptAsync("qaClick('[data-act=coachModel]')");
+   await WaitForCondition("document.querySelector('.coachExample')?.textContent.includes('The Park')",30);
+   await web.ExecuteScriptAsync(@"(()=>{
+    qaClick('[data-act=aiMode][data-v=speaking]');qaSet('#talkDraft','I like to explore new places on holiday.');
+    qaClick('[data-act=coachGrade]');
+   })()");
+   await WaitForCondition("document.querySelector('.markHead')?.textContent.includes('口语反馈')",30);
+   await web.ExecuteScriptAsync(@"(()=>{
+    qaClick('#pop [data-act=close]');qaClick('.results [data-act=nav]');qaClick('[data-act=nav][data-v=lab]');
+    qaClick('.labSkills [data-act=read]');
+    qaSet('#article','We explored the park with a friend and found a lovely place for a picnic.');
+    qaClick('[data-act=mineRun]');
+   })()");
+   await WaitForCondition("document.querySelector('[data-pick=explore]')&&document.querySelector('.mineItem mark')?.textContent==='explored'",40);
+   Launcher.Log("Native composition, spoken grading, sample and contextual extraction verified.");
+   await web.ExecuteScriptAsync(@"(()=>{
+     qaClick('#pop [data-act=close]');qaClick('.labSkills [data-act=seekOpen]');
+     qaSet('#seekChannel','free','change');qaSet('#seekQuery','人工智能');qaClick('[data-act=seekRun]');
+   })()");
+   await WaitForCondition("!document.querySelector('.seekLoading')",145);
+   Launcher.Log("Public index "+await web.ExecuteScriptAsync("JSON.stringify(Array.from(document.querySelectorAll('.seekCard .seekSource a'),a=>a.host))"));
+   if(await web.ExecuteScriptAsync("document.querySelectorAll('.seekCard').length>0")!="true")
+     Launcher.Log("Public sources unavailable");
+   foreach(string provider in new[]{"openai","qwen"}){
+    await web.ExecuteScriptAsync("qaClick('#pop [data-act=aiSettings]');qaSet('#aiProvider','"+provider+"','change');qaSet('#aiToken','test-web-credential-for-check');qaClick('#pop [data-act=aiSave]')");
+    await WaitForCondition("document.querySelector('#seekChannel option[value=hosted]')",30);
+    await web.ExecuteScriptAsync("qaSet('#seekChannel','hosted','change');qaSet('#seekQuery','astronomy');qaClick('[data-act=seekRun]')");
+    await WaitForCondition("document.querySelector('.seekCard .seekSource a')?.host==='www.nasa.gov'&&document.querySelector('.seekCard')?.textContent.includes('AI 导读')",45);
+    Launcher.Log("Native hosted source projection verified for "+provider);
+   }
+   await web.ExecuteScriptAsync("qaClick('[data-act=seekRead]');qaClick('.readSource [data-act=readingPin]');qaClick('[data-act=markRead]');");
+   await WaitForCondition("Object.keys(JSON.parse(localStorage.getItem('Ciyu.v1')).webArticles).some(id=>id.startsWith('web-'))",25);
+   if(await web.ExecuteScriptAsync("JSON.stringify(localStorage).includes('credential-for-check')")!="false")throw new InvalidDataException("Unexpected credential");
+   Launcher.Log("Saved reading and profile boundary verified.");
+  }
   async Task VerifyRadio(){
    var start=@"(()=>{
      document.querySelector('[data-act=radioList]').click();
@@ -399,6 +525,39 @@ namespace Ciyu {
     await Task.Delay(550);
     using(var output=File.Create(Path.Combine(Launcher.Folder,"host.png"))){
       await web.CoreWebView2.CapturePreviewAsync(CoreWebView2CapturePreviewImageFormat.Png,output);
+    }
+    if(File.Exists(Path.Combine(Launcher.Folder,"studio-only"))){
+     await VerifyStudio();
+     Launcher.Log("Finished");Close();return;
+    }
+    if(File.Exists(Path.Combine(Launcher.Folder,"service-only"))){
+     await VerifyOnline();
+     Launcher.Log("Finished");Close();return;
+    }
+    if(File.Exists(Path.Combine(Launcher.Folder,"checkin-only"))){
+     string result=await web.ExecuteScriptAsync(@"(()=>{
+       const q=s=>document.querySelector(s), click=s=>q(s).click();
+       const day=q('.checkEntry').dataset.v;
+       if (!q('#warning').hidden) return false;
+       const done=()=>q('.checkEntry.signed') && !!q('.calday.now.done') &&
+         !!JSON.parse(localStorage.getItem('Ciyu.v1')).days[day].checkIn;
+       if (done()) return 'restored';
+       if (!q('.checkEntry.locked') || q('[data-act=checkIn]')) return false;
+       click('[data-act=plan]'); q('#goal').value='1'; click('[data-act=savePlan]');
+       click('.primary.start'); click('.revealbtn'); click('.rate.amber');
+       click('.revealbtn'); click('.rate.green'); click('[data-act=leave]');
+       if (!q('.checkEntry.locked') || !q('.resumeReview')) return false;
+       click('.primary.start'); click('.revealbtn'); click('.rate.green');
+       click('.results [data-act=checkIn]');
+       if (q('#dlgtitle').textContent!=='签到成功') return false;
+       click('#pop [data-act=close]'); click('.results [data-act=nav]');
+       return done() ? 'signed' : false;
+     })()");
+     await Task.Delay(650);
+     Launcher.Log("CheckIn "+result);
+     if(result!="\"signed\""&&result!="\"restored\"")throw new InvalidDataException("Invalid check-in.");
+     Launcher.Log("Finished");
+     Close();return;
     }
     if(File.Exists(Path.Combine(Launcher.Folder,"migration-only"))){
      string upgrade=await web.ExecuteScriptAsync(@"(()=>{

@@ -28,7 +28,7 @@ function validPin(pin) {
   if (!pin || !text(pin.text, 700) || !pin.text.trim() || !n(pin.at)) return false;
   if (pin.type === 'local') return true;
   if (pin.type === 'read')
-    return /^(en|simple|voa)-[0-9]{1,12}$/.test(pin.id) && n(pin.rev) && text(pin.title, 180) && text(pin.surface, 100);
+    return /^(en|simple|voa|news|ai|web)-[0-9]{1,12}$/.test(pin.id) && n(pin.rev) && text(pin.title, 180) && text(pin.surface, 100);
   return ['wiki', 'free'].includes(pin.type) && text(pin.license, 80) && validPinLicense(pin.url);
 }
 function savedExcerpt(k) {

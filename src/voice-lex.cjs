@@ -97,6 +97,13 @@ function gapEntries(dict, entries, uk) {
     const p = cmuTokens(ipa, uk);
     if (/^[AIOQWYaiuæɑɒɔəɛɜɪʊʌᵻbdfhjklmnpstvwzðŋɡɹɾʃʊʒʤʧθᵊˌˈː]+$/.test(p)) assign(k, p);
   }
+  // Course examples contain names and technical terms outside the base
+  // pronunciation model. Never replace a curated pronunciation with a guess.
+  for (const [k, pair] of Object.entries(require('./course-voice.json'))) {
+    if (dict[k]) continue;
+    const p = toTokens(pair[uk ? 1 : 0], uk);
+    if (/^[AIOQWYaiuæɑɒɔəɛɜɪʊʌᵻbdfhjklmnpstvwzðŋɡɹɾʃʊʒʤʧθᵊˌˈː]+$/.test(p)) assign(k,p);
+  }
   for (const [k, both] of Object.entries({
     marie: ['məɹˈi', 'məɹˈiː'],
     leon: ['lˈiɑn', 'lˈiːɒn'],

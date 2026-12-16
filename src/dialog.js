@@ -16,13 +16,16 @@ function pop(type, value = '', opts = {}) {
     currentPop().scroll = $('#inside').scrollTop;
     currentPop().restoreEl = document.activeElement;
   }
+  if(currentPop()?.type==='aiStudio'){flushDraft(currentPop());stopAnswer(currentPop());}
   overlay.push({ type, value, ...opts });
   paintPop();
 }
 function popBack() {
   stopSpeech();
   remoteStop();
+  leaveCreation(currentPop());
   endDiscovery(currentPop());
+  closeReadingTool(currentPop());
   overlay.pop();
   if (overlay.length) paintPop(true);
   else closeAll();
@@ -34,7 +37,7 @@ function closeAll() {
     document.body.classList.remove('locked');
     $('#inside').innerHTML = '';
   }
-  for (const o of overlay) endDiscovery(o);
+  for (const o of overlay){leaveCreation(o);endDiscovery(o);closeReadingTool(o);}
   overlay = [];
   remoteStop();
 }
@@ -48,6 +51,10 @@ function paintPop(back = false) {
     size = '',
     focus = '';
   switch (o.type) {
+    case 'aiSettings': t='AI 服务与密钥'; body=serviceForm(o);break;
+    case 'aiStudio': t='AI 创作'; body=studioPanel(o);size='wide';break;
+    case 'newsList':
+      t='时事新闻';body=newsPanel();size='wide';break;
     case 'pronGuide':
       t = '发音要点';
       body = ipaPage(o);
@@ -127,6 +134,10 @@ function paintPop(back = false) {
       t = '我的小岛';
       body = profile();
       break;
+    case 'checkStatus':
+      t = o.success ? '签到成功' : checkedIn(dayStats()) ? '签到记录' : '每日签到';
+      body = checkPanel(o.success);
+      break;
     case 'date': {
       t = shortDate(dayDate(v)) + ' · 星期' + '日一二三四五六'[dayDate(v).getDay()];
       let d = dayStats(v),
@@ -136,8 +147,8 @@ function paintPop(back = false) {
             : Object.keys(st.cards).filter(
                 (k) => !card(k).retired && !pendingClip(k) && localDay(card(k).due) === v && v > localDay(),
               );
-      body = `${v <= localDay() ? summary(d) : ''}${d.keys.length ? '<h3 class="spaced">当天学过</h3>' + wordRows(d.keys) : v <= localDay() && !d.readings?.length ? '<p class="hint">这一天还没有学习记录。</p>' : ''}${readingRows(d, v)}
-  ${due.length ? `<div class="apart spaced"><h3>计划复习 · ${due.length} 词</h3>${v === localDay() && tasks().due.length ? btn('begin', 'due', '开始复习', 'link') : ''}</div>${wordRows(due)}` : v > localDay() ? '<p class="hint">这一天暂时没有安排复习。</p>' : ''}`;
+      body = `${dayCheckLine(v, d)}${v <= localDay() ? summary(d) : ''}${d.keys.length ? dayWordLists(d) : v <= localDay() && !d.readings?.length ? '<p class="hint">这一天还没有学习记录。</p>' : ''}${creationStrip(v)}${readingRows(d, v)}
+  ${due.length ? `<div class="apart spaced"><h3>计划复习 · ${due.length} 词</h3>${v === localDay() && tasks().due.length ? btn('begin', 'due', '开始复习', 'link') : ''}</div>${v===localDay()?reviewOrigins(due):''}${wordRows(due)}` : v > localDay() ? '<p class="hint">这一天暂时没有安排复习。</p>' : ''}`;
       break;
     }
     case 'scheduleInfo':
@@ -147,7 +158,7 @@ function paintPop(back = false) {
     case 'online':
       t = '在线词典';
       size = 'wide';
-      body = `<h2 class="onlinehead">${esc(v)}${speakBtn(v, 'round')}</h2><div id="onlineBody"><div class="waiting">正在查询词典…</div></div>`;
+      body = `<h2 class="onlinehead">${esc(v)}${speakBtn(v, 'round')}</h2>${shortDefinition(v)}<div id="onlineBody"><div class="waiting">正在查询词典…</div></div>`;
       break;
     case 'listenSetup':
       t = '播放设置';
@@ -161,6 +172,7 @@ function paintPop(back = false) {
       t = quizInfo(practiceMode)[0];
       body = practiceSetup(o);
       break;
+    case 'seek': t='AI 智能搜文'; body=seekPanel(o);size='xwide';focus='#seekQuery';break;
     case 'read':
       t = '阅读摘词';
       size = 'xwide';
@@ -183,7 +195,7 @@ function paintPop(back = false) {
       break;
     case 'credits':
       t = '关于词屿';
-      body = `<div class="about"><img width="54" src="${IMG.logo}" alt=""><div><h2>词屿</h2><span>2.0 · ${desk ? 'Windows 桌面版' : '便携网页版'} · ${fmt(searchKeys.length)} 词</span></div></div><p class="copy">词书由开放词典标签和主题词表整理。多义词的例句可能只涉及其中一个含义，重要用法请对照在线词典。词书、录音和例句的来源见下方。</p><pre class="licenses">${esc(NOTICES)}</pre>`;
+      body = `<div class="about"><img width="54" src="${IMG.logo}" alt=""><div><h2>词屿</h2><span>2.4 · ${desk ? 'Windows 桌面版' : '便携网页版'} · ${fmt(searchKeys.length)} 词</span></div></div><p class="copy">内置 28 本词书，跨书共享进度。部分释义、例句和翻译有 AI 辅助整理，专业用法请对照原文或词典。词书、录音和例句的来源见下方。</p><pre class="licenses">${esc(NOTICES)}</pre>`;
       size = 'wide';
       break;
   }
@@ -211,6 +223,11 @@ function wordRows(keys) {
     (keys.length > 200 ? '<div class="hint">仅预览前 200 个单词。</div>' : '')
   );
 }
+function shortDefinition(k, search=false) {
+  const zh = supplementalGloss(k);
+  if (!zh) return '';
+  return `<div class="shortDefinition"><div>${search ? '<b lang="en">'+esc(k)+'</b> ' : ''}<span>${esc(zh)}</span><small>ECDICT 简释</small></div>${btn('newRemote',k,I('BookPlus',15)+'加入词书','textlink','补充或修改释义后保存到词书')}</div>`;
+}
 function searchBlock(q) {
   if (!normalize(q)) {
     let recent = st.recent.filter(known);
@@ -219,7 +236,7 @@ function searchBlock(q) {
   let k = normalize(q),
     m = matchWords(k, searchKeys, 40);
   if (formsIndex[k]) m = uniq([formsIndex[k], ...m]);
-  return `<div class="apart spaced"><span class="secondary">${m.length ? '本地词典' : '没有匹配的本地词条'}</span>${canQuery(k) ? btn('online', k, I('Globe2', 16) + '联网查词', 'link') : ''}</div>${m.length ? wordRows(m) : '<p class="hint">试试英文原形，也可以在自建词书时补充释义。</p>'}`;
+  return `${shortDefinition(k,true)}<div class="apart spaced"><span class="secondary">${m.length ? '本地词典' : supplementalGloss(k)?'查看更多英文释义':'没有匹配的本地词条'}</span>${canQuery(k) ? btn('online', k, I('Globe2', 16) + '联网查词', 'link') : ''}</div>${m.length ? wordRows(m) : supplementalGloss(k)?'':'<p class="hint">试试英文原形，也可以在自建词书时补充释义。</p>'}`;
 }
 const chips = (keys) => `<div class="chips">${keys.map((k) => btn('detail', k, esc(W(k)))).join('')}</div>`;
 const credit = (ex) =>
@@ -236,6 +253,18 @@ function pronunciation(k) {
       preferredSense(k)?.clip?.accent ||
       (r[1] && r[2] ? (prefs().accent === 'uk' ? '英' : '美') : r[1] ? '美' : r[2] ? '英' : '');
   return `<div class="pronline">${txt ? '<span class="tiny">' + txt + '</span>' : ''}<span class="phon">${esc(IPA(k))}</span>${speakBtn(k, 'round', 18)}${iconBtn('slow', k, 'Turtle', '慢速朗读', 'slow', 19)}${soundStatus()}</div>`;
+}
+function otherSenses(k) {
+  if(st.extra[k]) return '';
+  const current = courseSense(k);
+  const rows = [];
+  if(current && DB[k][3]!==current.zh) rows.push(['词典释义',DB[k][3].split('\n').slice(0,2).join('；')]);
+  for(const id of bookIndex[k] || []){
+    const sense=rootDB.courseSenses?.[id+'/'+k];
+    if(sense && sense!==current && sense.zh!==mean(k) && !rows.some(([,text])=>text===sense.zh))rows.push([book(id).title,sense.zh,sense.examples[0]]);
+  }
+  if(!rows.length) return '';
+  return `<details class="courseRelated"><summary>对照其他词义 · ${rows.length}</summary>${rows.map(([label,zh,ex])=>`<div><b>${esc(label)}</b>${esc(zh)}${ex?`<span lang="en">${highlight(ex,k)}</span><p>${esc(ex[1])}</p>`:''}</div>`).join('')}</details>`;
 }
 function definitions(k, full = false) {
   const r = data(k),
@@ -255,13 +284,15 @@ function definitions(k, full = false) {
     let [code, w] = part.split(':');
     if (labels[code] && w && w !== k) (forms[w] ??= []).push(labels[code]);
   }
-  return `${contextAudioTag(preferredSense(k))}<div class="meanings">${mean(k)
+  const sense=courseSense(k);
+  return `${contextAudioTag(preferredSense(k))}${sense?'<div class="courseUsage">'+I('BookOpen',15)+esc(book(sense.id).title)+' · 本书义</div>':''}<div class="meanings">${mean(k)
     .split('\n')
     .map((v) => '<div>' + formatDef(v) + '</div>')
     .join('')}</div>
+ ${full ? otherSenses(k) : ''}
  ${sampleBox(k, full)}
  ${morphology(k, full)}
- ${r[6] ? `<div class="phrase"><span>搭配</span>${esc(r[6])}</div>` : ''}
+ ${!full && r[6] && !sense ? `<div class="phrase"><span>搭配</span>${esc(r[6])}</div>` : ''}
  ${!ex && r[7] ? '<div class="gloss">' + esc(r[7]) + '</div>' : ''}
  ${st.notes[k] ? btn('note', k, I('PencilLine', 16) + esc(st.notes[k]), 'mynote') : ''}
  ${
@@ -281,7 +312,7 @@ function definitions(k, full = false) {
 }
 function details(k) {
   let c = card(k);
-  return `<div class="apart"><h2 class="detailword">${esc(W(k))}</h2><div class="row">${iconBtn('note', k, 'PencilLine', '写笔记')}${starBtn(k)}</div></div>
+  return `<div class="apart detailHeader${W(k).length > 16 ? ' wideTerm' : ''}"><h2 class="detailword">${esc(W(k))}</h2><div class="row">${iconBtn('note', k, 'PencilLine', '写笔记')}${starBtn(k)}</div></div>
  ${pronunciation(k)}${extraPronunciation(k)}<div class="tags">${(bookIndex[k] || [])
    .slice(0, 7)
    .map((id) => '<span class="tag">' + esc(book(id).code) + '</span>')
@@ -301,12 +332,18 @@ function profile() {
   return `<div class="avatarselect">${[4, 5, 0, 1, 2, 3].map((i) => btn('chooseAvatar', i, art(i), prefs().avatar === i ? 'selected' : '', '头像 ' + (i + 1))).join('')}</div><label class="field">昵称<input maxlength="12" id="nickname" value="${esc(prefs().name)}"></label>
  <div class="numbers">${stat('连续学习', streak(), ' 天')}${stat('已学', Object.keys(st.cards).length, ' 词')}${stat('收藏', poolFor('starred').length, ' 词')}</div>${btn('saveProfile', '', '保存资料', 'primary fill')}${album(true)}`;
 }
+function dayWordLists(d) {
+  const seen = new Set([...d.newKeys,...d.reviewKeys]);
+  const part = (title, list) => list.length ? '<h3 class="spaced">'+title+' · '+list.length+' 词</h3>'+wordRows(list) : '';
+  return part('当天学过的新词',d.newKeys)+part('当天复习的旧词',d.reviewKeys)+part('练习与其他记录',d.keys.filter(k=>!seen.has(k)));
+}
 function settings() {
   return `<div class="settingline"><b>外观</b>${tabs('theme', prefs().theme, [
     ['light', '浅色'],
     ['dark', '深色'],
     ['auto', '跟随系统'],
   ])}</div>
+ ${aiSettingsRow()}
  <div class="settingline"><b>学习时自动读词</b>${btn('auto', '', `<i></i>`, 'toggle' + (prefs().auto ? ' checked' : ''), '自动读词', 'role="switch" aria-checked="' + prefs().auto + '"')}</div>
  <div class="settingline"><b>首选发音</b>${tabs('accent', prefs().accent, [
    ['us', '美式'],
@@ -314,9 +351,9 @@ function settings() {
  ])}</div>
  <div class="settingline"><b>朗读语速</b><div class="row">${btn('testvoice', '', I('Volume2', 16) + '试听', 'link')}<select aria-label="朗读语速" id="speed">${[0.7, 0.85, 1, 1.15, 1.3].map((n) => '<option ' + (n === prefs().speed ? 'selected' : '') + ' value="' + n + '">' + n + ' ×</option>').join('')}</select></div></div>
  <label class="settingline"><b>发音来源</b><select id="audioSource" aria-label="发音来源">${[
+   ['youdao', '有道词典优先'],
    ['oxford', '牛津词典优先'],
    ['online', 'Google 词典优先'],
-   ['youdao', '有道词典优先'],
    ['device', '仅设备语音'],
  ]
    .map(([k, t]) => `<option value="${k}" ${prefs().audio === k ? 'selected' : ''}>${t}</option>`)
@@ -326,14 +363,16 @@ function settings() {
  <div class="voiceNote">${soundStatus()}
  <p class="hint">${prefs().audio === 'device' ? '仅用本机声音和内置原声，不发送朗读请求。' : prefs().humanFirst ? '有真人录音时先播原声，包括 Tatoeba 例句和 VOA 摘句。' : '例句默认使用合成声音，可在例句列表选听真人版。'}${desk ? '切换首选发音可选英美声线，适用于合成例句和文章。' : ''}</p>
  <details class="source"><summary>声音来源与隐私</summary>
- <p>单词默认先查牛津词典，缺音时尝试 Google 词典和有道。多音词的分义录音按旁注标明口音。${desk ? 'Heart、Michael、Emma 和 George 由本机合成，首次生成需稍等。' : ''}合成失败时会按设置尝试其他声音。选用网络音源时，会发送所读的单词或句子，包括自建内容。选择「仅设备语音」可关闭朗读联网请求。</p></details></div>
+ <p>单词默认先播有道词典，加载过慢或缺音时自动尝试 Google 和牛津词典。多音词的分义录音按旁注标明口音。${desk ? 'Heart、Michael、Emma 和 George 由本机合成，首次生成需稍等。' : ''}合成失败时会按设置尝试其他声音。选用网络音源时，会发送所读的单词或句子，包括自建内容。选择「仅设备语音」可关闭朗读联网请求。</p></details></div>
  <div class="settingline"><b>每日阅读联网更新</b>${btn('articles', '', '<i></i>', 'toggle' + (prefs().articles ? ' checked' : ''), '联网更新每日阅读', 'role="switch" aria-checked="' + prefs().articles + '"')}</div>
+ <div class="settingline"><b>时事新闻推荐</b>${btn('newsDaily', '', '<i></i>', 'toggle' + (prefs().newsDaily ? ' checked' : ''), '时事新闻推荐', 'role="switch" aria-checked="' + prefs().newsDaily + '"')}</div>
+ <p class="hint">启用联网更新后，自动从公开订阅选取近期英文新闻。新闻不使用 AI，也不发送你的词书或学习记录。</p>
  ${btn('plan', '', I('SlidersHorizontal', 18) + '学习计划<span>' + prefs().goal + ' 词 / 天</span>' + I('ChevronRight', 16), 'settingline')}
  ${btn('scheduleInfo', '', I('History', 18) + '复习安排<span></span>' + I('ChevronRight', 16), 'settingline')}
  <h3 class="spaced">数据管理</h3><p class="hint">进度保存在${desk ? '本机的词屿数据目录' : '当前浏览器中'}。更换设备、浏览器或版本前，请先导出备份。在线查词只提交正在查询的词。</p>
  <div class="row backbuttons">${btn('backup', '', I('Download', 17) + '导出备份', 'outline')}${btn('restore', '', I('Upload', 17) + '恢复备份', 'outline')}<input hidden type="file" id="backupfile" accept=".json"></div>
  ${btn('guide', '', I('BookOpen', 17) + '使用指南与快捷键<span></span>' + I('ChevronRight', 16), 'settingline')}
- ${btn('credits', '', I('Info', 17) + '关于词屿与数据来源<span>2.0</span>' + I('ChevronRight', 16), 'settingline')}`;
+ ${btn('credits', '', I('Info', 17) + '关于词屿与数据来源<span>2.1</span>' + I('ChevronRight', 16), 'settingline')}`;
 }
 function planForm() {
   return `<div class="currentline">${cover(book(), true)}<div><h3>${esc(book().title)}</h3><span class="hint">剩余 ${fmt(book().words.length - countBook(book()))} 词</span></div>${btn('nav', 'books', '切换词书', 'link')}</div>
@@ -371,10 +410,32 @@ function estimate(goal) {
     ? '按当前进度，约 ' + Math.ceil(n / goal) + ' 天学完剩余新词。'
     : '可输入 0 至 200 的整数。设为 0 时只安排复习。';
 }
+function reviewOrigins(keys,day=localDay()){
+  if(!keys.length)return '';
+  const groups = new Map();
+  for(const k of keys){
+    const c=card(k);
+    if(!c||c.retired)continue;
+    const start=localDay(c.first);
+    const item=groups.get(start)||{n:0,late:0};
+    item.n++;
+    if(c.due&&localDay(c.due)<day)item.late++;
+    groups.set(start,item);
+  }
+  if(!groups.size)return '';
+  const dates=[...groups.keys()].sort((a,b)=>b.localeCompare(a));
+  const row=(d)=>{
+    const item=groups.get(d);
+    const age=ordinal(day)-ordinal(d);
+    const label=age===0?'今天初学':age===1?'昨天初学':d.replaceAll('-','/')+' 初学';
+    return `<div class="apart"><span>${label}</span><span>${item.late?'<small>含逾期 '+item.late+' 词</small>':''}<b>${fmt(item.n)} 词</b></span></div>`;
+  };
+  return `<div class="reviewOrigins"><h4>待复习的词来自哪天</h4>${dates.slice(0,4).map(row).join('')}${dates.length>4?'<details><summary>另有 '+(dates.length-4)+' 个初学日</summary>'+dates.slice(4).map(row).join('')+'</details>':''}<p class="hint">所有词书一起排期。到期复习与当天重学都会保留，不占每日新词名额。</p></div>`;
+}
 function scheduleInfo() {
-  const due = tasks().due.length;
+  const queue=tasks().due, due = queue.length;
   return `<div class="apart"><h3>当前到期 ${due} 词</h3>${due ? btn('begin', 'due', '开始复习', 'link') : ''}</div>
- ${forecast()}<h3 class="spaced">遗忘曲线与间隔复习</h3>
+ ${reviewOrigins(queue)}${forecast()}<h3 class="spaced">遗忘曲线与间隔复习</h3>
  <p class="copy">点「遗忘」或「模糊」后，这个词会在本组反复出现，直到连续点两次「认识」。中途再选「遗忘」或「模糊」会重新计数。退出后仍保留重学进度。点「熟悉」会永久免学，可到单词本恢复。</p>
  <div id="curveBox">${curvePreview()}</div><div class="steps">${STAGES.slice(0, 7)
    .map((n) => '<span>' + n + ' 天</span>')
@@ -474,44 +535,6 @@ function saveBook() {
     );
   else finish();
 }
-function readingForm() {
-  return `<p class="copy">粘贴一段英文，点选想学的词。文章只在本机分析，词形会尽量还原为原形。</p>
- <textarea id="article" spellcheck="false" maxlength="24000" aria-label="英文文章" placeholder="将英文文章粘贴到这里…">${esc(reading)}</textarea>
- <div class="apart">${btn('sample', '', '试用示例文章', 'link')}${btn('extract', '', I('ScanText', 17) + '提取单词', 'subtle compact')}</div>
- <div id="candidates">${picked.length ? readingWords() : ''}</div>
- <div id="pickedFooter">${readerFooter()}</div>`;
-}
-function extract() {
-  reading = $('#article').value.trim();
-  let words =
-    reading
-      .toLowerCase()
-      .replace(/[’]/g, "'")
-      .match(/[a-z]+(?:[-'][a-z]+)*/g) || [];
-  let stop = new Set(
-    'a i at to am be is are was were do does have as my for it in on the so if you this we they will and an but he she by or of that me his her its our had can their with from there has us them were when what who out then been about how not him your into did than these here just up'.split(
-      ' ',
-    ),
-  );
-  picked = uniq(words.map(resolveWord))
-    .filter((k) => k && !stop.has(k))
-    .slice(0, 400)
-    .map((k) => ({ k, on: !card(k) }));
-  $('#candidates').innerHTML = picked.length
-    ? readingWords()
-    : '<p class="hint">没有找到可收录的词。可以试试其他英文段落。</p>';
-  $('#pickedFooter').innerHTML = readerFooter();
-}
-function readingWords() {
-  return `<div class="apart spaced"><b>已提取 ${picked.length} 词</b><div class="row">${btn('pickall', 'new', '只选未学', 'link')}${btn('pickall', 'all', '全选', 'link')}${btn('pickall', 'none', '清空', 'textlink')}</div></div>
- <div class="readerwords">${picked.map(({ k, on }) => `<div class="row"><label><input type="checkbox" data-pick="${esc(k)}" ${on ? 'checked' : ''}><b>${esc(W(k))}</b>${card(k) ? '<span class="tag">已学</span>' : ''}<span class="ellipsis secondary">${esc(brief(k))}</span></label>${speakBtn(k)}${iconBtn('detail', k, 'ChevronRight', '查看释义')}</div>`).join('')}</div><p class="hint">仅列出前 400 个可识别词，已略去部分常见虚词。</p>`;
-}
-function readerFooter() {
-  let n = picked.filter((x) => x.on).length;
-  return picked.length
-    ? `<div class="apart spaced"><span>已选 ${n} 词</span><div class="row actions">${btn('collect', '', '批量收藏', 'outline compact')}${btn('createPicked', '', '生成词书', 'primary compact')}</div></div>`
-    : '';
-}
 async function readFile(f, backup) {
   if (!f) return;
   try {
@@ -533,8 +556,11 @@ async function readFile(f, backup) {
           articleLookup = null;
           recommendations = null;
           dailyFeeds.clear();
+          clearNews();
           try {
             localStorage.removeItem('Ciyu.articles.v2');
+            localStorage.removeItem(batchKey);
+            localStorage.removeItem(newsKey);
             localStorage.removeItem(offeredKey);
           } catch {}
           indexWords();
@@ -601,6 +627,30 @@ function guide() {
       '在首页点「切换词书」选择一本词书，点「调整计划」设置每天的新词数和分组大小。没有把握时先选 10 个新词一组。点击「开始学习」后，会先复习到期词，再学新词。每评一个词就保存一次。',
     ],
     [
+      '怎样签到？',
+      '首页右上角会显示签到进度。完成计划新词、所有到期复习、重学和今日加学后，在首页或最后一组的结算页点「立即签到」。只复习也能签，当天至少要给一个词评分。阅读和练习单独记录，不影响签到。按本地日期每天签一次，过了午夜不能补签。已经签到后再加学，签到记录会保留。',
+    ],
+    [
+      '复习会占用今天的新词名额吗？',
+      '不会。点首页「今日新学」可分开查看新词和复习的旧词，同一个词在当天只列一次。先处理没完成的重学，再看所有词书中到期和逾期的旧词。每个词有独立的复习日期，会根据评分和目标记忆率调整间隔。切换词书也不会漏掉之前的复习。',
+    ],
+    [
+      '如何用今天的新词创作？',
+      '在「设置 → AI 服务与密钥」填入自己的 API Key。学完今日新词、加学、复习和重学后，点「练习室 → AI 创作」。最多选择 12 个新词，可生成短文、作文题或口语题。每项 AI 操作都可能计费。',
+    ],
+    [
+      '怎么批改作文和口语？',
+      '作文题下方可写草稿。点「AI 批改作文」看分项评分、逐句建议和目标词示例，点「生成范文」读一篇使用所选词的范文。口语题可以录 90 秒。本机会转写英文，修正后再点「AI 口语批改」，或者在录音前勾选「录完自动批改」。口语也可生成并朗读参考回答。分数仅供练习，不评口音。',
+    ],
+    [
+      '如何按主题和难度搜文章？',
+      '在首页点「AI 搜文」或在练习室点「AI 智能搜文」，输入中文或英文主题，再点「搜文章」。支持联网的 OpenAI、通义千问预设可以搜索并生成带来源的导读。其他模型可为公开站点节选评级，也可另填 Tavily 搜索密钥。未填密钥时仍可多站检索并本机估级。点难度标签筛选，点来源查看原文。首页「换一批」可更换当前整组推荐。',
+    ],
+    [
+      '怎样按当前词书摘词？',
+      '打开「练习室 → 阅读摘词」粘贴文章，或在精读页点「按词书摘词」。选「AI 按词书摘词」看文中义、用法和原句。勾选「仅限本书收录」可严格按当前词表筛选。也能选择本地提取。勾选生词后可加入今日学习、收藏或生成词书。',
+    ],
+    [
       '怎样评价记忆？',
       '先回想，再看释义。「遗忘」和「模糊」的词会在本组重现，需连续两次选「认识」。直接选「认识」按天复习。「熟悉」让单词永久免学，点错可撤销，也可在单词本恢复。',
     ],
@@ -610,11 +660,11 @@ function guide() {
     ],
     [
       '怎么把文章里的生词加入今天？',
-      '首页按词书难度每天推荐一至三篇，默认是两篇英文百科节选和一篇 VOA 往期节目。难度参考句长和用词。打开「文章库」可调难度、收藏文章，在搜索框输入中文或英文，点「联网找文」可搜索库外的主题。看到「同主题」时可以切换简明英语版和标准英语版，两篇来源各自记录已读和生词。点正文单词查释义，也可以点「选词组」，再点同句里的另一个词，选 2 至 8 个连续单词。确认释义后点「加入今日学习」。加学词会带上原句，新词另计，不占词书计划的名额。当天也可以把学过的词提前加入复习。',
+      '首页按词书难度每天推荐一至三篇，联网时优先选近期新闻，搭配英文百科和 VOA 往期节目。点「时事新闻」查看更多报道。难度参考句长和用词。打开「文章库」可调难度、收藏文章，在搜索框输入中文或英文，点「联网找文」可搜索库外的主题。看到「同主题」时可以切换简明英语版和标准英语版，两篇来源各自记录已读和生词。点正文单词查释义，也可以点「选词组」，再点同句里的另一个词，选 2 至 8 个连续单词。确认释义后点「加入今日学习」。加学词会带上原句，新词另计，不占词书计划的名额。当天也可以把学过的词提前加入复习。',
     ],
     [
       '怎么练原声精听和听写？',
-      '在首页或「文章库」打开「VOA 原声精听」。点下方的倍速键调整速度，「单句」可以循环当前句。每句都能查看译文、听写或跟读。听写会对照原文标出漏词和拼写差异。离开后会保留播放进度。在「文章库」的「推荐偏好」可以选择每天一到三篇。每天一篇时推荐英文百科，选两篇或三篇时可搭配一篇精听。',
+      '在首页或「文章库」打开「VOA 原声精听」。点下方的倍速键调整速度，「单句」可以循环当前句。每句都能查看译文、听写或跟读。听写会对照原文标出漏词和拼写差异。离开后会保留播放进度。在「文章库」的「推荐偏好」可以选择每天一到三篇。可设置每天优先选几篇新闻。选两篇或三篇时，可为精听保留一个位置。',
     ],
     [
       '如何练口语？',
@@ -634,7 +684,7 @@ function guide() {
     ],
     [
       '如何切换英语声音？',
-      '在「设置」里切换英美发音和词典音源。普通词默认先试牛津词典，找不到可用录音时换用其他音源。多音词的分义读音和真人例句有各自的口音，请查看播放旁的实际来源。' +
+      '在「设置」里切换英美发音和词典音源。普通词默认先试有道词典，找不到可用录音时换用其他音源。多音词的分义读音和真人例句有各自的口音，请查看播放旁的实际来源。' +
         (desk
           ? '桌面版还能为英美合成语音分别选择声线。首次合成需要一点时间。'
           : '网页版的合成效果受网络、浏览器和设备已安装的声音影响。'),
@@ -657,7 +707,7 @@ function guide() {
     ],
     [
       '哪些功能会联网？录音会上传吗？',
-      '开启每日联网更新时，首页会尝试获取维基百科的文章。选择在线发音时，网络音源会收到朗读的单词或句子。可在设置改为「仅设备语音」。点「联网找文」会把关键词发给维基百科。在线查词、补充例句和翻译会把查询内容发给对应服务。录音仅供本题回听和本机识别，离开即清除，不上传。',
+      '开启每日联网更新会获取新闻与百科节选。发音、查词、翻译和搜索会将相应内容发给对应服务。选「仅设备语音」可关闭网络朗读。AI 服务会按操作收到选词、题目、作文、英文转写与计时信息、搜索主题、候选节选或待摘词文章。录音在本机转写，离开本题会清除原始音频。已提交的回答与反馈会随学习记录和备份保存。',
     ],
     [
       '如何迁移和找回数据？',

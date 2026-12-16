@@ -13,6 +13,7 @@ function shadowCue(k) {
   return (
     pinnedExample(k, short) ||
     clip ||
+    short.find((ex)=>ex===courseSense(k)?.examples[0] || (rootDB.specialized?.[k] && ex===data(k)[5])) ||
     short.find((ex) => linkedRecording(ex) && ex[1]) ||
     short.find(airExcerpt) ||
     short.find(linkedRecording) ||

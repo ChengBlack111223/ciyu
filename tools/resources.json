@@ -1,7 +1,7 @@
 {
-  "url": "https://github.com/ChengBlack111223/ciyu/releases/download/v2.0.0/Ciyu-2.0.0-Source.zip",
-  "bytes": 187834078,
-  "sha256": "40a06aa56b0f8078d48846b303faee6ed3a22f6094a0b05d5517e56121c14b4f",
+  "url": "https://github.com/ChengBlack111223/ciyu/releases/download/v2.4.0/Ciyu-2.4.0-Source.zip",
+  "bytes": 193096002,
+  "sha256": "4358cd381b7bd344250847e5cd65c32ce653ab4e228f94458b653857d9bc1fe4",
   "files": {
     "Microsoft.Web.WebView2.Core.dll": {
       "bytes": 649800,

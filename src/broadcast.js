@@ -6,6 +6,9 @@ const airCache = new Map();
 const airTime = (t) => Math.floor(t / 60000) + ':' + String(Math.floor(t / 1000) % 60).padStart(2, '0');
 const findAir = (id) => (id?.startsWith('voa-') ? world.broadcast?.find((a) => a.id === id) : undefined);
 function readCreditLine(meta) {
+  if(meta.id?.startsWith('ai-'))return 'AI 创作 · '+meta.title;
+  if(meta.id?.startsWith('web-'))return '智能搜文 · '+meta.title+' · '+articleURL(meta);
+  if(meta.id?.startsWith('news-'))return '时事新闻 · '+meta.title+' · '+articleURL(meta);
   return (
     (findAir(meta.id) ? 'VOA Learning English · 原声选段 · ' : 'Wikipedia 贡献者 · CC BY-SA 4.0 · ') +
     meta.title +

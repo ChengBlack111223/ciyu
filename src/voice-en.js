@@ -232,7 +232,7 @@ function englishReader(dictionary, uk = false, manual = {}) {
     return s;
   }
   const forceSpell = new Set(
-    'AI ASR API ASL BBC BCE BC CD CDROM CEO CFC CIA CNN CPU DNA DVD EU FBI FM GDP GPS HTML ID IOC ISS IT IUCN ITTF ISU JWST LCD LED MBA MP NCAA NGO OECD PC PDF PHD PR QR RAMS RNA UK UN US USA USSR UV USD VIP TV USB VR WWW AMF OHP VCD'.split(
+    'ABC CV CT DJ SOS HRH AI LLM NLP GPU SDK SQL CSS HTTP HTTPS URL IP DNS IDE UUID CLI UAT ECG ENT HIV ICU MRI ASR API ASL BBC BCE BC CD CDROM CEO CFC CIA CNN CPU DNA DVD EU FBI FM GDP GPS HTML ID IOC ISS IT IUCN ITTF ISU JWST LCD LED MBA MP NCAA NGO OECD PC PDF PHD PR QR RAMS RNA UK UN US USA USSR UV USD VIP TV USB VR WWW AMF OHP VCD'.split(
       ' ',
     ),
   );
@@ -297,6 +297,12 @@ function englishReader(dictionary, uk = false, manual = {}) {
     ),
   );
   const names = Object.assign(Object.create(null), {
+    SIT: 'ˌɛs ˌI tˈi' + (uk?'ː':''),
+    GUI: uk?'ɡˈuːi':'ɡˈui',
+    JSON: 'ʤˈAsən',
+    BIOS: uk?'bˈIɒs':'bˈIOs',
+    GUID: 'ɡwˈɪd',
+    DOM: uk?'dˈɒm':'dˈɑm',
     Ziri: 'zˈɪɹi',
     Yanni: 'jˈɑni',
     Rima: 'ɹˈimə',
@@ -628,6 +634,13 @@ function englishReader(dictionary, uk = false, manual = {}) {
       last = !next || /[.?!,;:]/.test(next);
     if (/^[.,?!:;—]$/.test(raw)) return raw;
     if (names[raw]) return names[raw];
+    if (lower==='ct' && next?.toLowerCase()==='scan') return asLetters('CT');
+    if (/^(?:pH|ph)$/.test(raw)) return asLetters('PH');
+    if (single && /^(?:abc|cv|dj|sos|vip|hrh|llm|nlp|ai|gpu|cpu|api|sdk|css|url|dns|ide|uuid|cli|uat|html|ecg|ent|hiv|icu|mri|dna|ip|http|https|sql)$/i.test(raw)) return asLetters(raw);
+    if (lower === 'lb') return 'pˈWnd';
+    if (lower === 'quo') return uk?'kwˈQ':'kwˈO';
+    if (lower === 'vis') return uk?'vˈiː':'vˈi';
+    if (lower==='aids' && raw==='AIDS') return 'ˈAdz';
     if (Object.hasOwn(manual, lower)) {
       let variants = manual[lower],
         p = hint?.key === lower && Number.isInteger(hint.sense) ? hint.sense : whichSense(lower, t, i);

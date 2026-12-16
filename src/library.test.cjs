@@ -3,7 +3,9 @@ const assert = require('node:assert/strict'),
   fs = require('node:fs');
 const read = (f) => fs.readFileSync(f, 'utf8'),
   json = (f) => JSON.parse(read(f));
-const { books, dict } = json('lexicon.json'),
+const packed = read('index.html').match(/<script id="lex"[^>]*>([^<]*)<\/script>/);
+assert.ok(packed, 'Build the study library before testing recommendations');
+const { books, dict } = JSON.parse(require('node:zlib').gunzipSync(Buffer.from(packed[1], 'base64'))),
   world = json('articles.json');
 world.broadcast = require('./broadcast-pack.cjs')().episodes;
 const book = (id) => books.find((b) => b.id === id),
@@ -21,6 +23,7 @@ const context = Function(
   [
     read('engine.js'),
     read('articles.js'),
+    read('news.js'),
     read('reader.js'),
     'return {chooseArticles,readingPicture,localDay,dayDate,dayAfter,articleURL,engTokens}',
   ].join('\n'),

@@ -19,7 +19,7 @@ function begin(type) {
             ? fresh
             : type === 'due'
               ? due
-              : uniq([...relearn, ...additions, ...due, ...fresh]);
+              : uniq([...relearn, ...due, ...additions, ...fresh]);
   queue = queue.slice(0, prefs().batch);
   if (!queue.length) {
     if (type === 'due' || type === 'relearn') {
@@ -64,7 +64,7 @@ function studyPage() {
     `<section class="paper sessioncard ${show ? 'revealed' : ''}"><div class="apart cardtools"><div class="row"><span class="tag">${name}</span><span class="small secondary">${old?.relearn ? '连续认识 ' + old.hits + ' / 2' : pendingClip(k) ? esc(st.clips[k].title || '今日加学') : old ? '已学 ' + old.count + ' 次' : esc(book().title)}</span></div><div class="row">
  ${btn('undo', '', I('Undo2', 17) + '撤销', 'textlink', '撤销上一次评分', s.at ? '' : 'disabled')}${iconBtn('note', k, 'PencilLine', '写笔记')}${starBtn(k)}</div></div>
  <div class="question ${show ? '' : 'animate'}">
- <h1 class="bigword">${esc(W(k))}</h1>
+ <h1 class="bigword ${W(k).length>17?'expressionLong':''}">${esc(W(k))}</h1>
  ${pronunciation(k)}</div>
  ${
    show
@@ -148,6 +148,27 @@ function undo() {
   render(true);
   toast('已撤销上一次评分。');
 }
+function undoResult() {
+  if (view !== 'result' || !report?.session) return;
+  const session = report.session,
+    last = session.history.at(-1);
+  if (!last) return;
+  const revert = () => {
+    if (view !== 'result' || report.session !== session) return;
+    if (checkedIn(st.days[last.d]) && !checkedIn(last.stat) && last.d !== localDay()) {
+      toast('这次评分属于已签到的往日，无法撤销。');
+      return;
+    }
+    study = session;
+    view = 'study';
+    undo();
+  };
+  // Ratings from an extra session already contain today's check-in in their
+  // snapshot. Only undoing the qualifying rating rolls the check-in back.
+  if (last.d === localDay() && checkedIn(st.days[last.d]) && !checkedIn(last.stat))
+    confirmDo('撤销评分并取消今日签到？', '重新完成今天的任务后，可以再次签到。', '撤销并取消签到', revert, true);
+  else revert();
+}
 function finishStudy() {
   report = {
     mode: -1,
@@ -180,12 +201,30 @@ function resultPage() {
     n = r.items.length,
     right = r.items.filter((i) => i.ok).length,
     bad = n - right,
-    more = tasks().total > 0;
+    status = checkStatus(),
+    sameDay = studyDone && r.session.history.at(-1)?.d === status.plan.day,
+    more = status.plan.total > 0;
+  lastDue = status.plan.nextDue;
+  const progress = !sameDay
+    ? ''
+    : status.signed
+      ? '今日已签到。'
+      : status.ready
+        ? '今天的背词任务已完成。'
+        : !more && status.plan.later
+          ? '今天稍后还有复习。'
+          : '今天还差 ' + fmt(status.left) + ' 词就能签到。';
+  const studyAction = more
+    ? btn('begin', 'all', '继续下一组' + I('ArrowRight', 17), 'primary')
+    : sameDay && status.ready
+      ? btn('checkIn', status.plan.day, I('CalendarCheck', 18) + '立即签到', 'primary')
+      : btn('nav', 'stats', '查看统计', 'primary');
   return `<section class="paper results animate">${art(4, 'mascot')}<h1>${studyDone ? '这一组学完了！' : r.mode === 5 ? '跟读完成！' : right === n ? '全部答对了！' : '练习完成！'}</h1>
- <p class="secondary">${studyDone ? '完成 ' + r.attempts + ' 次回想，复习安排已保存。' : r.mode === 5 ? '自评通过 ' + right + ' 词，' + bad + ' 词待练。录音已清除。' : '本轮正确率 ' + pct(right, n) + '%，' + (bad ? '错词已自动收录。' : '继续保持。')}</p>
- <div class="numbers">${stat(studyDone ? '已学' : '答题', n)}${studyDone ? stat('认识', r.items.filter((i) => i.g === 2).length) + stat('熟悉免学', r.items.filter((i) => i.g === 3).length) : stat(r.mode === 5 ? '自评通过' : '答对', right) + stat('需巩固', bad)}${stat('用时', mmss(r.sec))}</div>
+ <p class="secondary">${studyDone ? '完成 ' + r.attempts + ' 次回想，复习安排已保存。' + progress : r.mode === 5 ? '自评通过 ' + right + ' 词，' + bad + ' 词待练。录音已清除。' : '本轮正确率 ' + pct(right, n) + '%，' + (bad ? '错词已自动收录。' : '继续保持。')}</p>
+ <div class="numbers">${stat(studyDone ? '本组词数' : '答题', n)}${studyDone ? stat('认识', r.items.filter((i) => i.g === 2).length) + stat('熟悉免学', r.items.filter((i) => i.g === 3).length) : stat(r.mode === 5 ? '自评通过' : '答对', right) + stat('需巩固', bad)}${stat('用时', mmss(r.sec))}</div>
  ${prize()}<div class="resactions">${fromPassage(r.source) ? btn('radioBack', r.source, '回到原文', 'outline') : btn('nav', 'home', '返回首页', 'outline')}${bad ? btn('retry', '', studyDone ? '巩固难词' : '重练错词', 'subtle') : ''}
- ${studyDone ? (more ? btn('begin', 'all', '继续下一组' + I('ArrowRight', 17), 'primary') : btn('nav', 'stats', '查看统计', 'primary')) : btn('again', '', '再来一组', 'primary')}</div>
+ ${studyDone ? studyAction : btn('again', '', '再来一组', 'primary')}</div>
+ ${sameDay && canCreate(status)?creativeButton(status,"resultCreate"):""}
  <div class="apart spaced"><h3>本组单词</h3>${studyDone ? btn('undoLast', '', I('Undo2', 16) + '撤销末次评分', 'textlink') : ''}</div>
  <div class="resultlist">${r.items.map(({ k, ok, g }) => `<div class="row"><span class="${ok ? 'green' : 'red'}">${I(ok ? 'Check' : 'CircleAlert', 17)}</span>${btn('detail', k, esc(W(k)), 'resword')}<span class="ellipsis secondary">${esc(brief(k))}</span>${studyDone ? '<small>' + (g === 3 ? '熟悉 · 永久免学' : grades[g][0] + ' · ' + cardStatus(card(k))) + '</small>' : ''}${starBtn(k)}</div>`).join('')}</div></section>`;
 }
@@ -208,9 +247,9 @@ function openPractice(mode, list = null, source = '', fullLine) {
         ? piecePool(book().words).length
           ? 'book'
           : 'pieces'
-        : activePool(dayStats().keys).length
+        : activePool(dayStats().newKeys).length
           ? 'today'
-          : 'book';
+          : activePool(dayStats().reviewKeys).length ? 'reviewed' : 'book';
   pop('practice', '', { list, source, fullLine });
 }
 function practiceSetup(o) {
@@ -219,7 +258,8 @@ function practiceSetup(o) {
     ['book', '当前词书 · ' + esc(book().title)],
     ...(practiceMode === 6 ? [['pieces', '全部内置词书']] : []),
     ...(practiceMode === 7 ? [['sounds', '同口音原声词组']] : []),
-    ['today', '今日所学'],
+    ['today', '今日新学'],
+    ['reviewed','今日复习'],
     ['clips', '阅读生词'],
     ['pins', '首选例句'],
     ['learned', '全部已学'],
@@ -379,7 +419,7 @@ function gamePage() {
     mode === 4
       ? clozeQuestion(k, g)
       : mode === 0
-        ? `<h1 class="bigword">${esc(W(k))}</h1>${pronunciation(k)}`
+        ? `<h1 class="bigword ${W(k).length>17?'expressionLong':''}">${esc(W(k))}</h1>${pronunciation(k)}`
         : mode === 1
           ? `${btn('speak', k, I('Volume2', 35), 'listen', '重听单词')}<p class="secondary">选择你听到的单词</p>${btn('slow', k, I('Turtle', 18) + '慢速播放', 'textlink')}`
           : `<h1 class="spellmean">${esc(brief(k))}</h1>${btn('speak', k, I('Volume2', 18) + '听发音', 'link')}`;
@@ -395,7 +435,7 @@ function gamePage() {
       ),
     )
     .join('');
-  let spell = `<label class="spellfield"><input id="spelling" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="英文拼写" placeholder="输入英文单词" value="${esc(g.answer)}" ${g.resolved ? 'disabled' : ''}></label>
+  let spell = `<label class="spellfield"><input id="spelling" autocomplete="off" autocorrect="off" autocapitalize="off" spellcheck="false" aria-label="英文拼写" placeholder="${k.includes(' ')?'输入完整词组，保留空格':'输入英文单词'}" value="${esc(g.answer)}" ${g.resolved ? 'disabled' : ''}></label>
  ${!g.resolved ? `<div class="apart"><span class="secondary">${k.length} 个字符</span>${btn('hint', '', I('Lightbulb', 16) + '提示首字母', 'textlink')}</div><div id="hintbox">${g.hint ? esc(k[0].toUpperCase() + '…') : ''}</div>` : ''}`;
   return (
     head +
@@ -515,7 +555,7 @@ function clozeInfo(k, source = game?.source || '') {
   if (source === 'clips' && chosen) return chosen;
   const pin = clozeFrom(k, pinnedExample(k));
   if (pin || chosen) return pin || chosen;
-  const local = clozeFrom(k, contrastExample(k)) || clozeFrom(k, data(k)?.[5]);
+  const local = clozeFrom(k, courseSense(k)?.examples[0]) || clozeFrom(k, contrastExample(k)) || clozeFrom(k, data(k)?.[5]);
   if (local) return local;
   for (const ex of usageExamples[k] || []) {
     const more = clozeFrom(k, ex);

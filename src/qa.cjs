@@ -5,13 +5,19 @@ const fs = require('node:fs');
 const path = require('node:path');
 const suites = [
   'engine',
+  'review-year',
   'contents',
+  'usage',
+  'courses',
   'library',
   'reading-words',
   'broadcast',
   'natural',
   'app',
   'upgrade',
+  'checkin',
+  'daily',
+  'studio',
   'migration',
   'speech',
 ];
@@ -26,7 +32,7 @@ async function run(id) {
   console.log('\n▶', testFile);
   if (!fs.existsSync(path.join(__dirname, testFile))) throw Error('Missing suite: ' + testFile);
   const result = await new Promise((done, reject) => {
-    const child = cp.spawn(process.execPath, [testFile], {
+    const child = cp.spawn(process.execPath, id === 'usage' ? ['--regexp-interpret-all', testFile] : [testFile], {
       cwd: __dirname,
       windowsHide: true,
       stdio: ['ignore', 'pipe', 'pipe'],

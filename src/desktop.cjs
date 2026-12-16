@@ -16,6 +16,9 @@ let args = [
   '/out:' + (check ? 'CiyuCheck' : 'Ciyu') + '.exe',
   '/r:System.Windows.Forms.dll',
   '/r:System.Drawing.dll',
+  '/r:System.Web.Extensions.dll',
+  '/r:System.Net.Http.dll',
+  '/r:System.Security.dll',
   '/r:' + speech,
   '/r:Microsoft.Web.WebView2.Core.dll',
   '/r:Microsoft.Web.WebView2.WinForms.dll',
@@ -39,7 +42,7 @@ for (const file of ['voice-us.gz', 'voice-uk.gz']) args.push('/resource:' + file
 for (const { file, name } of require('./broadcast-pack.cjs')().sounds)
   args.push('/resource:' + file + ',' + name + '.mp3');
 if (check) args.push('/define:CHECK');
-args.push('Ciyu.cs', 'NaturalVoice.cs');
+args.push('Ciyu.cs', 'NaturalVoice.cs','OnlineServices.cs');
 let r = cp.spawnSync(csc, args, { encoding: 'utf8', windowsHide: true, stdio: 'pipe' });
 console.log(r.stdout, r.stderr, r.error?.message || '');
 if (r.status !== 0) process.exit(r.status || 1);

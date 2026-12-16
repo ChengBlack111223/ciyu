@@ -126,6 +126,8 @@ function readPage(p, lang, theme, zh) {
   return { id: lang + '-' + p.pageid, rev: p.lastrevid, title: p.title, zh, theme, text };
 }
 function articleURL(a) {
+  if(a.id.startsWith('ai-'))return '';
+  if(a.id.startsWith('news-') || a.id.startsWith('web-'))return a.url || (typeof st!=='undefined' && st.webArticles[a.id]?.url) || '';
   const [lang, id] = a.id.split('-');
   if (lang === 'voa') {
     const page = typeof world !== 'undefined' ? world?.broadcast?.find((x) => x.id === a.id) : null;

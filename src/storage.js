@@ -84,6 +84,7 @@ function observeProgress() {
       articleLookup = null;
       recommendations = null;
       dailyFeeds.clear();
+      clearNews();
       theme();
       indexWords();
       go('home');

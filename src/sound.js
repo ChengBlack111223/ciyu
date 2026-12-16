@@ -6,6 +6,37 @@ let soundId = 0,
   networkTimeout = 0,
   wordTimer = 0;
 const slowHosts = new Map();
+// At most one unplayed word. Only prepare the next item of an active,
+// auto-voiced lesson. No requests for dictionary lookups or future days.
+let nextStudySound=null;
+function dropStudySound(){
+  const item=nextStudySound;
+  nextStudySound=null;
+  if(item) {
+    item.player.onerror=null;
+    item.player.removeAttribute('src');
+    item.player.load();
+  }
+}
+function warmStudySound(k) {
+  if(!k||!navigator.onLine||!prefs().auto||prefs().audio!=='youdao'||preferredSense(k)||!/^[a-z]+$/.test(W(k))||
+    (slowHosts.get('dict.youdao.com')||0)>Date.now()||navigator.connection?.saveData)return;
+  const url=wordSounds(W(k),prefs().accent,'youdao')[0]?.[0];
+  if(!url||nextStudySound?.url===url)return;
+  dropStudySound();
+  const player=new Audio();
+  nextStudySound={url,player};
+  player.preload='auto';
+  player.onerror=()=>{if(nextStudySound?.player===player)nextStudySound=null;};
+  player.src=url;
+}
+function readySound(url){
+  if(!nextStudySound||nextStudySound.url!==url||nextStudySound.player.error)return null;
+  const player=nextStudySound.player;
+  nextStudySound=null;
+  player.onerror=null;
+  return player;
+}
 // Bound consecutive network waits. An explicitly selected source has more
 // time than autoplay. Never try a different sense to get a faster response.
 function soundWait(url, opts) {
@@ -15,7 +46,7 @@ function soundWait(url, opts) {
   if (host === 'audio.tatoeba.org') return opts.human ? 7200 : 3400;
   if (host === 'translate.googleapis.com') return 3600;
   if (host === 'www.oxfordlearnersdictionaries.com') return opts.provider ? 5500 : 2350;
-  return opts.provider ? 2800 : host === 'dict.youdao.com' ? 1550 : 1350;
+  return opts.provider ? 2800 : host === 'dict.youdao.com' ? 1950 : 1350;
 }
 const soundStatus = () => '<span class="audioSource" aria-live="polite" data-audio-source></span>';
 function soundLabel(label) {
@@ -113,7 +144,7 @@ function localVoice(text, rate, lang, id, finish, localOnly = false) {
 }
 function wordSounds(text, accent, primary) {
   const word = normalize(text);
-  if (!/^[a-z]+$/.test(word)) return [];
+  if (!/^[a-z]+(?:[-' ][a-z]+){0,5}$/.test(word)) return [];
   const us = accent === 'us',
     mark = us ? '美' : '英',
     code = us ? 'us' : 'gb';
@@ -121,12 +152,13 @@ function wordSounds(text, accent, primary) {
     `https://ssl.gstatic.com/dictionary/static/sounds/20200429/${word}--_${code}_1.mp3`,
     `Google 词典 · ${mark}`,
   ];
-  const youdao = [`https://dict.youdao.com/dictvoice?audio=${word}&type=${us ? 2 : 1}`, `有道词典 · ${mark}`];
+  const youdao = [`https://dict.youdao.com/dictvoice?audio=${encodeURIComponent(word)}&type=${us ? 2 : 1}`, `有道词典 · ${mark}`];
+  if (!/^[a-z]+$/.test(word)) return [youdao];
   const ref = dictionarySense(word, 0, accent),
     preferred = !us && word === 'go' ? 4 : !us && word === 'be' ? 7 : 1;
   const oxford = [ref?.url || oxfordMP3(word, accent, preferred), `牛津词典 · ${mark}`];
   if (primary === 'oxford') return [oxford, google, youdao];
-  if (primary === 'youdao') return [youdao, google];
+  if (primary === 'youdao') return [youdao, google, oxford];
   return [google, youdao];
 }
 function soundUnits(t) {
@@ -227,14 +259,15 @@ function playOneSound(text, opts, rate, id, finish, onstart) {
         }, 1050);
       }
     }
-    const player = new Audio();
+    const ready=readySound(url);
+    const player = ready||new Audio();
     mediaElement = player;
     const valid = () => id === soundId && mediaElement === player;
     player.preload = 'auto';
     let started = false;
     const fail = (timedOut) => {
       if (!valid()) return;
-      if (timedOut && url.startsWith('https:')) slowHosts.set(new URL(url).hostname, Date.now() + 45000);
+      if (timedOut && url.startsWith('https:')) slowHosts.set(new URL(url).hostname, Date.now() + (url.startsWith('https://dict.youdao.com/') ? 8000 : 45000));
       if (started) {
         releaseMedia();
         finish(false);
@@ -243,7 +276,10 @@ function playOneSound(text, opts, rate, id, finish, onstart) {
     player.onplaying = () => {
       if (!valid()) return;
       clearTimeout(warming);
-      if (!started) onstart?.();
+      if (!started) {
+        onstart?.();
+        if(view==='study' && study && text===W(study.queue[study.at]) && url.startsWith('https://dict.youdao.com/'))warmStudySound(study.queue[study.at+1]);
+      }
       started = true;
       clearTimeout(networkTimeout);
       clearTimeout(wordTimer);
@@ -261,7 +297,7 @@ function playOneSound(text, opts, rate, id, finish, onstart) {
       }
     };
     player.onerror = () => fail(false);
-    player.src = url;
+    if(!ready)player.src = url;
     player.defaultPlaybackRate = player.playbackRate = rate;
     networkTimeout = setTimeout(() => fail(true), soundWait(url, opts));
     player.play().catch(() => fail(false));

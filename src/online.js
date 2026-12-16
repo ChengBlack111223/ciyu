@@ -27,6 +27,24 @@ const refLink = (url, title) =>
   safeUrl(url)
     ? `<a href="${esc(url)}" rel="noreferrer noopener" target="_blank">${esc(title)}${I('ExternalLink', 12)}</a>`
     : esc(title);
+function synonymPill(w) {
+  const k = normalize(w);
+  const local = known(k);
+  const zh = local ? relatedGloss(k) : supplementalGloss(k);
+  if (zh)
+    return btn(
+      local ? 'detail' : 'online',
+      k,
+      `<span lang="en">${esc(w)}</span><span class="relativeZh">${esc(zh)}</span>`,
+      'wordPill',
+      local ? brief(k) : 'ECDICT 简释 · ' + zh,
+    );
+  const cached = translations.get(w);
+  const translate = cached
+    ? '参考译文 · ' + esc(cached)
+    : btn('translateSynonym', w, '在线翻译', 'textlink', '单独查询这个近义词的中文意思');
+  return `<span class="wordPill synonymLookup">${btn(local ? 'detail' : 'online', k, esc(w), 'textlink')}<span class="relativeZh">${translate}</span></span>`;
+}
 function onlineContent(obj, k) {
   let sets = obj.slice(0, 3),
     list = sets.flatMap((o) => o.meanings || []).slice(0, 6),
@@ -35,7 +53,7 @@ function onlineContent(obj, k) {
       list
         .concat(defs)
         .flatMap((x) => x.synonyms || [])
-        .filter((w) => canQuery(w) && normalize(w) !== k),
+        .filter((w) => typeof w === 'string' && canQuery(w) && normalize(w) !== k),
     ).slice(0, 12);
   let title = sets[0].license || {},
     urls = uniq(sets.flatMap((o) => o.sourceUrls || []));
@@ -52,9 +70,9 @@ function onlineContent(obj, k) {
     )
     .join('');
   return `<div id="clips" class="row"></div><div id="playing" class="small secondary"></div>
- ${related.length ? `<div class="spaced"><b>近义词</b><div class="chips">${related.map((w) => btn(known(normalize(w)) ? 'detail' : 'online', normalize(w), esc(w))).join('')}</div></div>` : ''}${html}
+ ${related.length ? `<div class="spaced"><b>近义词</b><div class="relatives onlineSynonyms">${related.map(synonymPill).join('')}</div></div>` : ''}${html}
  <p class="source">${refLink('https://dictionaryapi.dev/', 'Free Dictionary API')} · ${urls.map((u) => refLink(u, 'Wiktionary')).join(' ')} · ${refLink(title.url || '', title.name || '原始许可')}</p>
- ${!known(k) ? btn('newRemote', k, '为这个词补充中文释义', 'subtle fill') : ''}`;
+ ${!known(k) && !supplementalGloss(k) ? btn('newRemote', k, '为这个词补充中文释义', 'subtle fill') : ''}`;
 }
 async function onlineLookup(k) {
   if (!canQuery(k)) return;

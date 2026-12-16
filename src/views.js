@@ -13,44 +13,64 @@ const tabs = (a, selected, items) =>
   `<div class="tabs">${items.map(([val, name]) => btn(a, val, name, String(selected) === String(val) ? 'selected' : '')).join('')}</div>`;
 const findField = (id, hint, value = '') =>
   `<label class="filter">${I('Search', 17)}<input id="${id}" type="search" autocomplete="off" value="${esc(value)}" placeholder="${hint}" aria-label="${hint}"></label>`;
+const bookUnit=b=>b.unit || '词';
+const shelfDescriptions={
+  cet4:'校园生活、基础阅读和听力',cet6:'长篇阅读、听力与议论文',ky:'学术阅读、长难句与写作',
+  ielts:'社会话题、口语与议论文',toefl:'校园对话与学科讲座',gre:'高阶阅读与近义辨析',
+  zk:'校园与家庭生活常用词',gk:'阅读理解、完形填空与写作',
+  ox:'按使用频率打牢日常词汇',travel:'从机场值机到问路点餐',business:'会议、邮件和团队交流',coast:'跟随旅行情境认识海岛与自然',
+};
+const bookSearchKey=t=>normalize(t).replace(/[\s·_-]+/g,'');
 function booksPage() {
   if (listing) return listPage();
-  let cats = uniq(['全部', ...allBooks().map((b) => b.category), '自建词书']);
+  const cats = uniq([...base.map((b) => b.category), '自建词书']);
+  const additions=base.filter(b=>b.reference).length;
   return (
     heading(
       '词书馆',
-      '一本词书一个目标，重复的单词共享学习进度。',
-      btn('read', '', '' + I('ScanText') + '阅读摘词', 'outline') +
+      `${base.length} 本内置词书 · 在不同词书里学过的词，共享学习进度。`,
+      btn('read', '', I('ScanText') + '阅读摘词', 'outline') +
         btn('create', '', I('Plus') + '自建词书', 'primary'),
     ) +
-    `<div class="apart filters">${tabs(
-      'bookfilter',
-      bookFilter,
-      cats.map((c) => [c, c]),
-    )}${findField('findbooks', '搜索词书', bookQuery)}</div>
- <div id="bookshelf" class="bookshelf animate">${shelf()}</div>`
+    `<div class="shelfTools">
+    <div class="apart shelfExplore">${findField('findbooks', '搜词书、考试或主题，如专八、AI、写作', bookQuery)}
+      <div class="shelfScope" aria-label="词书范围">${tabs('bookfilter',bookFilter==='新增'?'新增':bookFilter==='全部'?'全部':'',[
+        ['全部','全部'],['新增',I('Sparkles',14)+'新上架 '+additions],
+      ])}</div></div>
+    <div class="shelfCategories">${tabs('bookfilter',bookFilter,cats.map(c=>[c,c]))}</div>
+    </div>
+    <div id="bookshelf" class="bookshelf animate" aria-live="polite">${shelf()}</div>`
   );
 }
 function shelf() {
-  let shelfBooks = allBooks().filter(
-    (b) =>
-      (bookFilter === '全部' || b.category === bookFilter) &&
-      normalize(b.title + b.code + b.category).includes(normalize(bookQuery)),
+  const q=bookSearchKey(bookQuery);
+  const shelfBooks = allBooks().filter(
+    (b) => (bookFilter === '全部' || (bookFilter === '新增' && !!b.reference) || b.category === bookFilter)
+      && [b.title,b.code,b.category,b.aliases||'',b.blurb||shelfDescriptions[b.id]||''].some(t=>bookSearchKey(t).includes(q)),
   );
   if (!shelfBooks.length)
-    return empty('没有匹配的词书', '试试其他关键词，或创建自己的词书。', btn('create', '', '创建词书', 'subtle'));
-  return shelfBooks
-    .map((b) => {
-      let progress = countBook(b),
-        on = prefs().book === b.id;
-      return `<article class="paper bookcard ${on ? 'reading' : ''}"><div class="row">${btn('bookwords', b.id, cover(b), '', '浏览' + b.title)}<div class="desc">
-  <div class="row"><small>${esc(b.category)}</small>${on ? '<span class="tag">在学</span>' : ''}</div>
-  ${btn('bookwords', b.id, esc(b.title), 'bname')}
-  <div class="small secondary">已学 ${fmt(progress)} / ${fmt(b.words.length)} 词</div>${bar(progress, b.words.length)}</div></div>
-  <div class="apart bottom">${btn('bookwords', b.id, I('List', 16) + '浏览单词', 'textlink')}${b.id.startsWith('my') ? iconBtn('editbook', b.id, 'PencilLine', '编辑词书', '', 16) : ''}
-  ${on ? btn('nav', 'home', '去学习' + I('ArrowRight', 16), 'link') : btn('switch', b.id, '选用词书', 'subtle compact')}</div></article>`;
-    })
-    .join('');
+    return empty('没有匹配的词书', '可以换个关键词搜，或清除当前筛选。', btn('resetShelf','','查看全部词书','subtle'));
+  return shelfBooks.map((b) => {
+      const progress = countBook(b), on = prefs().book === b.id, custom=b.id.startsWith('my');
+      const description = b.blurb || shelfDescriptions[b.id] || b.words.slice(0,3).map(W).join(' · ');
+      return `<article class="paper bookcard ${on ? 'reading' : ''}" data-shelf-id="${esc(b.id)}">
+        <div class="row">${btn('bookwords', b.id, cover(b), '', '浏览' + b.title)}
+          <div class="desc">
+            <div class="row shelfTop"><small>${esc(b.category)}</small>${on ? '<span class="tag">在学</span>' : b.reference && bookFilter!=='新增' ? '<span class="arrival">新</span>':''}</div>
+            ${btn('bookwords', b.id, esc(b.title), 'bname')}
+            <div class="small secondary">已学 ${fmt(progress)} / ${fmt(b.words.length)} ${bookUnit(b)}</div>${bar(progress, b.words.length)}
+          </div>
+        </div>
+        <p class="shelfHint secondary" title="${esc(description)}">${esc(description)}</p>
+        <div class="apart bottom">${btn('bookwords', b.id, I('List', 16) + (b.unit==='组'?'浏览词组':'浏览单词'), 'textlink')}${custom ? iconBtn('editbook', b.id, 'PencilLine', '编辑词书', '', 16) : ''}
+        ${on ? btn('nav', 'home', '去学习' + I('ArrowRight', 16), 'link') : btn('switch', b.id, '选用词书', 'subtle compact')}</div></article>`;
+    }).join('');
+}
+function courseReference(b){
+  if (!b?.reference) return '';
+  const [name,href]=b.reference;
+  const note = b.id==='ox5'?'取 B2、C1 的进阶词头，合并同形词。': b.id==='acl' || b.id==='phave'?'按整组学习，阅读摘词可识别常见变形。':b.id==='med'?'用于语言学习，不提供医疗建议。': b.id==='ai' || b.id==='code'?'部分词条按专业语境优先展示，含补充词汇。':'按词头整理，词形与重复词已合并。';
+  return `<div class="courseRef">${I('BookOpen',15)} <span>${esc(note)}　参考 ${external(href,name)}</span></div>`;
 }
 const lens = [
   ['starred', '我的收藏', 'Star'],
@@ -87,11 +107,13 @@ function poolFor(id) {
     case 'learned':
       return list.sort((a, b) => card(b).last - card(a).last);
     case 'today':
-      return dayStats().keys.slice().reverse();
+      return dayStats().newKeys.slice().reverse();
+    case 'reviewed':
+      return dayStats().reviewKeys.slice().reverse();
     case 'book':
       return book().words;
     case 'auto':
-      return dayStats().keys.length ? poolFor('today') : book().words;
+      return dayStats().newKeys.length ? poolFor('today') : dayStats().reviewKeys.length ? poolFor('reviewed') : book().words;
     default:
       return [];
   }
@@ -132,7 +154,7 @@ function listPage() {
     ? btn('shelfback', '', I('ArrowLeft', 16) + '词书馆', 'textlink back') +
       heading(
         esc(b.title),
-        `已学 ${fmt(countBook(b))} / ${fmt(b.words.length)} 词`,
+        `已学 ${fmt(countBook(b))} / ${fmt(b.words.length)} ${bookUnit(b)}`,
         (b.id.startsWith('my') ? btn('editbook', b.id, I('Pencil', 16) + '编辑词书', 'outline') : '') +
           (b.id === prefs().book
             ? btn('nav', 'home', '去学习', 'primary')
@@ -140,7 +162,7 @@ function listPage() {
       )
     : '';
   return (
-    head +
+    head + courseReference(b) +
     `<div class="apart filters">${findField('findlist', !b && notebook === 'pins' ? '搜索单词或例句' : '搜索英文或中文释义', listing.query)}
  <div class="row actions">${
    b
@@ -224,10 +246,14 @@ function labPage() {
       '练习室',
       '用不同的方式回想同一个词。练习会记录错词，不改变复习日期。',
       btn('mode', 7, I('AudioLines', 18) + '多音词听辨', 'outline') +
-        btn('familyHome', '', I('Sprout', 18) + '词根词缀', 'outline') +
-        btn('read', '', I('ScanText', 18) + '阅读摘词', 'outline'),
+        btn('familyHome', '', I('Sprout', 18) + '词根词缀', 'outline'),
     ) +
-    `<div class="labgrid animate">${modes.map(([n, s], i) => btn('mode', i, art(modeArt(i)) + `<span><b>${n}</b><small>${s}</small></span>${I('ArrowUpRight', 22)}`, 'labmode mode' + i)).join('')}${btn('listenSetup', '', art(15) + '<span><b>随身听</b><small>连续听单词、释义和例句</small></span>' + I('ArrowUpRight', 22), 'labmode mode6')}${btn('mode', 6, art(14) + '<span><b>' + pieceMode[0] + '</b><small>从词根和词缀拼出完整的单词</small></span>' + I('ArrowUpRight', 22), 'labmode mode7')}</div>
+    `<div class="labSkills animate">${[
+      ['aiStudio','Sparkles','AI 创作','用今日新词练读写说，获取批改'],
+      ['seekOpen','Globe','AI 智能搜文','按主题找英文文章，自动评估难度'],
+      ['read','ScanText','阅读摘词','粘贴文章，按当前词书筛选单词']
+    ].map(([act,icon,title,hint])=>btn(act,'','<i>'+I(icon,22)+'</i><span><b>'+title+'</b><small>'+hint+'</small></span>'+I('ChevronRight',17),'labSkill')).join('')}</div>
+    <div class="labgrid animate">${modes.map(([n, s], i) => btn('mode', i, art(modeArt(i)) + `<span><b>${n}</b><small>${s}</small></span>${I('ArrowUpRight', 22)}`, 'labmode mode' + i)).join('')}${btn('listenSetup', '', art(15) + '<span><b>随身听</b><small>连续听单词、释义和例句</small></span>' + I('ArrowUpRight', 22), 'labmode mode6')}${btn('mode', 6, art(14) + '<span><b>' + pieceMode[0] + '</b><small>从词根和词缀拼出完整的单词</small></span>' + I('ArrowUpRight', 22), 'labmode mode7')}</div>
  <section class="paper block"><div class="apart"><h2>今日练习</h2>${btn('notetab', 'errors', '错词本 ' + I('ChevronRight', 16), 'link')}</div>
  <div class="numbers">${[
    ['已答题', questions],
@@ -255,13 +281,15 @@ function timeline(now = localDay()) {
   });
 }
 function statsPage() {
+  const check = checkStatus();
+  lastDue = check.plan.nextDue;
   let cards = Object.values(st.cards),
     days = Object.values(st.days),
     t = days.reduce((s, d) => s + d.sec, 0),
     hist = Array.from({ length: statsDays }, (_, i) => {
       let key = dayAfter(today, i - statsDays + 1),
         d = dayStats(key);
-      return [key, d.n, d.r, d.q];
+      return [key, d.n, d.reviewKeys.length, d.q];
     }),
     max = Math.max(4, ...hist.map((a) => a[1] + a[2] + a[3])),
     r = days.reduce((s, d) => s + d.r, 0),
@@ -280,10 +308,10 @@ function statsPage() {
  ])}</div>
  <div class="legend"><i></i>新学<i></i>复习<i></i>练习</div>
  <div class="chart" style="--cols:${statsDays}">${hist.map(([s, n, r, q], i) => btn('date', s, `<span class="col" style="height:${((n + r + q) / max) * 100}%">${n + r + q && statsDays === 7 ? '<b>' + (n + r + q) + '</b>' : ''}${[n, r, q].map((v) => '<i style="flex:' + v + '"></i>').join('')}</span><small>${statsDays === 7 || i % 6 === 0 || i === 29 ? s.slice(5).replace('-', '/') : ''}</small>`, 'chartbar', s + ' 新学 ' + n + ' · 复习 ' + r + ' · 练习 ' + q)).join('')}</div>
- <p class="hint">${hist.some((a) => a[1] + a[2] + a[3]) ? '点击日期查看学习明细。' : '完成第一组学习后，这里会画出你的学习趋势。'}</p></section>
+ <p class="hint">${hist.some((a) => a[1] + a[2] + a[3]) ? '新学、复习旧词按词数统计，练习按次数统计。点击日期查看明细。' : '完成第一组学习后，这里会画出你的学习趋势。'}</p></section>
  <section class="paper block"><div class="apart"><h2>未来七天复习量</h2>${btn('notetab', 'due', '待复习' + I('ChevronRight', 15), 'textlink')}</div>${forecast()}</section></div>
  <div class="statgrid"><section class="paper block"><h2>记忆阶段</h2>${stages(cards)}<p class="hint">初记为第 1 至 2 阶段，巩固为之后的复习。达到第 6 阶段且连续认识 3 次计为掌握。熟悉词单独计数。</p></section>
- <section class="paper block"><h2>今日记录</h2>${summary(dayStats())}${btn('date', today, '查看明细' + I('ChevronRight', 16), 'link')}</section></div>${album()}`
+ <section class="paper block"><div class="apart"><h2>今日记录</h2>${checkEntry(check)}</div>${summary(dayStats())}${btn('date', today, '查看明细' + I('ChevronRight', 16), 'link')}</section></div>${album()}`
   );
 }
 function forecast() {
@@ -302,5 +330,5 @@ function stages(cards) {
   return `<div class="stages">${['重新学习', '初记', '巩固', '掌握', '熟悉免学'].map((n, i) => `<div class="row"><span>${n}</span>${bar(count[i], cards.length)}<b>${count[i]}</b></div>`).join('')}</div>`;
 }
 function summary(d) {
-  return `<div class="numbers">${stat('新学', d.n)}${stat('复习', d.r)}${stat('练习', d.q - (d.spoken || 0))}</div>${d.spoken || d.readings?.length ? `<div class="extraSummary">${d.spoken ? `<span>${I('Mic', 14)}跟读 ${d.spoken} 词 · 自评通过 ${d.spokenOk || 0}</span>` : ''}${d.readings?.length ? `<span>${I('BookOpen', 14)}阅读 ${d.readings.length} 篇</span>` : ''}</div>` : ''}`;
+  return `<div class="numbers">${stat('新学', d.n)}${stat('复习旧词', d.reviewKeys.length)}${stat('练习', d.q - (d.spoken || 0))}</div>${d.r || d.spoken || d.readings?.length ? `<div class="extraSummary">${d.r?'<span>复习和重学共 '+fmt(d.r)+' 次</span>':''}${d.spoken ? `<span>${I('Mic', 14)}跟读 ${d.spoken} 词 · 自评通过 ${d.spokenOk || 0}</span>` : ''}${d.readings?.length ? `<span>${I('BookOpen', 14)}阅读 ${d.readings.length} 篇</span>` : ''}</div>` : ''}`;
 }
